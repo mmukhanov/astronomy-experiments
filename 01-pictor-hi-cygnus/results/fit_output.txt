@@ -1,0 +1,8 @@
+pointing l=75.0 b=2.2
+topo->LSR correction -1.6 km/s
+err v 0.1
+peak: amp 14.0  v_LSR +2.5 km/s  sigma 9.9  -> R_gal 8.1 kpc, distance 3.8 kpc
+err v 1.9
+peak: amp 4.1  v_LSR -20.0 km/s  sigma 18.5  -> R_gal 9.0 kpc, distance 6.4 kpc
+err v 0.2
+peak: amp 5.7  v_LSR -71.8 km/s  sigma 12.3  -> R_gal 12.0 kpc, distance 11.2 kpc
