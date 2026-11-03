@@ -1,0 +1,8 @@
+l= 10  v_term=  59.9 km/s  R=1.42 kpc  V_rot= 100.3 km/s  (rms=0.94)
+l= 20  v_term= 138.2 km/s  R=2.80 kpc  V_rot= 217.8 km/s  (rms=0.93)
+l= 30  v_term= 125.0 km/s  R=4.10 kpc  V_rot= 241.5 km/s  (rms=1.10)
+l= 40  v_term= 102.8 km/s  R=5.27 kpc  V_rot= 252.6 km/s  (rms=0.77)
+l= 50  v_term=  82.9 km/s  R=6.28 kpc  V_rot= 261.4 km/s  (rms=0.91)
+l= 60  v_term=  60.0 km/s  R=7.10 kpc  V_rot= 261.8 km/s  (rms=0.95)
+l= 70  v_term=  38.3 km/s  R=7.71 kpc  V_rot= 257.2 km/s  (rms=0.98)
+l= 80  v_term=  32.0 km/s  R=8.08 kpc  V_rot= 261.5 km/s  (rms=0.87)

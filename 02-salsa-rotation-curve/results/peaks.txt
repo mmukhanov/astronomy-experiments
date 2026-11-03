@@ -1,0 +1,17 @@
+l= 10: peaks at v_LSR = +11 km/s
+l= 20: peaks at v_LSR = +19 km/s
+l= 30: peaks at v_LSR = +14 km/s
+l= 40: peaks at v_LSR = -35, +33 km/s
+l= 50: peaks at v_LSR = -51, +8, +51 km/s
+l= 60: peaks at v_LSR = -62, +10 km/s
+l= 70: peaks at v_LSR = -69, +6 km/s
+l= 80: peaks at v_LSR = -70, +6 km/s
+l= 90: peaks at v_LSR = -43, +3 km/s
+l=100: peaks at v_LSR = -53, -0 km/s
+l=110: peaks at v_LSR = -48, -2 km/s
+l=120: peaks at v_LSR = -47, -1 km/s
+l=130: peaks at v_LSR = -51, -6 km/s
+l=140: peaks at v_LSR = -40, -3 km/s
+l=150: peaks at v_LSR = -31, -5 km/s
+l=160: peaks at v_LSR = -17 km/s
+l=170: peaks at v_LSR = -9 km/s
