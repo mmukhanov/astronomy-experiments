@@ -11,7 +11,7 @@ _Last updated: 2026-11-27_
 |---|---|---|---|---|
 | [1](01-tess-s56-bright/) | sector 56, 2-min SPOC, bright stars | 400 | recovered HD 191939 b and TOI-5281.01; no new candidates | done |
 | [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
-| 3 | north CVZ, all years (sectors 14–86) → periods 40–100+ d | 216+ | — | **next** |
+| 3 | north CVZ, all years (sectors 14–86), single-event search + event matching → periods 40–100+ d and mono-transits | 192 stars with ≥ 20 sectors (5,182 light curves) | — | **running** (started 2026-11-27 10:07 CET) |
 | 4 | wider fields: south CVZ and neighbouring regions | 1000s | — | planned |
 
 ## Finds
