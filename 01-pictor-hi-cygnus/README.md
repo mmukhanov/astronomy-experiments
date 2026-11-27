@@ -1,68 +1,68 @@
-# 01 — Рукава Млечного Пути в линии водорода 21 см (PICTOR, Лебедь)
+# 01 — Milky Way spiral arms in the 21 cm hydrogen line (PICTOR, Cygnus)
 
-**Дата:** 2026-11-01, старт 15:48:52 UTC · **Длительность:** 600 с
-**Телескоп:** [PICTOR](https://pictortelescope.com) — 1.5-м радиотелескоп, Афины, неподвижно смотрит в зенит
-**ID наблюдения:** 13169936
+**Date:** 2026-11-01, start 15:48:52 UTC · **Duration:** 600 s
+**Telescope:** [PICTOR](https://pictortelescope.com) — 1.5 m radio telescope in Athens, fixed at zenith
+**Observation ID:** 13169936
 
-## Идея
+## Idea
 
-Межзвёздный нейтральный водород излучает на частоте 1420.406 МГц (21 см). Галактика вращается, поэтому газ в разных
-рукавах движется относительно нас с разной лучевой скоростью, и из-за эффекта Доплера его линия смещается по-разному.
-Глядя вдоль диска Галактики, мы видим не один пик, а несколько — по одному на каждый рукав на луче зрения.
+Neutral interstellar hydrogen emits at 1420.406 MHz (21 cm). The Galaxy rotates, so gas in different arms has
+different line-of-sight velocities and its line is Doppler-shifted by different amounts. Looking along the disk we
+see several peaks — one per arm crossed by the line of sight.
 
-Время выбрано так, чтобы зенит Афин проходил через плоскость Галактики в Лебеде (l ≈ 75°), где луч зрения
-пересекает местный рукав, рукав Персея и внешний рукав.
+The time was chosen so that the Athens zenith crossed the Galactic plane in Cygnus (l ≈ 75°), where the line of
+sight crosses the Local arm, the Perseus arm and the Outer arm.
 
-## Параметры наблюдения
+## Observation parameters
 
-| Параметр | Значение |
+| Parameter | Value |
 |---|---|
-| Центральная частота | 1420 МГц (форма принимает только целые) |
-| Полоса | 2.4 МГц |
-| Каналов | 2048 |
-| Бинов | 10000 (≈ 8.5 с на отсчёт) |
-| Длительность | 600 с (максимум формы) |
-| Направление (середина) | l = 75.0°, b = +2.2° |
+| Center frequency | 1420 MHz (the form accepts integers only) |
+| Bandwidth | 2.4 MHz |
+| Channels | 2048 |
+| Bins | 10000 (≈ 8.5 s per sample) |
+| Duration | 600 s (form maximum) |
+| Pointing (mid-observation) | l = 75.0°, b = +2.2° |
 
-## Обработка (`src/hi_analysis.py`)
+## Processing (`src/hi_analysis.py`)
 
-1. Частота и откалиброванная мощность из `data/spectrum.csv` (столбцы 1 и 4).
-2. Медианный фильтр по 21 каналу.
-3. Частота → топоцентрическая лучевая скорость по Доплеру.
-4. Поправка в систему LSR (барицентрическая + движение Солнца, Schönrich 2010): −1.6 км/с.
-5. Вычитание фона: медиана на участке +40…+250 км/с, где линии нет.
-6. Подгонка суммой трёх гауссиан.
-7. Скорость → расстояние по плоской кривой вращения (R₀ = 8.2 кпк, V₀ = 233 км/с).
+1. Frequency and calibrated power from `data/spectrum.csv` (columns 1 and 4).
+2. 21-channel median filter.
+3. Frequency → topocentric radial velocity (Doppler).
+4. Correction to LSR (barycentric + solar motion, Schönrich 2010): −1.6 km/s.
+5. Baseline: median over the line-free range +40…+250 km/s.
+6. Three-Gaussian fit.
+7. Velocity → distance with a flat rotation curve (R₀ = 8.2 kpc, V₀ = 233 km/s).
 
-Запуск: `python src/hi_analysis.py data/spectrum.csv results/hi_fit.png`
+Run: `python src/hi_analysis.py data/spectrum.csv results/hi_fit.png`
 
-## Результаты
+## Results
 
 ![fit](results/hi_fit.png)
 
-| Пик | v_LSR, км/с | R от центра, кпк | Расстояние, кпк | Интерпретация | Надёжность |
+| Peak | v_LSR, km/s | R from center, kpc | Distance, kpc | Interpretation | Reliability |
 |---|---|---|---|---|---|
-| 1 | +2.5 ± 0.1 | 8.1 | — (рядом) | Местный рукав (Orion spur) | высокая |
-| 2 | ≈ −20 | — | — | вероятно, рукав Персея | **низкая**: подгонка упёрлась в заданную границу |
-| 3 | −71.8 ± 0.2 | 12.0 | 11.2 | внешний рукав (или дальний край Персея) | пик реальный, расстояние ±1–2 кпк |
+| 1 | +2.5 ± 0.1 | 8.1 | — (nearby) | Local arm (Orion spur) | high |
+| 2 | ≈ −20 | — | — | probably Perseus arm | **low**: fit hit the imposed bound |
+| 3 | −71.8 ± 0.2 | 12.0 | 11.2 | Outer arm (or far side of Perseus) | peak is real, distance ±1–2 kpc |
 
-Ошибки — формальные ошибки подгонки, систематика модели вращения больше.
+Errors are formal fit errors; the rotation-model systematics are larger.
 
-## Ограничения и открытые вопросы
+## Limitations and open questions
 
-- Третий компонент заложен как гипотеза; явно в спектре видны два пика.
-- Пик −72 км/с близко к краю полосы, где падает чувствительность приёмника — форма могла исказиться.
-- Расстояние для пика 1 формула даёт 3.8 кпк, но это артефакт: при v ≈ 0 кинематическое расстояние не определено.
-- Общая мощность за 10 минут упала на ~11% (`data/time_series.csv`), вероятно дрейф усиления — не проверено.
+- The third component is a hypothesis; only two peaks are clearly visible.
+- The −72 km/s peak is close to the band edge where receiver sensitivity drops — its shape may be distorted.
+- For peak 1 the formula gives 3.8 kpc, but that is an artefact: kinematic distance is undefined at v ≈ 0.
+- Total power dropped by ~11% over 10 minutes (`data/time_series.csv`), probably gain drift — not verified.
 
-## Следующий шаг
+## Next step
 
-Серия наблюдений на [SALSA](https://salsa.oso.chalmers.se) (наводимые 2.3-м антенны, бесплатно) по долготам
-l = 30°…180° → кривая вращения Галактики.
+A longitude scan with [SALSA](https://salsa.oso.chalmers.se) (steerable 2.3 m dishes, free) → rotation curve
+(done in [02](../02-salsa-rotation-curve/)).
 
-## Файлы
+## Files
 
-- `data/spectrum.csv` — частота МГц, мощность, ошибка, откалиброванная мощность (как прислал PICTOR)
-- `data/time_series.csv` — время с, средняя мощность
-- `data/pictor_plot.png` — сводный график от PICTOR
-- `results/hi_fit.png`, `results/fit_output.txt` — результат обработки
+- `data/spectrum.csv` — frequency MHz, power, error, calibrated power (as delivered by PICTOR)
+- `data/time_series.csv` — time s, mean power
+- `data/pictor_plot.png` — PICTOR summary plot
+- `results/hi_fit.png`, `results/fit_output.txt` — processing output

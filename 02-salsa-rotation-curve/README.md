@@ -1,51 +1,52 @@
-# 02 — Кривая вращения Млечного Пути и карта рукавов (SALSA, 17 направлений)
+# 02 — Milky Way rotation curve and arm map (SALSA, 17 pointings)
 
-**Дата:** 2026-11-03, 15:02–15:42 UTC · **Телескоп:** [SALSA](https://salsa.oso.chalmers.se) **torre** — 2.3-м антенна, обсерватория Онсала, Швеция
-**Архив SALSA:** наблюдения 8148–8164
+**Date:** 2026-11-03, 15:02–15:42 UTC · **Telescope:** [SALSA](https://salsa.oso.chalmers.se) **torre** — 2.3 m dish, Onsala Space Observatory, Sweden
+**SALSA archive:** observations 8148–8164
 
-## Идея
+## Idea
 
-В отличие от PICTOR (эксперимент 01), антенну SALSA можно навести в любую точку. Сняли линию водорода 21 см
-в 17 направлениях вдоль плоскости Галактики: b = 0°, l = 10°, 20°, …, 170°.
+Unlike PICTOR (experiment 01), the SALSA dish can be pointed anywhere. We took 21 cm hydrogen spectra in
+17 directions along the Galactic plane: b = 0°, l = 10°, 20°, …, 170°.
 
-1. **Кривая вращения (метод касательной точки).** Для 0° < l < 90° луч зрения касается орбиты радиусом R = R₀·sin l.
-   Газ в этой точке движется прямо вдоль луча, поэтому даёт максимальную лучевую скорость. Отсюда V(R) = v_max + V₀·sin l.
-2. **Карта.** Каждый пик в спектре по модели плоского вращения переводим в расстояние и ставим точку на вид Галактики сверху.
+1. **Rotation curve (tangent-point method).** For 0° < l < 90° the line of sight is tangent to the orbit of radius
+   R = R₀·sin l. Gas there moves straight along the line of sight and gives the maximum radial velocity, so
+   V(R) = v_max + V₀·sin l.
+2. **Map.** Each spectral peak is converted to a distance with a flat rotation model and placed on a face-on view.
 
-## Наблюдения
+## Observations
 
-| Параметр | Значение |
+| Parameter | Value |
 |---|---|
-| Режим | Frequency-switched, RFI-фильтр включён |
-| Центр / опорная частота | 1420.4 / 1417.9 МГц |
-| Полоса, каналы | 2.5 МГц, 512 (≈1 км/с на канал) |
-| Интеграция | 120 с на точку |
-| Высота над горизонтом | от 8° (l=170°) до 68.5° (l=90°) |
+| Mode | Frequency-switched, RFI filter on |
+| Center / reference frequency | 1420.4 / 1417.9 MHz |
+| Bandwidth, channels | 2.5 MHz, 512 (≈1 km/s per channel) |
+| Integration | 120 s per pointing |
+| Elevation | from 8° (l = 170°) to 68.5° (l = 90°) |
 
-Данные: `data/lNNN.csv` — экспорт SALSA (заголовок с метаданными сохранён). Амплитуда округлена до 0.01,
-сетка частот/скоростей восстановлена (она линейная, проверено с точностью 1e-7 км/с).
+Data: `data/lNNN.csv` — SALSA export (metadata header kept). Amplitude rounded to 0.01; the frequency/velocity
+grid was reconstructed (it is linear, checked to 1e-7 km/s).
 
-## Обработка (`src/analysis.py`)
+## Processing (`src/analysis.py`)
 
-1. Скорость в системе LSR — уже в экспорте SALSA.
-2. Базовая линия: линейная подгонка по крыльям |v| > 190 км/с, шум (rms) — робастная оценка там же.
-3. Терминальная скорость: самый высокоскоростной канал с сигналом > 3σ (для l < 90°).
-4. Пики: `find_peaks` с значимостью > 8σ; расстояние по плоской кривой (R₀ = 8.2 кпк, V₀ = 233 км/с).
+1. LSR velocity is already in the SALSA export.
+2. Baseline: linear fit to the wings |v| > 190 km/s; robust rms from the same range.
+3. Terminal velocity: highest-velocity channel above 3σ (for l < 90°).
+4. Peaks: `find_peaks` with prominence > 8σ; distances from a flat rotation curve (R₀ = 8.2 kpc, V₀ = 233 km/s).
 
-Запуск: `python src/analysis.py data results`
+Run: `python src/analysis.py data results`
 
-## Результаты
+## Results
 
-### Спектры
+### Spectra
 ![spectra](results/spectra.png)
 
-Хорошо видно, как с ростом l основной пик уходит к нулю, а далёкий газ — к отрицательным скоростям
-(−50…−70 км/с при l = 50–130°: рукав Персея и внешний рукав).
+As l increases the main peak moves towards zero and distant gas towards negative velocities
+(−50…−70 km/s at l = 50–130°: Perseus and Outer arms).
 
-### Кривая вращения
+### Rotation curve
 ![rotation](results/rotation_curve.png)
 
-| l | v_term, км/с | R, кпк | V_rot, км/с |
+| l | v_term, km/s | R, kpc | V_rot, km/s |
 |---|---|---|---|
 | 10 | 60 | 1.4 | 100 |
 | 20 | 138 | 2.8 | 218 |
@@ -56,28 +57,28 @@
 | 70 | 38 | 7.7 | 257 |
 | 80 | 32 | 8.1 | 262 |
 
-**Главный вывод:** от 4 до 8 кпк скорость вращения не падает, а держится на ~250–260 км/с.
-Если бы почти вся масса была сосредоточена внутри 4 кпк, к 8 кпк скорость упала бы до ~175 км/с (пунктир).
+**Main result:** from 4 to 8 kpc the rotation speed does not drop; it stays at ~250–260 km/s.
+If almost all the mass were inside 4 kpc, it would fall to ~175 km/s at 8 kpc (dashed line).
 
-### Карта
+### Map
 ![map](results/galaxy_map.png)
 
-Заполненные точки — пики во внешней Галактике (однозначные расстояния). Видны две дуги: ближняя на 2–3 кпк
-от Солнца (l = 100–160°, рукав Персея) и дальняя на 10–13 кпк от центра (l = 50–90°, v ≈ −60…−70 км/с, внешний рукав).
-Полые кружки — внутренняя Галактика, где одной скорости соответствуют два расстояния (показаны оба).
+Filled points: peaks in the outer Galaxy (unique distances). Two arcs are visible: a near one 2–3 kpc from the Sun
+(l = 100–160°, Perseus arm) and a far one 10–13 kpc from the center (l = 50–90°, v ≈ −60…−70 km/s, Outer arm).
+Open circles: inner Galaxy, where one velocity maps to two distances (both shown).
 
-## Ограничения — честно
+## Limitations
 
-- **Это ещё не доказательство тёмной материи.** Внутри орбиты Солнца звёздный диск сам по себе даёт почти плоскую кривую.
-  Сильный аргумент — плоская кривая *за* орбитой Солнца, а её методом касательных не получить.
-- Абсолютный уровень V_rot завышен на ~10–25 км/с: метод «последний канал > 3σ» ловит крыло линии
-  (турбулентность газа, ширина луча ~7°). В литературе плоский участок ~220–240 км/с.
-- l = 10° (R = 1.4 кпк): занижено. Высота всего 12° (помехи от земли), а во внутренних 2–3 кпк
-  движение газа не круговое из-за бара Галактики.
-- Расстояния на карте зависят от модели плоского вращения, точность ±1–2 кпк.
-- Отнесение пиков к конкретным рукавам — интерпретация по известной структуре Галактики, а не независимый вывод.
+- **This is not yet evidence for dark matter.** Inside the solar circle the stellar disk alone produces a nearly flat curve.
+  The strong argument is a flat curve *outside* the solar circle, which the tangent method cannot reach.
+- Absolute V_rot is ~10–25 km/s too high: "last channel > 3σ" picks up the line wing (gas turbulence, ~7° beam).
+  Literature values for the flat part are ~220–240 km/s.
+- l = 10° (R = 1.4 kpc) is too low: elevation only 12° (ground pickup), and gas motion in the inner 2–3 kpc is
+  non-circular because of the Galactic bar.
+- Map distances depend on the flat rotation model, ±1–2 kpc.
+- Assigning peaks to specific arms is an interpretation based on known Galactic structure, not an independent result.
 
-## Следующий шаг
+## Next step
 
-Внешняя кривая вращения (R > R₀) — нужны независимые расстояния (например, по HII-областям) или
-метод «толщины слоя». Либо проще: повторить съёмку с шагом 5° и интеграцией 5 мин для чистых крыльев.
+Outer rotation curve (R > R₀) needs independent distances (e.g. HII regions) or the layer-thickness method.
+Simpler: repeat with 5° steps and 5-min integrations for cleaner line wings.

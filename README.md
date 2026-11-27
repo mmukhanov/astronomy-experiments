@@ -1,14 +1,20 @@
 # Astronomy experiments
 
-Любительские эксперименты с удалёнными телескопами и сырыми данными.
+Amateur experiments with remote telescopes and raw public data.
 
-| # | Эксперимент | Инструмент | Дата |
+## Single experiments
+
+| # | Experiment | Instrument | Date |
 |---|---|---|---|
-| 01 | [Рукава Млечного Пути в линии HI 21 см](01-pictor-hi-cygnus/) | PICTOR (радио, Афины) | 2026-11-01 |
-| 02 | [Кривая вращения Галактики и карта рукавов](02-salsa-rotation-curve/) | SALSA torre (радио, Онсала) | 2026-11-03 |
-| 03 | [Поиск транзитных экзопланет в TESS (BLS)](03-tess-bls-search/) | TESS, архив MAST | 2026-11-26 |
-| 04 | [Слабые звёзды у полюса эклиптики: 6 секторов подряд](04-tess-cvz-faint/) | TESS-SPOC FFI | 2026-11-26 |
+| 01 | [Milky Way spiral arms in the HI 21 cm line](01-pictor-hi-cygnus/) | PICTOR (radio, Athens) | 2026-11-01 |
+| 02 | [Galactic rotation curve and arm map](02-salsa-rotation-curve/) | SALSA torre (radio, Onsala) | 2026-11-03 |
 
-Текущий статус поиска: [STATUS.md](STATUS.md)
+## Projects
 
-Зависимости: `pip install -r requirements.txt`
+| Project | Description | Status |
+|---|---|---|
+| [exoplanet-search](exoplanet-search/) | BLS transit search in public TESS data | stage 3 next; 1 new eclipsing binary found |
+
+Each project keeps its own status in its folder README.
+
+Dependencies: `pip install -r requirements.txt`

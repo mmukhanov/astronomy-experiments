@@ -1,0 +1,43 @@
+# Exoplanet search in public TESS data
+
+A hobby project: search public TESS light curves for transiting planets with a self-written BLS pipeline that runs
+in a browser tab on the MAST archive.
+
+## Status
+
+_Last updated: 2026-11-27_
+
+| Stage | Data | Stars | Result | Status |
+|---|---|---|---|---|
+| [1](01-tess-s56-bright/) | sector 56, 2-min SPOC, bright stars | 400 | recovered HD 191939 b and TOI-5281.01; no new candidates | done |
+| [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
+| 3 | north CVZ, all years (sectors 14–86) → periods 40–100+ d | 216+ | — | **next** |
+| 4 | wider fields: south CVZ and neighbouring regions | 1000s | — | planned |
+
+## Finds
+
+| Object | What | Status |
+|---|---|---|
+| TIC 233206302 = TYC 4212-412-1 | detached EB, red giant + ~0.4 R☉ companion, P = 28.2915 d, eclipses 0.9% / 0.13% | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
+
+## Planet candidates
+
+_None yet._
+
+## Rejected signals (with reasons)
+
+| TIC | Reason |
+|---|---|
+| 44276538 | 2 dips in s56, not repeated in s83 |
+| 359497418, 468792279 | eclipsing binaries |
+| 236760180 | P = 0.84 d around a 12 R☉ giant — orbit inside the star |
+| 233209903 | residual of 1.62 d variability |
+| 233232973, 219116192, 236759538, 236759739 | instrument artefact at BTJD ≈ 3313.0–3313.7 (sector 74), seen in many stars |
+| 236759093 | harmonic of 0.79 d variability |
+| 219805155 | ~20 h dip at P = 3.85 d — not a transit; variability |
+
+## Pipeline notes
+
+- Sensitivity (v3): injected transits ≥ ~1100 ppm, periods up to 24 d, are recovered.
+- Detrending window must be ≥ 3× transit duration (stage 2 lesson).
+- Known artefact times in the north CVZ: BTJD ≈ 3313.0–3313.7 and 3318.95 (sector 74).
