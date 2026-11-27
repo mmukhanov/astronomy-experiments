@@ -18,7 +18,7 @@ _Last updated: 2026-11-27 10:45 CET_
 
 | Object | What | Status |
 |---|---|---|
-| TIC 233206302 = TYC 4212-412-1 | detached EB, red giant + ~0.4 R☉ companion, P = 28.2915 d, eclipses 0.9% / 0.13% | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
+| BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13% | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
 
 ## Planet candidates
 
