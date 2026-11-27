@@ -5,19 +5,20 @@ in a browser tab on the MAST archive.
 
 ## Status
 
-_Last updated: 2026-11-27 10:45 CET_
+_Last updated: 2026-11-27 12:10 CET_
 
 | Stage | Data | Stars | Result | Status |
 |---|---|---|---|---|
 | [1](01-tess-s56-bright/) | sector 56, 2-min SPOC, bright stars | 400 | recovered HD 191939 b and TOI-5281.01; no new candidates | done |
 | [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
 | [3](03-tess-cvz-allyears/) | north CVZ, all years (sectors 14–86), single-event search → long periods and mono-transits | 192 (5,182 light curves) | 11 mono-transit candidates, all rejected (gaps, momentum dumps, PDC artefacts) | done |
-| 4 | south CVZ (RA 86–94°, Dec −67.3…−65.8°), TESS-SPOC FFI sectors 1–69: BLS on best 6-sector block + single events with gap/SAP veto | 502 (6,044 light curves) | injection test 4/4 recovered (down to 1000 ppm) | **running** (started 2026-11-27 10:50 CET) |
+| [4](04-tess-south-cvz/) | south CVZ, TESS-SPOC FFI sectors 1–69: BLS on best 6-sector block + vetted single events | 502 (6,044 light curves) | no planet candidates; SPOC TCE on TIC 389569279 explained as probable blend; **new eccentric EB TIC 41336167** | done |
 
 ## Finds
 
 | Object | What | Status |
 |---|---|---|
+| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability — VSX package next |
 | BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13% | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
 
 ## Planet candidates
@@ -35,6 +36,9 @@ _None yet._
 | 233232973, 219116192, 236759538, 236759739 | instrument artefact at BTJD ≈ 3313.0–3313.7 (sector 74), seen in many stars |
 | 236759093 | harmonic of 0.79 d variability |
 | 219805155 | ~20 h dip at P = 3.85 d — not a transit; variability |
+| 389569279 | SPOC TCE (P = 5.829 d, SPOC listed 11.657 d); V-shaped ~11 h dip — probable blend with background giant TIC 389569260 |
+| 41233728, 41336928 | eclipsing binaries |
+| 389866447, 389868384, 389868551, 389566462 | stellar variability / physically impossible for a planet |
 
 ## Pipeline notes
 
