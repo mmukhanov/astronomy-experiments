@@ -5,14 +5,14 @@ in a browser tab on the MAST archive.
 
 ## Status
 
-_Last updated: 2026-11-27_
+_Last updated: 2026-11-27 10:45 CET_
 
 | Stage | Data | Stars | Result | Status |
 |---|---|---|---|---|
 | [1](01-tess-s56-bright/) | sector 56, 2-min SPOC, bright stars | 400 | recovered HD 191939 b and TOI-5281.01; no new candidates | done |
 | [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
-| 3 | north CVZ, all years (sectors 14–86), single-event search + event matching → periods 40–100+ d and mono-transits | 192 stars with ≥ 20 sectors (5,182 light curves) | — | **running** (started 2026-11-27 10:07 CET) |
-| 4 | wider fields: south CVZ and neighbouring regions | 1000s | — | planned |
+| [3](03-tess-cvz-allyears/) | north CVZ, all years (sectors 14–86), single-event search → long periods and mono-transits | 192 (5,182 light curves) | 11 mono-transit candidates, all rejected (gaps, momentum dumps, PDC artefacts) | done |
+| 4 | south CVZ, multi-sector BLS + single events with gap/SAP veto | ~500 | — | **next** |
 
 ## Finds
 
@@ -40,4 +40,5 @@ _None yet._
 
 - Sensitivity (v3): injected transits ≥ ~1100 ppm, periods up to 24 d, are recovered.
 - Detrending window must be ≥ 3× transit duration (stage 2 lesson).
-- Known artefact times in the north CVZ: BTJD ≈ 3313.0–3313.7 and 3318.95 (sector 74).
+- Known artefact times in the north CVZ: BTJD ≈ 3313.0–3313.7 and 3318.95 (sector 74); strong two-star events at 2897.65, 3314.2, 3519.1.
+- Single dips: reject anything within 0.5 d of a data gap or on flagged cadences; require the dip in SAP flux too (stage 3 lesson).
