@@ -5,7 +5,7 @@ in a browser tab on the MAST archive.
 
 ## Status
 
-_Last updated: 2026-11-27 12:10 CET_
+_Last updated: 2026-12-05 18:00 CET_
 
 | Stage | Data | Stars | Result | Status |
 |---|---|---|---|---|
@@ -13,13 +13,15 @@ _Last updated: 2026-11-27 12:10 CET_
 | [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
 | [3](03-tess-cvz-allyears/) | north CVZ, all years (sectors 14–86), single-event search → long periods and mono-transits | 192 (5,182 light curves) | 11 mono-transit candidates, all rejected (gaps, momentum dumps, PDC artefacts) | done |
 | [4](04-tess-south-cvz/) | south CVZ, TESS-SPOC FFI sectors 1–69: BLS on best 6-sector block + vetted single events | 502 (6,044 light curves) | no planet candidates; SPOC TCE on TIC 389569279 explained as probable blend; **new eccentric EB TIC 41336167** | done |
+| [5](05-gaia-dr4-crosscheck/) | Gaia DR4 (released 2026-12-02): orbits and variability flags of our finds | 2 | **Gaia DR4 orbit of BD+66 1046 is edge-on (i = 91.8°) and predicts our eclipses**; TIC 41336167 not recognised by Gaia as an EB | in progress (epoch photometry pending) |
+| 6 | Gaia DR4 photometric transit candidates (1,007) tested on TESS | — | — | planned |
 
 ## Finds
 
 | Object | What | Status |
 |---|---|---|
-| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability — VSX package next |
-| BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13% | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
+| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB — VSX package next |
+| BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13%; Gaia DR4 orbit: i = 91.8°, M2 = 0.37 M☉ | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
 
 ## Planet candidates
 

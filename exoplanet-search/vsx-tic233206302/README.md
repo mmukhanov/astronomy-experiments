@@ -2,6 +2,9 @@
 
 Eclipses discovered in TESS-SPOC FFI data (see [../02-tess-cvz-faint](../02-tess-cvz-faint/)).
 
+**Gaia DR4 update (2026-12-05):** the new Gaia DR4 orbit is edge-on (i = 91.8°) and predicts these eclipses —
+see [../05-gaia-dr4-crosscheck](../05-gaia-dr4-crosscheck/). The remarks below include it.
+
 **Novelty check (2026-11-27):**
 - SIMBAD (Harvard mirror, CDS was down): BD+66 1046, type *SB\** — a **known single-lined spectroscopic binary**
   from the Gaia DR3 non-single-star catalog (2022yCat.1357....0G) with **P = 28.295991 d**. Our eclipse period
@@ -32,7 +35,9 @@ Eclipses discovered in TESS-SPOC FFI data (see [../02-tess-cvz-faint](../02-tess
 
 ### Remarks (paste into the form)
 
-> Known SB1 (Gaia DR3 NSS, P = 28.295991 d); eclipses are new. Detached eclipsing binary with a K2 giant primary
+> Known SB1 (Gaia DR3 NSS, P = 28.295991 d); eclipses are new. Gaia DR4 astro-spectroscopic orbit (2026) gives
+> i = 91.8 +/- 2.3 deg, e = 0.026, omega = 19.7 deg (predicted secondary phase 0.516, observed ~0.515) and
+> M2 = 0.37 Msun, consistent with the observed eclipses. Detached eclipsing binary with a K2 giant primary
 > (TIC v8: Teff 4731 K, R = 4.79 Rsun, Tmag 8.75). Eclipse period 28.2915 +/- 0.0010 d agrees with the Gaia SB1 period.
 > Discovered in TESS-SPOC FFI PDCSAP light curves, sectors 58, 59, 60, 73–81, 85, 86 (2022–2024).
 > 9 primary eclipses timed (linear ephemeris rms 0.025 d). Primary eclipse depth 0.83–0.90% (0.009 mag)
