@@ -86,5 +86,5 @@ size, and a diluted background eclipsing binary can mimic them — so these are 
 
 1. Neighbour/dilution check (TIC stars within 2 TESS pixels) and centroid test on the SPOC/TESS-SPOC data.
 2. Phase-folded plots of every shortlisted signal (shape: U vs V).
-3. Submission as CTOIs on ExoFOP requires an ExoFOP account (Mikhail's manual step), or reporting the list to the
-   TESS team / Gaia DR4 exoplanet team.
+3. ~~Submit as CTOIs~~ — not possible: ExoFOP accepts community candidates only after peer-reviewed publication
+   (checked 2026-12-05, see [../SUBMIT.md](../SUBMIT.md)).

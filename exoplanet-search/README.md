@@ -18,16 +18,19 @@ _Last updated: 2026-12-05 19:30 CET_
 
 ## Finds
 
+How and where to register them: [SUBMIT.md](SUBMIT.md).
+
 | Object | What | Status |
 |---|---|---|
-| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB — VSX package next |
+| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB; primary 0.188 mag / secondary 0.046 mag | [VSX package](vsx-tic41336167/) ready — waiting for Mikhail to submit |
 | BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13%; Gaia DR4 orbit: i = 91.8°, M2 = 0.37 M☉ | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
 
 ## Planet candidates
 
 15 Gaia DR4 transit candidates independently detected in TESS, not TOIs/CTOIs, passing odd/even, secondary,
 duration and size checks — see [06-gaia-dr4-transits](06-gaia-dr4-transits/). Signals are Gaia's; our part is the
-TESS confirmation and vetting. Dilution and centroid checks still to do.
+TESS confirmation and vetting. Dilution and centroid checks still to do. They cannot be submitted as CTOIs
+(ExoFOP now requires a peer-reviewed publication — see [SUBMIT.md](SUBMIT.md)).
 
 ## Rejected signals (with reasons)
 
