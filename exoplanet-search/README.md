@@ -22,7 +22,7 @@ How and where to register them: [SUBMIT.md](SUBMIT.md).
 
 | Object | What | Status |
 |---|---|---|
-| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 11.6% / 3.5%, secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB; primary 0.188 mag / secondary 0.046 mag | [VSX package](vsx-tic41336167/) ready — waiting for Mikhail to submit |
+| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 16% / 4.2% (0.188 / 0.046 mag), secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB | [VSX package](vsx-tic41336167/) ready — waiting for Mikhail to submit |
 | BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13%; Gaia DR4 orbit: i = 91.8°, M2 = 0.37 M☉ | [VSX package](vsx-tic233206302/) ready — waiting for Mikhail to submit |
 
 ## Planet candidates

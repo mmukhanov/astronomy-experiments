@@ -56,11 +56,11 @@ and P = 11.3 d / 1000 ppm (SDE 20–30), periods correct to 0.002 d.
 | Star | T = 11.72, V = 12.21, Teff = 6267 K, R = 2.05 R☉ (TIC v8); RA 92.389306°, Dec −66.270897° (06 09 33.43 −66 16 15.2) |
 | Period | **44.65451 ± 0.00019 d** (6 primary + 9 secondary eclipses, 2019–2024) |
 | Min I | BJD_TDB 2458501.2408 ± 0.0033 |
-| Primary eclipse | ≈ 11.6%, ≈ 6 h |
-| Secondary eclipse | ≈ 3.5%, ≈ 6 h, at **phase 0.8004** → strongly eccentric orbit (e·cosω ≈ 0.47) |
+| Primary eclipse | ≈ 16% (0.188 mag), ≈ 7.7 h (re-measured 2026-12-05 on 30-min bins, all 19 sectors) |
+| Secondary eclipse | ≈ 4.2% (0.046 mag), ≈ 11.8 h, at **phase 0.8004** → strongly eccentric orbit (e·cosω ≈ 0.47) |
 | Catalogs | not in VSX (60″), not in the Villanova TESS EB catalog, SIMBAD: plain star `*` with no variability data; not a TOI/CTOI |
 
-Next: VSX package (as for BD+66 1046).
+VSX package: [../vsx-tic41336167](../vsx-tic41336167/).
 
 ## Result
 
