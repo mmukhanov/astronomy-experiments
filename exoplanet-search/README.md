@@ -5,7 +5,7 @@ in a browser tab on the MAST archive.
 
 ## Status
 
-_Last updated: 2026-12-05 18:00 CET_
+_Last updated: 2026-12-05 19:30 CET_
 
 | Stage | Data | Stars | Result | Status |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ _Last updated: 2026-12-05 18:00 CET_
 | [3](03-tess-cvz-allyears/) | north CVZ, all years (sectors 14–86), single-event search → long periods and mono-transits | 192 (5,182 light curves) | 11 mono-transit candidates, all rejected (gaps, momentum dumps, PDC artefacts) | done |
 | [4](04-tess-south-cvz/) | south CVZ, TESS-SPOC FFI sectors 1–69: BLS on best 6-sector block + vetted single events | 502 (6,044 light curves) | no planet candidates; SPOC TCE on TIC 389569279 explained as probable blend; **new eccentric EB TIC 41336167** | done |
 | [5](05-gaia-dr4-crosscheck/) | Gaia DR4 (released 2026-12-02): orbits and variability flags of our finds | 2 | **Gaia DR4 orbit of BD+66 1046 is edge-on (i = 91.8°) and predicts our eclipses**; TIC 41336167 not recognised by Gaia as an EB | in progress (epoch photometry pending) |
-| 6 | Gaia DR4 photometric transit candidates (1,007) tested on TESS | — | — | planned |
+| [6](06-gaia-dr4-transits/) | Gaia DR4 photometric transit candidates tested on TESS (SPOC/TESS-SPOC/QLP) | 920 | TESS sees 234 as transit-like, 254 as EB-like; **31 transit-like signals are not TOIs/CTOIs, 15 pass all checks** (hot-Jupiter size) | done; dilution/centroid checks next |
 
 ## Finds
 
@@ -25,7 +25,9 @@ _Last updated: 2026-12-05 18:00 CET_
 
 ## Planet candidates
 
-_None yet._
+15 Gaia DR4 transit candidates independently detected in TESS, not TOIs/CTOIs, passing odd/even, secondary,
+duration and size checks — see [06-gaia-dr4-transits](06-gaia-dr4-transits/). Signals are Gaia's; our part is the
+TESS confirmation and vetting. Dilution and centroid checks still to do.
 
 ## Rejected signals (with reasons)
 
