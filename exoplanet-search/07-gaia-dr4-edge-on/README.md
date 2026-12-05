@@ -174,5 +174,5 @@ that also have an orbit solution):
 
 1. Vet TIC 160302618 (long-period giant-size companion).
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
-3. ~~Eclipse fits~~ done (above). Next: Zenodo v3 with the fits; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+3. ~~Eclipse fits~~ done; Zenodo v3 with the fits published 2026-12-06, DOI [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204). Next: a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 

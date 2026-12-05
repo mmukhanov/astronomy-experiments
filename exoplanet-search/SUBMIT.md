@@ -6,7 +6,7 @@ Status of each find and the submission route (checked 2026-12-05).
 |---|---|---|---|
 | BD+66 1046 (TIC 233206302) — eclipses, P = 28.29 d | AAVSO VSX, "New Star" form | **submitted 2026-12-05 18:45 UTC**, status *New* (awaiting moderator) | done |
 | UCAC4 119-010379 (TIC 41336167) — eccentric EB, P = 44.65 d | AAVSO VSX, "New Star" form | **saved as draft 2026-12-05** — new-account submission limit reached; to be submitted from *My Submissions* when the limit lifts (drafts expire after 60 days) | Claude, in Mikhail's Chrome |
-| 53 new EBs from stage 7 (Gaia DR4 edge-on orbits × TESS) | Zenodo dataset | **published 2026-12-05, DOI 10.5281/zenodo.24874720; v2 with 156 confirmed + 26 flagged + 15 known: 10.5281/zenodo.24876885** | done; JAAVSO paper next |
+| 53 new EBs from stage 7 (Gaia DR4 edge-on orbits × TESS) | Zenodo dataset | **published 2026-12-05, DOI 10.5281/zenodo.24874720; v2 with 156 confirmed + 26 flagged + 15 known: 10.5281/zenodo.24876885; v3 with 155 confirmed + ephemerides: 10.5281/zenodo.24878204** | done; JAAVSO paper next |
 | 15 Gaia DR4 transit candidates confirmed in TESS | — | **cannot be registered as CTOIs** (see below) | — |
 
 ## VSX (the two eclipsing binaries)
