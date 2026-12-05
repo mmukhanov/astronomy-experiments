@@ -43,9 +43,18 @@ So most of the 487 are real eclipses at the Gaia orbital period, with an estimat
 depths, duration fits the orbit, fold SNR ≥ 8, not a TOI), 48 grade B, 15 grade C.
 Depths: >5 % in 118, 1–5 % in 102, 0.2–1 % in 40 (grade A); periods mostly 30–150 d.
 
-**Not yet checked:** the *TESS Ten Thousand* catalog (Kostov et al. 2025, 10,001 EBs from FFIs, 7,936 new) — its table
-is in the journal's machine-readable supplement, not yet retrieved. Until that check, these are **candidates for new
-eclipsing binaries**, not claimed discoveries. Visual vetting of each light curve is also still to do.
+**TESS Ten Thousand catalog** (Kostov et al. 2025, ApJS 279, 50; VizieR J/ApJS/279/50 via the Harvard mirror,
+checked 2026-12-05): **none** of the 326 is among its 7,936 new or 2,065 known EBs. 145 appear only in its table 2,
+a list of ~873,000 machine-flagged, unvetted targets without periods.
+Also checked: Justesen & Albrecht 2021 (J/ApJ/912/123) — none.
+
+## Visual vetting — 64 cleanest grade-A systems
+
+Both period-matched events of each system plotted from the TESS light curves (`results/vetted_clean64.csv`):
+**62 show clear eclipses at both predicted times**, 2 doubtful (#35 TIC 192757543 — atypical broad shape;
+#61 TIC 199397738 — first event at a data-gap edge, second in noisy data).
+9 of the 62 are already listed as CTOIs (community planet candidates — the dips are public, though not as EBs);
+**53 are confirmed, period-matched eclipsing binaries that are in no catalog we checked.**
 
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
@@ -90,9 +99,9 @@ that also have an orbit solution):
 
 ## Next steps
 
-1. Check the 318 against the TESS Ten Thousand catalog; vet TIC 160302618 (long-period giant-size companion).
-2. Visual vetting (phase plots) of grade A, starting with the 64 clean ones.
-3. If many remain new: timestamp the list on Zenodo, then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+1. Vet TIC 160302618 (long-period giant-size companion).
+2. Visual vetting of the remaining grade-A systems.
+3. Next: timestamp the list on Zenodo, then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
 The full 318-row table lives in the browser session (localStorage of mast.stsci.edu) and will be committed with the
 vetting step.
