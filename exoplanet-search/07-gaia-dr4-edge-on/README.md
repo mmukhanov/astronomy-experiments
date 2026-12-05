@@ -152,6 +152,6 @@ that also have an orbit solution):
 ## Next steps
 
 1. Vet TIC 160302618 (long-period giant-size companion).
-2. Publish the three tables as a new version of the Zenodo record.
+2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
 3. Eclipse-model fits for precise times/depths; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
