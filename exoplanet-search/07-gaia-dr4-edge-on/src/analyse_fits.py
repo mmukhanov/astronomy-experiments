@@ -3,8 +3,18 @@ import csv, json, math, statistics as st, sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent / 'results'
-fit = json.load(open(R / 'fit7.json'))
-pix = json.load(open(R / 'pix7.json'))
+num = lambda v: float(v) if v not in ('', None) else None
+fit = {}
+for r in csv.DictReader(open(R / 'fit7.csv')):
+    sec = {'phase': num(r['secPhase']), 'depPct': num(r['secDepPct']), 'snr': num(r['secSnr'])} if r['secSnr'] else None
+    fit[r['tic']] = {'P': num(r['P']), 'sP': num(r['sP']), 'T0': num(r['T0']), 'sT0': num(r['sT0']), 'nEcl': int(r['nEcl']), 'depPct': num(r['depPct']),
+                     'T14h': num(r['T14h']), 'ingressFrac': num(r['ingressFrac']), 'pipes': r['sectors'], 'sec': sec}
+pix = {}
+for r in csv.DictReader(open(R / 'pix7.csv')):
+    if r['offTargetPx'] == '':
+        pix[r['tic']] = {'err': 'no positive difference signal', 'snr': num(r['snr'])}; continue
+    pix[r['tic']] = {'sector': int(r['sector']), 'snr': num(r['snr']), 'offTargetPx': num(r['offTargetPx']), 'offOOTpx': num(r['offOOTpx']),
+                     'closerNeighbours': [c.split(' ') for c in r['closer'].split(';') if c]}
 gaia = json.load(open(R / 'gaia_orbit_params.json'))      # tic -> [P, sigP, e, sig_e, inc, solution]
 conj = json.load(open(R / 'gaia_conjunction_phases.json'))  # tic -> [phase of 2nd conjunction, e cos w, sig_e]
 

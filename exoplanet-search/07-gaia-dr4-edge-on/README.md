@@ -108,6 +108,27 @@ stricter re-check before publication.
 Expected chance coincidences in the confirmed list: about 3 % (from the control rate and the number of failures).
 Of the 53 in Zenodo v1: 42 confirmed, 8 moved to the flagged list, 2 known (IJspeert+2024), 1 removed earlier (Gaia `EP`).
 
+## Eclipse fits and pixel test (2026-12-06)
+
+**Eclipse fits** (`src/fit.js`): every TESS eclipse at the refined period (2-14 per system, median 3) fitted with a
+trapezoid x quadratic baseline; weighted linear ephemeris. Results: `results/fit7.csv`, merged table
+`results/new_eclipsing_binaries_fits.csv` (`src/analyse_fits.py`).
+
+- Periods 13.8-148.7 d, median uncertainty 0.00006 d (5 s).
+- TESS period vs Gaia DR4 period: within 2 sigma for 149 of 155, within 3 sigma for 154, median 0.6 sigma -
+  the Gaia DR4 period errors are realistic.
+- Depths 0.4-57 % (median 6 %, 60 above 10 %); durations 2-20 h (median 5.9 h).
+- **Secondary eclipse** searched within +-0.06 in phase of the second conjunction predicted by Gaia: found in 88
+  (SNR >= 7; 86 with SNR >= 10), median offset from the prediction 0.011 in phase. In 23 the second eclipse is deeper.
+
+**Difference-image test** (`src/pixel.js`, TESScut 11x11 cutouts, one sector, retried on two more when weak):
+151 of 155 with SNR >= 5; centroid of the lost light a median 0.13 px (2.8") from the Gaia position, 90 % within
+0.27 px. TIC 121124078 and 329342344: offset from the WCS of one sector, centroid on the light centroid (kept).
+**TIC 265493789 moved to the flagged list** (centroid 0.65 px = 14" off). Four shallow systems inconclusive (kept, noted).
+
+**Final: 155 confirmed, 27 flagged, 15 known with new periods.** Paper draft (JAAVSO): Claude Doc
+"155 new eclipsing binaries among Gaia DR4 binaries with edge-on orbits, found in TESS light curves".
+
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
 64 systems meet this; the 20 brightest:
@@ -153,5 +174,5 @@ that also have an orbit solution):
 
 1. Vet TIC 160302618 (long-period giant-size companion).
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
-3. Eclipse-model fits for precise times/depths; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+3. ~~Eclipse fits~~ done (above). Next: Zenodo v3 with the fits; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
