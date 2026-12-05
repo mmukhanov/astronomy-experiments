@@ -16,7 +16,9 @@ Status of each find and the submission route (checked 2026-12-05).
 3. VSX → **Submit** → **New Star Form**. For each star copy the fields and the remarks from its folder README,
    attach the two PNG files from the same folder, submit.
 4. Moderators reply by e-mail, usually within days to weeks; answers to likely questions are in the READMEs.
-   New accounts hit a submission limit after the first star; the form then offers "Draft only".
+   VSX allows only one submission awaiting review at a time ("You already have a submission awaiting review");
+   further stars can be saved with "Draft only" and submitted after the first one is reviewed. A submitted star
+   cannot be edited by the submitter while it awaits review; drafts can. Keep Remarks short (moderators ask for that).
    Drafts are deleted after 60 days.
 
 ## Why the Gaia DR4 candidates cannot go to ExoFOP as CTOIs
