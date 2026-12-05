@@ -56,6 +56,9 @@ Both period-matched events of each system plotted from the TESS light curves (`r
 9 of the 62 are already listed as CTOIs (community planet candidates — the dips are public, though not as EBs);
 **53 are confirmed, period-matched eclipsing binaries that are in no catalog we checked.**
 
+**Published on Zenodo (2026-12-05):** the 53 systems — DOI [10.5281/zenodo.24874720](https://doi.org/10.5281/zenodo.24874720)
+(`results/new_eclipsing_binaries_53.csv`).
+
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
 64 systems meet this; the 20 brightest:
