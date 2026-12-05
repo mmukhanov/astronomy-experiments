@@ -58,6 +58,9 @@ Both period-matched events of each system plotted from the TESS light curves (`r
 
 **Published on Zenodo (2026-12-05):** the 53 systems — DOI [10.5281/zenodo.24874720](https://doi.org/10.5281/zenodo.24874720)
 (`results/new_eclipsing_binaries_53.csv`).
+Post-publication checks (2026-12-05): no Gaia DR4 `ECL` class among the 53; SIMBAD lists 23 as SB*, none as an
+eclipsing binary; TIC 46744354 has Gaia variability class `EP` (Gaia saw transit-like dips). These caveats and the
+precision of the box-search times/depths were added to the record description.
 
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
