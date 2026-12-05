@@ -72,12 +72,41 @@ Post-checks on the 156 left:
   39297342, 191334391) — removed as already known to Gaia; 5 are `EP` (TIC 192845785, 418472409, 437291356,
   448983372, 14221036) — removed from the main list and kept as flagged.
 
-**145 more new eclipsing binaries.** Merged list with the first batch (TIC 46744354, `EP`, moved out for
-consistency): **197 systems** in `results/new_eclipsing_binaries_v2.csv`.
+**145 more new eclipsing binaries** passed these steps (197 with the first batch). All 197 then went through a
+stricter re-check before publication.
 
-Caveats as before: times, depths and durations come from a box search (±0.1 d, depths underestimated);
-TIC IDs above 700,000,000 (712989981, 708509698, 2053254774) can be TIC duplicate/artifact entries and need a
-check; blends and literature are not checked.
+## Re-check before the Zenodo update (2026-12-05)
+
+1. **Independent test with the Gaia orbit.** The Gaia DR4 orbit (t_periastron relative to `ref_epoch` J2017.5,
+   eccentricity, argument of periastron; ω from the Thiele–Innes elements where it is not given) predicts the two
+   conjunctions, the only times eclipses can happen. The period-match test uses only the event spacing; this one
+   tests the absolute timing. Measured: the phase distance of the TESS events from the nearest predicted conjunction.
+   | | within 0.02 in phase | within 0.05 in phase |
+   |---|---|---|
+   | 197 systems | **136** | **180** |
+   | random-phase control (200 shuffles) | 13.9 | 37.5 |
+   AstroSpectroSB1 solutions: 109 of 110 within 0.05. No system is off by more than 3σ.
+2. **Shared event times** (9 pairs of stars with events within 0.1 d, a possible TESS systematic): every one of those
+   stars matches its own Gaia ephemeris, so these are coincidences.
+3. **TIC records:** 3 duplicate TIC entries (712989981 → 4207747, 820607561 → 183513288, 708509698 → 33555706) and
+   1 split entry (192112885). All four have a second star within 1.5–3.2″, unresolved by TESS.
+4. **TOI/CTOI by position** (42″, both lists, positive control passed): no match.
+5. **More catalogs by position** (VizieR, 30″): IJspeert+2024 TESS OBAF EBs (J/A+A/691/A242), ASAS-SN, ZTF (Chen+2020),
+   ATLAS (Heinze+2018), WISE (Chen+2018), GCVS/NSV, Kepler EBs, Gaia DR3 `veb`, VSX copy.
+   **15 are already in the IJspeert+2024 EB catalogue** (mostly without a period; 2 of them were in Zenodo v1).
+   Three have a known short-period EB 21–26″ away. NSV 00431 = TIC 102073117 (suspected variable, no type),
+   4 ATLAS "dubious" and 2 ZTF suspected variables — kept, with notes.
+
+**Final classification** (`results/`):
+
+| File | Systems | Rule |
+|---|---|---|
+| `new_eclipsing_binaries_confirmed.csv` | **156** | not in any catalog, Gaia ephemeris offset < 0.05 in phase with σ < 0.1, no close companion or known EB neighbour |
+| `eclipsing_binary_candidates_flagged.csv` | 26 | ephemeris test failed (15) or uninformative (6), close visual companion (4: duplicates + split), known EB neighbour (2 + 1 with a failed test) |
+| `known_eclipsing_binaries_with_gaia_period.csv` | 15 | in IJspeert+2024; we add the Gaia period confirmed by TESS |
+
+Expected chance coincidences in the confirmed list: about 3 % (from the control rate and the number of failures).
+Of the 53 in Zenodo v1: 42 confirmed, 8 moved to the flagged list, 2 known (IJspeert+2024), 1 removed earlier (Gaia `EP`).
 
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
@@ -123,6 +152,6 @@ that also have an orbit solution):
 ## Next steps
 
 1. Vet TIC 160302618 (long-period giant-size companion).
-2. Publish the 197-system list as a new version of the Zenodo record.
+2. Publish the three tables as a new version of the Zenodo record.
 3. Eclipse-model fits for precise times/depths; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
