@@ -32,8 +32,9 @@ Not resolved yet; a joint fit of Gaia epoch radial velocities with the TESS ecli
 - **No orbit solution** in any Gaia DR4 non-single-star table, not in `vari_eclipsing_binary`.
 - Gaia flags it only as `VARIABLE`, best class `SOLARLIKE` (score 0.002) — **Gaia did not recognise it as an
   eclipsing binary**. Our TESS discovery remains new.
-- Epoch photometry exists (`has_epoch_photometry = true`) but the Gaia data server timed out repeatedly on
-  2026-12-05 (heavy load three days after the release). **To do:** retry and check the Gaia G points at our
+- Epoch photometry exists (`has_epoch_photometry = true`) but could not be downloaded on 2026-12-05: the Gaia
+  data server timed out (16:00 CET), then answered `401 Unauthorized – Credentials expiration` and timed out again
+  (19:10 CET). DR3 requests to the same server work, so it is the DR4 DataLink service under release-week load. **To do:** retry and check the Gaia G points at our
   ephemeris (P = 44.65451 d, Min I BJD_TDB 2458501.2408, secondary at phase 0.8004).
 
 ## Next stage (planned): Gaia DR4 transit candidates × TESS
