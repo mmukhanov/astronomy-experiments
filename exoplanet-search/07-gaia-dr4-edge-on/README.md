@@ -76,12 +76,21 @@ eclipsing binaries**, not claimed discoveries. Visual vetting of each light curv
 
 ## Planet / brown-dwarf candidates
 
-Of the 368 Gaia astrometric candidates, the period-matched TESS events found are all **stellar eclipses** (depths
-0.7–37 %), i.e. the companions are stars, not planets; one is TOI-4695.01. No transiting planet found.
+6 of the 368 Gaia candidates show period-matched TESS events (all are Gaia photometric-transit candidates `Gaia-TROI-…`
+that also have an orbit solution):
+
+| TIC | Gaia ID | Tmag | R★ (R☉) | P (d) | depths (ppm) | companion size | note |
+|---|---|---|---|---|---|---|---|
+| 437291356 | TROI-01041 | 12.2 | 1.06 | 14.937 | 369,821 / 366,174 | ~70 R⊕ | stellar eclipse |
+| 448983372 | TROI-01238 | 12.2 | 1.81 | 18.989 | 83,673 / 74,552 | ~57 R⊕ | stellar eclipse |
+| 418472409 | TROI-01222 | 13.4 | 0.85 | 35.737 | 135,179 / 125,761 | ~34 R⊕ | stellar eclipse |
+| 14221036 | TROI-01113 | 11.3 | 1.87 | 54.996 | 216,863 / 241,843 | ~100 R⊕ | stellar eclipse (period match weak: offset 1.3 d) |
+| 139550876 | TROI-00729 | 12.4 | 0.85 | 35.772 | 17,118 / 16,733 | ~12 R⊕ | already **TOI-4695.01** (PC) |
+| **160302618** | TROI-00998 | 12.4 | 1.65 | 52.656 | 9,115 / 6,626 | **~17 R⊕** | **not a TOI** — giant planet / brown dwarf / low-mass star size; depths differ, needs vetting |
 
 ## Next steps
 
-1. Check the 318 against the TESS Ten Thousand catalog.
+1. Check the 318 against the TESS Ten Thousand catalog; vet TIC 160302618 (long-period giant-size companion).
 2. Visual vetting (phase plots) of grade A, starting with the 64 clean ones.
 3. If many remain new: timestamp the list on Zenodo, then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
