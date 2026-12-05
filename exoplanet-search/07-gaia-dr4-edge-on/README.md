@@ -1,0 +1,89 @@
+# Stage 7 — eclipses in TESS for Gaia DR4 binaries seen edge-on
+
+**Date:** 2026-12-05 · **Idea:** Gaia DR4 publishes orbits (period, inclination) for hundreds of thousands of binaries.
+Where the inclination is close to 90°, eclipses are expected; BD+66 1046 (stage 5) was such a case. We look for those
+eclipses in TESS. **Status: first pass done; novelty check against the TESS Ten Thousand catalog still open.**
+
+## Selection (Gaia archive TAP, `gaiadr4.nss_two_body_orbit`)
+
+- inclination 80–100°, σ(i) < 3°, period 0.5–150 d, solution type **not** `Eclipsing*` (Gaia did not see eclipses);
+- geometric cut: |90° − i| − σ(i) < asin(3 R☉ / a), a from Kepler's law with M = 1.5 M☉;
+- G < 13.5 → **3,708 binaries**;
+- plus **368** Gaia DR4 astrometric planet / brown-dwarf candidates (`gaia_exoplanet_candidates` with an orbit) whose
+  inclination allows a transit.
+
+## TESS search (`src/stage7.js`, browser tab on mast.stsci.edu)
+
+Per star: nearest TIC star (3.6″), up to 6 sectors (SPOC 2-min > TESS-SPOC > QLP), 20-min bins, running-median detrend
+(window 1–3 d); single-event box search with durations 0.3/0.6/1 × the maximum eclipse duration for the Gaia orbit,
+gap veto (0.5 d) and a SAP-flux check; for P ≤ 40 d also a box fold at the Gaia period.
+**Positive control:** BD+66 1046 recovered (single events SNR 170, fold SNR 233).
+
+**Key test — the eclipses must repeat at the Gaia period.** A star counts as detected when two events with SNR ≥ 10 are
+separated by an integer number of Gaia periods (tolerance max(0.1 d, 2σ_P·n)) and the star shows ≤ 8 events.
+Control: the same test with fake periods (P×1.371, P×0.823).
+
+| | real Gaia P | fake P×1.371 | fake P×0.823 |
+|---|---|---|---|
+| systems passing | **487** | 32 | 114 |
+
+So most of the 487 are real eclipses at the Gaia orbital period, with an estimated 7–23 % chance matches.
+
+## Novelty filters
+
+| Check | Removed |
+|---|---|
+| Gaia DR3/DR4 `vari_eclipsing_binary` | 25 |
+| VSX (15″) — any variable type | 87 (31 of them already listed as eclipsing) |
+| duplicates (same star, two orbit solutions) | 59 |
+| Prša et al. 2022 TESS EB catalog (sectors 1–26, MAST HLSP `tess-ebs`) | 8 |
+| TOI / CTOI | flagged, kept in grade C |
+
+**Result: 318 systems not in VSX, Gaia EB tables or the Prša catalog** — 255 grade A (both events SNR ≥ 15, consistent
+depths, duration fits the orbit, fold SNR ≥ 8, not a TOI), 48 grade B, 15 grade C.
+Depths: >5 % in 118, 1–5 % in 102, 0.2–1 % in 40 (grade A); periods mostly 30–150 d.
+
+**Not yet checked:** the *TESS Ten Thousand* catalog (Kostov et al. 2025, 10,001 EBs from FFIs, 7,936 new) — its table
+is in the journal's machine-readable supplement, not yet retrieved. Until that check, these are **candidates for new
+eclipsing binaries**, not claimed discoveries. Visual vetting of each light curve is also still to do.
+
+## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
+
+64 systems meet this; the 20 brightest:
+
+| TIC | Tmag | P_Gaia (d) | i (°) | Gaia solution | depth (%) | dur (h) | min SNR |
+|---|---|---|---|---|---|---|---|
+| 51099561 | 7.8 | 34.034 | 89.6 | AstroSpectroSB1 | 0.73 | 5.9 | 126 |
+| 405522482 | 7.9 | 29.122 | 93.3 | AstroSpectroSB1 | 0.91 | 5.1 | 174 |
+| 417777495 | 8.6 | 25.416 | 96.1 | AstroSpectroSB2 | 0.29 | 4.0 | 40 |
+| 331507968 | 9.3 | 24.682 | 90.2 | OrbitalAlternative | 0.74 | 4.0 | 70 |
+| 399543015 | 9.5 | 21.723 | 91.3 | Orbital | 8.85 | 4.6 | 174 |
+| 146612375 | 9.5 | 22.324 | 87.3 | OrbitalAlternative | 0.95 | 2.2 | 97 |
+| 212439923 | 10.0 | 15.875 | 92.2 | AstroSpectroSB1 | 8.95 | 7.0 | 653 |
+| 11171608 | 10.0 | 35.425 | 92.2 | AstroSpectroSB1 | 6.23 | 8.4 | 678 |
+| 418644719 | 10.0 | 45.362 | 91.8 | AstroSpectroSB1 | 2.65 | 7.9 | 276 |
+| 200743349 | 10.0 | 26.535 | 92.1 | OrbitalAlternative | 9.11 | 2.4 | 707 |
+| 455491894 | 10.1 | 57.366 | 87.0 | Orbital | 1.55 | 4.9 | 147 |
+| 380095001 | 10.2 | 97.633 | 86.8 | OrbitalAlternative | 0.90 | 7.4 | 122 |
+| 36728564 | 10.2 | 12.108 | 85.9 | Orbital | 0.97 | 2.5 | 66 |
+| 257691374 | 10.3 | 42.926 | 91.0 | Orbital | 6.03 | 3.0 | 356 |
+| 131969869 | 10.3 | 37.800 | 90.3 | Orbital | 3.66 | 3.3 | 202 |
+| 192973862 | 10.3 | 19.211 | 87.7 | AstroSpectroSB1 | 0.94 | 2.3 | 65 |
+| 372183259 | 10.4 | 42.692 | 86.6 | Orbital | 7.65 | 3.8 | 567 |
+| 450218810 | 10.4 | 24.173 | 89.7 | AstroSpectroSB1 | 1.24 | 6.9 | 97 |
+| 241671730 | 10.5 | 48.619 | 88.7 | AstroSpectroSB1 | 24.0 | 3.1 | 979 |
+| 231969683 | 10.7 | 21.978 | 87.6 | AstroSpectroSB1 | 1.11 | 2.6 | 58 |
+
+## Planet / brown-dwarf candidates
+
+Of the 368 Gaia astrometric candidates, the period-matched TESS events found are all **stellar eclipses** (depths
+0.7–37 %), i.e. the companions are stars, not planets; one is TOI-4695.01. No transiting planet found.
+
+## Next steps
+
+1. Check the 318 against the TESS Ten Thousand catalog.
+2. Visual vetting (phase plots) of grade A, starting with the 64 clean ones.
+3. If many remain new: timestamp the list on Zenodo, then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+
+The full 318-row table lives in the browser session (localStorage of mast.stsci.edu) and will be committed with the
+vetting step.
