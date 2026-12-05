@@ -62,6 +62,23 @@ Post-publication checks (2026-12-05): no Gaia DR4 `ECL` class among the 53; SIMB
 eclipsing binary; TIC 46744354 has Gaia variability class `EP` (Gaia saw transit-like dips). These caveats and the
 precision of the box-search times/depths were added to the record description.
 
+## Visual vetting — remaining 191 grade-A systems (2026-12-05)
+
+Same procedure as for the first 64: 165 confirmed, 22 doubtful, 4 rejected. Of the 165, 9 are already CTOIs.
+Post-checks on the 156 left:
+
+- SIMBAD (Harvard mirror): 1 already listed as EB* (TIC 451598465) — removed.
+- Gaia DR4 `all_source_flags.phot_variable_best_class`: 5 are `ECL` (TIC 321912132, 309409885, 288674608,
+  39297342, 191334391) — removed as already known to Gaia; 5 are `EP` (TIC 192845785, 418472409, 437291356,
+  448983372, 14221036) — removed from the main list and kept as flagged.
+
+**145 more new eclipsing binaries.** Merged list with the first batch (TIC 46744354, `EP`, moved out for
+consistency): **197 systems** in `results/new_eclipsing_binaries_v2.csv`.
+
+Caveats as before: times, depths and durations come from a box search (±0.1 d, depths underestimated);
+TIC IDs above 700,000,000 (712989981, 708509698, 2053254774) can be TIC duplicate/artifact entries and need a
+check; blends and literature are not checked.
+
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
 64 systems meet this; the 20 brightest:
@@ -106,8 +123,6 @@ that also have an orbit solution):
 ## Next steps
 
 1. Vet TIC 160302618 (long-period giant-size companion).
-2. Visual vetting of the remaining grade-A systems.
-3. Next: timestamp the list on Zenodo, then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+2. Publish the 197-system list as a new version of the Zenodo record.
+3. Eclipse-model fits for precise times/depths; then a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
-The full 318-row table lives in the browser session (localStorage of mast.stsci.edu) and will be committed with the
-vetting step.
