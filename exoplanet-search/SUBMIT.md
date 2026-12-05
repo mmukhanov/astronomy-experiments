@@ -4,18 +4,20 @@ Status of each find and the submission route (checked 2026-12-05).
 
 | Find | Where | Ready? | Who does it |
 |---|---|---|---|
-| BD+66 1046 (TIC 233206302) — eclipses, P = 28.29 d | AAVSO VSX, "New Star" form | yes — [vsx-tic233206302](vsx-tic233206302/) | Mikhail (needs AAVSO account) |
-| UCAC4 119-010379 (TIC 41336167) — eccentric EB, P = 44.65 d | AAVSO VSX, "New Star" form | yes — [vsx-tic41336167](vsx-tic41336167/) | Mikhail (same account) |
+| BD+66 1046 (TIC 233206302) — eclipses, P = 28.29 d | AAVSO VSX, "New Star" form | **submitted 2026-12-05 18:45 UTC**, status *New* (awaiting moderator) | done |
+| UCAC4 119-010379 (TIC 41336167) — eccentric EB, P = 44.65 d | AAVSO VSX, "New Star" form | **saved as draft 2026-12-05** — new-account submission limit reached; to be submitted from *My Submissions* when the limit lifts (drafts expire after 60 days) | Claude, in Mikhail's Chrome |
 | 15 Gaia DR4 transit candidates confirmed in TESS | — | **cannot be registered as CTOIs** (see below) | — |
 
 ## VSX (the two eclipsing binaries)
 
-1. Register at AAVSO (free): https://www.aavso.org/user/register — confirm the e-mail.
-2. Log in to VSX with the same account: https://www.aavso.org/vsx
+1. **VSX has its own account, separate from the AAVSO account**: register at https://vsx.aavso.org/index.php?view=registration.top
+   (user name 6–12 characters) and log in at https://vsx.aavso.org/index.php?view=login.top
+2. The first visit to Submit shows a one-time notice ("I Have Read This"); then choose the **New Star Form**.
 3. VSX → **Submit** → **New Star Form**. For each star copy the fields and the remarks from its folder README,
    attach the two PNG files from the same folder, submit.
 4. Moderators reply by e-mail, usually within days to weeks; answers to likely questions are in the READMEs.
-   Rule to remember: max 5 new-star submissions per week; drafts are deleted after 60 days.
+   New accounts hit a submission limit after the first star; the form then offers "Draft only".
+   Drafts are deleted after 60 days.
 
 ## Why the Gaia DR4 candidates cannot go to ExoFOP as CTOIs
 
