@@ -1,6 +1,6 @@
 # Stage 8 — eclipses in TESS for the Gaia DR4 orbits that stage 7 left out
 
-**Started:** 2026-12-06 · **Status (2026-12-06 19:30): TESS search done, vetting in progress.**
+**Started:** 2026-12-06 · **Status (2026-12-06 21:40): vetting done except the SIMBAD check (SIMBAD unreachable today). Results preliminary.**
 
 ## Why
 
@@ -36,16 +36,31 @@ n = 4 periods apart, offset 0.003 d; fold SNR 224).
    "download failed" and retried; the run restarted with 2 workers.
 2. Novelty filters (Gaia/VSX/Prša/TESS Ten Thousand/IJspeert), ephemeris test, eclipse fits, pixel test — as in stage 7.
 
-## Results so far (2026-12-06)
+## Results (2026-12-06, preliminary)
 
 | Step | Systems |
 |---|---|
-| Orbits searched | 5,718 of 5,836 (265 with failed TESS downloads being retried one by one) |
-| Two events separated by a whole number of Gaia periods | **1,003** (controls with false periods: 171 at 1.371 P, 399 at 0.823 P) |
-| Gaia ephemeris test: events at a conjunction predicted by the Gaia orbit (< 0.05 in phase, σ < 0.1) | **635 pass**, 125 fail, 243 uninformative (random-phase control: ~150 of the 760 informative would pass by chance) |
-| Source also has a Gaia `EclipsingBinary` solution | 15 (removed: Gaia already knows they eclipse) |
-| In `gaiadr4.vari_eclipsing_binary` | 91 of the 625 others (removed) |
-| TOI / CTOI | 21 of the remaining 534 (removed), among them TOI-1338 — the known circumbinary-planet host, a useful positive control |
+| Orbits searched in TESS | 5,836 (after re-running failed downloads and sectors lost to unreadable SPOC files) |
+| Two events a whole number of Gaia periods apart | 1,003 in the first pass + 85 after re-downloading + 37 after the pipeline fall-back (controls with false periods: 171 and 399 for the first pass) |
+| Gaia ephemeris test passed | 635 + 41 + 19 (random-phase control: ~150 of the first 760 informative ones would pass by chance) |
+| Gaia already classifies them as eclipsing (`EclipsingBinary` solution or `vari_eclipsing_binary`) | 106 + 7 removed |
+| In a variable-star catalogue within 3″ (VSX, Gaia DR3 EB, Prša+2022, IJspeert+2024 EB list, TESS Ten Thousand EB tables, ASAS-SN, ZTF, ATLAS, WISE, GCVS, Kepler EB) | removed (238 in the first pass) |
+| TOI / CTOI | removed (9 + 1), among them TOI-1338, the known circumbinary-planet host |
+| Not in any catalogue checked → eclipse fits + difference-image test | **297** |
+| Already reported in stage 7 | 1 |
+| Flagged | 63: pixel test inconclusive 21, catalogued variable 6-15″ away 19, light lost off target 17, eclipse depths differ by more than ×2 15, TESS period > 3σ from Gaia 5, fewer than 2 full eclipses 4 (one system can have several reasons) |
+| **Pass every test** | **232** |
 
-Running: VizieR cross-match within 30″ (VSX, Gaia DR3 EB, Prša+2022, IJspeert+2024 EB list, ASAS-SN, ZTF, ATLAS, WISE,
-GCVS, Kepler EB, TESS Ten Thousand) and the Gaia DR4 variability classifier. Then eclipse fits and the pixel test.
+The 232 (`results/stage8_vetting.csv`, class = `confirmed`): periods 2.8-144 d (median 27 d, 8 shorter than 10 d), eclipse depth
+median 8 % (102 deeper than 10 %), T median 11.8 (21 brighter than T = 10); TESS period within 2σ of Gaia for 219; secondary
+eclipse (SNR ≥ 7) in 135, median 0.012 in phase from the conjunction predicted by Gaia. Their binarity is known from Gaia;
+the eclipses are not in the catalogues listed above.
+
+Caveats before publishing:
+- **SIMBAD not checked yet** (unreachable 2026-12-06). Bright, short-period, deep systems such as TIC 415708801 (T = 7.6,
+  P = 6.7 d, depth 11 %) and 273026743 (T = 8.5, P = 2.8 d) are the most likely to be known under another name.
+- Catalogue matches used 3″; variables 6-15″ away were flagged, not removed.
+- Most of these are not grazing: the eclipses are deep. They were outside stage 7 because of the stage-7 cuts
+  (σ(i) < 3°, G < 13.5, a single 3 R☉ size for every star), not because they are shallow.
+- Found while checking: `J/ApJS/279/50/table2` (TESS Ten Thousand) lists ~900,000 *unvetted targets*, not eclipsing binaries; stage 8
+  does not count it as "known". To check whether stage 7 did.
