@@ -21,10 +21,26 @@ Each task, once started, gets its own project folder with its own status README;
       TIC 405522482 (T = 7.9, depth ~1 %) — to observe them ourselves.
 - [ ] **Gallery page**: all 183 systems with a sky image (hips2fits cutout), TESS light curve and parameters.
 
+## Back to exoplanets
+
+No new planets so far: stages 1-7 found eclipsing binaries, and the two best planet-like signals are Gaia's own
+transit candidates. Ways back to planets, ordered by chance:
+
+- [ ] **Circumbinary planets around our 183 eclipsing binaries.** Kepler's circumbinary planets orbit binaries with
+      P = 7-41 d; TESS has found only a few. Our systems have P = 14-149 d and precise ephemerides: mask the eclipses,
+      search the residual light curves for extra transits (over one or both stars, non-periodic for circumbinary orbits)
+      and for eclipse-timing variations.
+- [ ] **Planet or not: TIC 190943559 and TIC 146812393** (Gaia transit candidates that pass all TESS checks,
+      18-21 R⊕). Gaia DR4 publishes per-epoch radial velocities for bright stars: check whether they constrain the
+      companion mass (hot Jupiter vs brown dwarf vs low-mass star).
+- [ ] **Transits of Gaia astrometric planet candidates (368)** — already tested in stage 7 without a planet-like match;
+      low chance, only worth repeating with new TESS sectors.
+
 ## New searches — highest chance
 
-- [ ] **Grazing eclipses at lower inclinations.** Stage 7 used Gaia DR4 orbits with i close to 90°. Extend to
-      i = 80-88° (thousands more orbits): shallow, V-shaped eclipses that catalogs may have missed. Pipeline exists.
+- [ ] **Grazing eclipses / stars excluded from stage 7** — *in progress, [stage 8](../exoplanet-search/08-gaia-dr4-grazing/)*:
+      Gaia DR4 orbits with i = 60-120° that stage 7 cut (giants, σ(i) = 3-8°, G = 13.5-14.5), eclipse condition from each
+      star's own Gaia radius; 5,836 orbits with eclipse probability ≥ 0.5 being searched in TESS.
 - [ ] **Gaia epoch photometry, reversed.** Systems whose Gaia DR4 per-epoch photometry shows dips at the orbital
       period but which are not flagged as eclipsing. Gaia's resolution rules out blends that TESS cannot.
 - [ ] **Changing eclipse depth / disappearing eclipses** (orbit precessing because of a third body): compare early
