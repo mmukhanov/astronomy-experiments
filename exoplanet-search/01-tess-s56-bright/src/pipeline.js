@@ -6,9 +6,12 @@
 // ---------- FITS (binary table) reader ----------
 function parseFits(buf) {
   const u8 = new Uint8Array(buf), dv = new DataView(buf); let off = 0;
+  // A failed download (HTML error page, truncated file) has no END card: refuse it instead of looping forever.
+  if (String.fromCharCode(...u8.subarray(0, 6)) !== 'SIMPLE') throw new Error('not a FITS file');
   const readHdr = () => {
     const h = {};
-    while (true) {
+    for (let blk = 0; blk < 200; blk++) {
+      if (off + 2880 > u8.length) throw new Error('truncated FITS header');
       for (let i = 0; i < 36; i++) {
         const c = String.fromCharCode(...u8.subarray(off + i * 80, off + i * 80 + 80));
         const k = c.slice(0, 8).trim();
@@ -23,6 +26,7 @@ function parseFits(buf) {
       }
       off += 2880;
     }
+    throw new Error('FITS header without END');
   };
   const h0 = readHdr(), h1 = readHdr();
   const sz = { D: 8, E: 4, J: 4, I: 2, B: 1, L: 1, K: 8 }; const cols = {}; let pos = 0;

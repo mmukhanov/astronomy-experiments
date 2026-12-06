@@ -30,5 +30,8 @@ n = 4 periods apart, offset 0.003 d; fold SNR 224).
 
 ## Next
 
-1. Finish the run; re-run the "few points" failures (26 % of the first 98 — probably download failures under load).
+1. Finish the run. The first attempt froze the browser tab after 98 stars: a failed download (not a FITS file) made
+   `parseFits()` loop forever, and the same broken downloads showed up as "few points" (26 %). Fixed 2026-12-06:
+   `parseFits()` refuses non-FITS / truncated files (`../01-tess-s56-bright/src/pipeline.js`), failures are logged as
+   "download failed" and retried; the run restarted with 2 workers.
 2. Novelty filters (Gaia/VSX/Prša/TESS Ten Thousand/IJspeert), ephemeris test, eclipse fits, pixel test — as in stage 7.
