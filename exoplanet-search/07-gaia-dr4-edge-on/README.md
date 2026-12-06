@@ -129,6 +129,32 @@ trapezoid x quadratic baseline; weighted linear ephemeris. Results: `results/fit
 **Final: 155 confirmed, 27 flagged, 15 known with new periods.** Paper draft (JAAVSO): Claude Doc
 "155 new eclipsing binaries among Gaia DR4 binaries with edge-on orbits, found in TESS light curves".
 
+## Physical parameters (2026-12-06)
+
+`src/physical_params.py` → `results/physical_parameters.csv`. Masses come from Gaia DR4 `nss_masses`
+(`results/gaia_masses.csv`: m1 from the Gaia isochrone fit, m2 from the orbit); nothing here is a new measurement
+of mass. What the TESS eclipses add is the size of the stars relative to the orbit:
+(R1+R2)/a from the eclipse duration, using the Gaia e and ω and the true anomaly at the observed conjunction
+(Winn 2010, eqs. 14-16). The impact parameter is unknown, so b = 0 is assumed and the value is a **lower limit**.
+
+- m2 known for 144 of 155 (11 have `ORBITAL_M1`/`SB1_M1`, which give m2 only as a range).
+  Median m1 = 1.01 M☉, median m2 = 0.58 M☉, median q = 0.56.
+- Lowest-mass companions (M dwarfs): TIC 305762557 (m2 = 0.14 M☉, primary 0.79 M☉, depth 4.9 %),
+  293504894 (0.14 M☉), 20523239 (0.22), 286129396 (0.22), 276915851 (0.24), 24776053 (0.25), 150710295 (0.26),
+  150317838 (0.27), 452577132 (0.30). Long-period eclipsing M dwarfs with Gaia masses are useful for testing
+  M-dwarf radii, but the radii need ground-based radial velocities and a full light-curve model.
+- Consistency: the minimum R1+R2 from the duration divided by a rough main-sequence R1+R2 for the Gaia masses
+  has median 0.81 (b = 0 makes it a lower limit, so < 1 is expected); 103 of 144 are between 0.7 and 1.5.
+  The eclipse durations agree with main-sequence stars of the Gaia masses.
+- One clear outlier: **TIC 293344008** (T = 9.1, P = 40.9 d, T14 = 18.9 h): R1+R2 ≥ 4.6 R☉ against 2.0 R☉
+  expected for 1.21 + 0.91 M☉, so the primary is probably evolved (subgiant).
+- Apsidal-motion screen: secondary-eclipse phase (TESS, 2018-2025) vs the phase predicted from the Gaia orbit
+  (2014-2020). Two differ by more than 3 sigma of a rough Gaia error (from σ(e) only, σ(ω) ignored):
+  TIC 405522482 (−0.008 ± 0.001, e = 0.50, P = 29.1 d) and 150317838 (−0.044 ± 0.010, P = 92.0 d).
+  With σ(ω) ignored these are **not** detections of apsidal motion, only systems worth timing.
+- Not done: mass functions from K1 (the Gaia m2 already uses them), and individual radii (need a light-curve
+  model plus radial velocities).
+
 ## Brightest clean grade-A systems (event offset from n·P < 0.05 d, ≤ 6 events)
 
 64 systems meet this; the 20 brightest:
