@@ -5,8 +5,7 @@ Each task, once started, gets its own project folder with its own status README;
 
 ## Open threads (short)
 
-- [ ] **Zenodo v4** — add the 28 systems from stage 7e and `physical_parameters.csv` to record 24878204
-      (approved by Mikhail 2026-12-06; Zenodo was not responding, retry scheduled).
+- [x] **Zenodo v4** — published 2026-12-06, DOI 10.5281/zenodo.24890386 (183 systems + physical parameters).
 - [ ] **VSX: BD+66 1046** — submitted 2026-12-05, awaiting moderator; check status 2026-12-08.
 - [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts
       (drafts expire after 60 days, i.e. ~2027-02-03).

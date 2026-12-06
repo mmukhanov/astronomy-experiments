@@ -148,7 +148,7 @@ m2 = 0.21 M☉) is among the 28.
 Flagged for the pixel test: TIC 182618669 (0.69 px), 314311933 (3.3 px, also uninformative ephemeris),
 337822461 (4.2 px), 346809158 (1.5 px), 372357701 (1.3 px), 463544454 (6.6 px); 259265562 inconclusive (SNR 2.5).
 
-Total with this stage: **183 new eclipsing binaries** (155 + 28). Not yet in Zenodo.
+Total with this stage: eclipses confirmed in **183** Gaia DR4 binaries (155 + 28). Published on Zenodo v4 (2026-12-06), DOI [10.5281/zenodo.24890386](https://doi.org/10.5281/zenodo.24890386), with `stage7e_vetting64.csv` and `physical_parameters.csv`.
 
 ## Physical parameters (2026-12-06)
 
@@ -222,6 +222,6 @@ that also have an orbit solution):
 1. ~~Vet TIC 160302618~~ — an M dwarf: Gaia DR4 gives m2 = 0.21 M☉ from the combined astrometric-spectroscopic orbit.
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
 3. ~~Eclipse fits~~ done; Zenodo v3 with the fits published 2026-12-06, DOI [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204). Next: a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
-4. ~~Vet the remaining 64 period-matched systems~~ — 28 more confirmed (see above). Zenodo v4 with them: not done, needs Mikhail's OK.
+4. ~~Vet the remaining 64 period-matched systems~~ — 28 more confirmed (see above). Published on Zenodo v4, DOI 10.5281/zenodo.24890386.
 5. ~~Physical parameters~~ — done for the 155 (see above); the 28 new ones not yet included.
 
