@@ -129,6 +129,27 @@ trapezoid x quadratic baseline; weighted linear ephemeris. Results: `results/fit
 **Final: 155 confirmed, 27 flagged, 15 known with new periods.** Paper draft (JAAVSO): Claude Doc
 "155 new eclipsing binaries among Gaia DR4 binaries with edge-on orbits, found in TESS light curves".
 
+## Remaining 64 period-matched systems (2026-12-06)
+
+The 21 doubtful grade-A and 43 grade-B systems left out of the 155 went through the same checks
+(`src/vet64.py`; inputs `results/stage7e_gaia64.csv`, `results/stage7e_fits64.csv`; output
+`results/stage7e_vetting64.csv`):
+
+1. Gaia ephemeris test: 47 pass, 10 fail, 7 uninformative (σ ≥ 0.1).
+2. VizieR cone (30"): 4 are known EBs in IJspeert+2024 (target within 1"); other hits are variables 15-28" away.
+3. ExoFOP TOI (8184 rows) and CTOI (5140 rows) lists: none of the confirmed systems is a TOI or CTOI.
+4. Eclipse fits: 43 have at least 2 full eclipses in TESS; 21 do not (period then rests on Gaia alone).
+5. Difference-image test on the 43 fitted systems.
+
+**Result: 28 new eclipsing binaries confirmed** (ephemeris test passed, ≥ 2 full TESS eclipses, TESS period within
+3σ of Gaia, difference-image SNR ≥ 5 with the lost light ≤ 0.5 px from the target and no closer bright neighbour),
+**32 flagged**, **4 known**. None overlaps the 155 + 27 + 15 lists. TIC 160302618 (the Gaia transit candidate,
+m2 = 0.21 M☉) is among the 28.
+Flagged for the pixel test: TIC 182618669 (0.69 px), 314311933 (3.3 px, also uninformative ephemeris),
+337822461 (4.2 px), 346809158 (1.5 px), 372357701 (1.3 px), 463544454 (6.6 px); 259265562 inconclusive (SNR 2.5).
+
+Total with this stage: **183 new eclipsing binaries** (155 + 28). Not yet in Zenodo.
+
 ## Physical parameters (2026-12-06)
 
 `src/physical_params.py` → `results/physical_parameters.csv`. Masses come from Gaia DR4 `nss_masses`
@@ -201,4 +222,6 @@ that also have an orbit solution):
 1. ~~Vet TIC 160302618~~ — an M dwarf: Gaia DR4 gives m2 = 0.21 M☉ from the combined astrometric-spectroscopic orbit.
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
 3. ~~Eclipse fits~~ done; Zenodo v3 with the fits published 2026-12-06, DOI [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204). Next: a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
+4. ~~Vet the remaining 64 period-matched systems~~ — 28 more confirmed (see above). Zenodo v4 with them: not done, needs Mikhail's OK.
+5. ~~Physical parameters~~ — done for the 155 (see above); the 28 new ones not yet included.
 
