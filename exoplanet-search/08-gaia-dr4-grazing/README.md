@@ -1,6 +1,6 @@
 # Stage 8 — eclipses in TESS for the Gaia DR4 orbits that stage 7 left out
 
-**Started:** 2026-12-06 · **Status: TESS search running** (browser tab on mast.stsci.edu, results in localStorage `R8`).
+**Started:** 2026-12-06 · **Status (2026-12-06 19:30): TESS search done, vetting in progress.**
 
 ## Why
 
@@ -35,3 +35,17 @@ n = 4 periods apart, offset 0.003 d; fold SNR 224).
    `parseFits()` refuses non-FITS / truncated files (`../01-tess-s56-bright/src/pipeline.js`), failures are logged as
    "download failed" and retried; the run restarted with 2 workers.
 2. Novelty filters (Gaia/VSX/Prša/TESS Ten Thousand/IJspeert), ephemeris test, eclipse fits, pixel test — as in stage 7.
+
+## Results so far (2026-12-06)
+
+| Step | Systems |
+|---|---|
+| Orbits searched | 5,718 of 5,836 (265 with failed TESS downloads being retried one by one) |
+| Two events separated by a whole number of Gaia periods | **1,003** (controls with false periods: 171 at 1.371 P, 399 at 0.823 P) |
+| Gaia ephemeris test: events at a conjunction predicted by the Gaia orbit (< 0.05 in phase, σ < 0.1) | **635 pass**, 125 fail, 243 uninformative (random-phase control: ~150 of the 760 informative would pass by chance) |
+| Source also has a Gaia `EclipsingBinary` solution | 15 (removed: Gaia already knows they eclipse) |
+| In `gaiadr4.vari_eclipsing_binary` | 91 of the 625 others (removed) |
+| TOI / CTOI | 21 of the remaining 534 (removed), among them TOI-1338 — the known circumbinary-planet host, a useful positive control |
+
+Running: VizieR cross-match within 30″ (VSX, Gaia DR3 EB, Prša+2022, IJspeert+2024 EB list, ASAS-SN, ZTF, ATLAS, WISE,
+GCVS, Kepler EB, TESS Ten Thousand) and the Gaia DR4 variability classifier. Then eclipse fits and the pixel test.
