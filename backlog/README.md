@@ -15,7 +15,7 @@ Each task, once started, gets its own project folder with its own status README;
 
 ## Understand and observe
 
-- [ ] **Plain-language explainer** of stage 7: how Gaia orbits + TESS eclipses find binaries, what each check means,
+- [x] **Plain-language explainer** of stage 7 — done 2026-12-06 (Claude artifact "Как мы нашли 183 двойные"): how Gaia orbits + TESS eclipses find binaries, what each check means,
       with figures for one or two systems.
 - [ ] **Eclipse forecast for Warsaw**: upcoming eclipses of the bright new systems (date, time, altitude, depth), e.g.
       TIC 405522482 (T = 7.9, depth ~1 %) — to observe them ourselves.
