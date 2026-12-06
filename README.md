@@ -15,6 +15,7 @@ Amateur experiments with remote telescopes and raw public data.
 |---|---|---|
 | [exoplanet-search](exoplanet-search/) | BLS transit search in public TESS data | stages 1–4 done; 2 new eclipsing binaries, no planets |
 | [data-releases-roadmap](data-releases-roadmap/) | Calendar of upcoming survey data releases and what we do with each | plan as of 2026-12-05 |
+| [backlog](backlog/) | To-do list of potential tasks and new searches | created 2026-12-06 |
 
 Each project keeps its own status in its folder README.
 
