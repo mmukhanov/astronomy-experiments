@@ -32,10 +32,18 @@ Not resolved yet; a joint fit of Gaia epoch radial velocities with the TESS ecli
 - **No orbit solution** in any Gaia DR4 non-single-star table, not in `vari_eclipsing_binary`.
 - Gaia flags it only as `VARIABLE`, best class `SOLARLIKE` (score 0.002) — **Gaia did not recognise it as an
   eclipsing binary**. Our TESS discovery remains new.
-- Epoch photometry exists (`has_epoch_photometry = true`) but could not be downloaded on 2026-12-05: the Gaia
-  data server timed out (16:00 CET), then answered `401 Unauthorized – Credentials expiration` and timed out again
-  (19:10 CET). DR3 requests to the same server work, so it is the DR4 DataLink service under release-week load. **To do:** retry and check the Gaia G points at our
-  ephemeris (P = 44.65451 d, Min I BJD_TDB 2458501.2408, secondary at phase 0.8004).
+- **Gaia DR4 epoch photometry (downloaded 2026-12-06)**: 216 G transits, BTJD-equivalent span 1666-3654 (Gaia time =
+  BJD_TCB - 2455197.5), G median 12.076, scatter 0.0023 mag. The earlier `401 Credentials expiration` came from a stale
+  archive session cookie: the same request with `credentials: 'omit'` works.
+  - Phased at our ephemeris (P = 44.65451 d, Min I BJD_TDB 2458501.2408): **one transit falls inside the secondary
+    eclipse** (phase 0.7998, 0.6 h from mid-eclipse; Gaia time 1687.2406). It is fainter by **0.039 mag in G, 0.035 in
+    BP, 0.045 in RP** (flux-over-error 3297, a good-quality point) - consistent with the TESS secondary depth
+    (0.046 mag). The next transit, 6 h later at phase 0.8054 (egress edge), is at normal brightness.
+  - No Gaia transit falls inside the primary eclipse.
+  - Two transits at phase 0.581 that are 0.06-0.07 mag faint have flux-over-error ~30 (normal: 300-3000) and lie in a
+    noisy stretch (Gaia time 1677.5-1680, scatter +-0.06 mag): instrumental, not eclipses.
+  - **Gaia itself caught one secondary eclipse in all three bands** - independent confirmation of the TESS
+    ephemeris over ~1,600 days before the first TESS sector used.
 
 ## Next stage (planned): Gaia DR4 transit candidates × TESS
 
