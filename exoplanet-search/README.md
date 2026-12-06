@@ -23,14 +23,18 @@ How and where to register them: [SUBMIT.md](SUBMIT.md).
 
 | Object | What | Status |
 |---|---|---|
-| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 16% / 4.2% (0.188 / 0.046 mag), secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB | [VSX package](vsx-tic41336167/); saved as VSX draft 2026-12-05 (new-account limit), submit when the limit lifts |
+| TIC 41336167 = UCAC4 119-010379 | eccentric EB, P = 44.6545 d, eclipses 16% / 4.2% (0.188 / 0.046 mag), secondary at phase 0.80 | not in VSX / TESS EB catalog / SIMBAD variability; Gaia DR4 does not flag it as EB, but one Gaia epoch falls in the secondary eclipse and is 0.039 mag fainter, as predicted | [VSX package](vsx-tic41336167/); saved as VSX draft 2026-12-05 (new-account limit), submit when the limit lifts |
 | BD+66 1046 = TIC 233206302 | known Gaia SB1 (P = 28.296 d) — **eclipses are new**: red giant + ~0.4 R☉ companion, eclipses 0.9% / 0.13%; Gaia DR4 orbit: i = 91.8°, M2 = 0.37 M☉ | **submitted to VSX 2026-12-05** ([package](vsx-tic233206302/)), awaiting moderator |
+
+| 183 Gaia DR4 binaries | new eclipsing binaries found in TESS at the Gaia orbital period, periods 14–149 d — see [07-gaia-dr4-edge-on](07-gaia-dr4-edge-on/) | 155 on Zenodo v3 ([10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204)); 28 more waiting for v4; VSX bulk upload not started |
 
 ## Planet candidates
 
 15 Gaia DR4 transit candidates independently detected in TESS, not TOIs/CTOIs, passing odd/even, secondary,
 duration and size checks — see [06-gaia-dr4-transits](06-gaia-dr4-transits/). Signals are Gaia's; our part is the
-TESS confirmation and vetting. Dilution and centroid checks still to do. They cannot be submitted as CTOIs
+TESS confirmation and vetting. Follow-up (phase folds, neighbour dilution, multi-sector centroids, 2026-12-06):
+**TIC 190943559** (18 R⊕, P = 6.33 d) and **TIC 146812393** (21 R⊕, P = 9.70 d) pass every check; TIC 106734003 on target
+but grazing/V-shaped; TIC 78685651 is an EB; TIC 210523180 off target (10″); 9 inconclusive. They cannot be submitted as CTOIs
 (ExoFOP now requires a peer-reviewed publication — see [SUBMIT.md](SUBMIT.md)).
 
 ## Rejected signals (with reasons)
