@@ -168,11 +168,11 @@ that also have an orbit solution):
 | 418472409 | TROI-01222 | 13.4 | 0.85 | 35.737 | 135,179 / 125,761 | ~34 R⊕ | stellar eclipse |
 | 14221036 | TROI-01113 | 11.3 | 1.87 | 54.996 | 216,863 / 241,843 | ~100 R⊕ | stellar eclipse (period match weak: offset 1.3 d) |
 | 139550876 | TROI-00729 | 12.4 | 0.85 | 35.772 | 17,118 / 16,733 | ~12 R⊕ | already **TOI-4695.01** (PC) |
-| **160302618** | TROI-00998 | 12.4 | 1.65 | 52.656 | 9,115 / 6,626 | **~17 R⊕** | **not a TOI** — giant planet / brown dwarf / low-mass star size; depths differ, needs vetting |
+| 160302618 | TROI-00998 | 12.4 | 1.65 | 52.656 | 9,115 / 6,626 | ~17 R⊕ | **low-mass star**: Gaia DR4 AstroSpectroSB1 orbit, K1 = 9.9 km/s, e = 0.23, i = 91.2 ± 7.2°; `nss_masses` gives m2 = 0.21 (0.17-0.24) M☉ (checked 2026-12-06) |
 
 ## Next steps
 
-1. Vet TIC 160302618 (long-period giant-size companion).
+1. ~~Vet TIC 160302618~~ — an M dwarf: Gaia DR4 gives m2 = 0.21 M☉ from the combined astrometric-spectroscopic orbit.
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
 3. ~~Eclipse fits~~ done; Zenodo v3 with the fits published 2026-12-06, DOI [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204). Next: a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 
