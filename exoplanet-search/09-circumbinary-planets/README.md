@@ -1,6 +1,6 @@
 # Stage 9 — extra transits (circumbinary planet candidates) in our eclipsing binaries
 
-**Started:** 2026-12-06 · **Status (2026-12-06 23:50): transit search first pass done — no convincing planet. Eclipse-timing scan done, not yet interpretable.**
+**Started:** 2026-12-06 · **Status (2026-12-07): transit search first pass done — no convincing planet. Eclipse-timing scan: the 12 flags are probably a binning artefact; re-run with fixed binning in progress.**
 
 ## Idea
 
@@ -68,6 +68,12 @@ prediction); a straight line (constant period) was fitted to the mid-times. 281 
   many systems points to a systematic of the fit (detrending, cadence, pipeline) as much as to real timing variations.
   A third body shifts primary and secondary eclipses the same way; apsidal motion shifts them in opposite directions —
   timing the secondaries is the next test.
+- **Likely cause found (2026-12-06, not yet confirmed):** the light curves were binned to 10 min and each bin was given the
+  time of the bin centre, not the mean time of its points. With 10- or 30-min cadence this shifts every eclipse in a sector
+  by the same few minutes — exactly the pattern above. The scan is being re-run with mean-time bins; the 12 flags stand
+  only if they survive the re-run.
+- Secondary timing for the 12 flagged systems (old binning): TIC 142932503 and 275635322 show sector-to-sector changes of
+  the same sign in primaries and secondaries; TIC 142088246 shows none; the rest have too few secondaries. Same caveat.
 
 ## Next
 
