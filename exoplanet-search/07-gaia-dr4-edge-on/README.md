@@ -135,7 +135,7 @@ The 21 doubtful grade-A and 43 grade-B systems left out of the 155 went through 
 (`src/vet64.py`; inputs `results/stage7e_gaia64.csv`, `results/stage7e_fits64.csv`; output
 `results/stage7e_vetting64.csv`):
 
-1. Gaia ephemeris test: 47 pass, 10 fail, 7 uninformative (σ ≥ 0.1).
+1. Gaia ephemeris test: 47 pass, 9 fail, 8 uninformative (σ ≥ 0.1).
 2. VizieR cone (30"): 4 are known EBs in IJspeert+2024 (target within 1"); other hits are variables 15-28" away.
 3. ExoFOP TOI (8184 rows) and CTOI (5140 rows) lists: none of the confirmed systems is a TOI or CTOI.
 4. Eclipse fits: 43 have at least 2 full eclipses in TESS; 21 do not (period then rests on Gaia alone).
