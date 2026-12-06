@@ -1,6 +1,6 @@
 # Stage 9 — extra transits (circumbinary planet candidates) in our eclipsing binaries
 
-**Started:** 2026-12-06 · **Status (2026-12-06 23:30): first pass done — no convincing planet; one weak single-event candidate.**
+**Started:** 2026-12-06 · **Status (2026-12-06 23:50): transit search first pass done — no convincing planet. Eclipse-timing scan done, not yet interpretable.**
 
 ## Idea
 
@@ -50,8 +50,27 @@ were checked at the same orbital phase in every other sector:
 transit-like dip that is not an eclipse; with one event, 42 % of the light in the aperture from other stars and no pixel
 localisation, it is a weak candidate, not a detection.
 
+Later checks (2026-12-06):
+- TIC 341688154: TIC 341688155 (T = 11.8) is 6.7″ away, inside the same TESS pixel; a 0.9 % dip on that star would produce
+  the observed 0.27 %. The event cannot be assigned to our binary.
+- 24 more events (SNR 10-12) inspected by eye: noise, segment-edge ramps, single-cadence outliers. Nothing transit-like.
+
+## Eclipse timing (2026-12-06, first pass)
+
+Every primary eclipse with SNR > 10 and full coverage was fitted with the trapezoid model (mid-time free within ±0.04 d of the
+prediction); a straight line (constant period) was fitted to the mid-times. 281 systems have 3 or more such eclipses.
+
+- Median reduced χ² of the straight-line fit: 2.2 — the formal timing errors are ~1.5 times too small.
+- After rescaling the errors, 12 systems with 4+ eclipses deviate by more than ~3σ (O-C up to ±5 min, a few up to ±30-50 min
+  from single QLP eclipses).
+- **Not interpreted yet.** In several systems the deviations are equal for eclipses in the same sector and change sign between
+  sectors (e.g. TIC 468529113: −4 min in sectors 18-19, +4 min in 24-25 and 52, −0.6 in 58-59). The same ±4-5 min pattern in
+  many systems points to a systematic of the fit (detrending, cadence, pipeline) as much as to real timing variations.
+  A third body shifts primary and secondary eclipses the same way; apsidal motion shifts them in opposite directions —
+  timing the secondaries is the next test.
+
 ## Next
 
 1. Inspect the remaining events (SNR 7-12, systems with more events).
 2. TIC 341688154: look for a second event in new sectors; check the neighbours that could produce a 0.27 % dip.
-3. Eclipse-timing variations (a third body shifts the eclipse times) — not done yet.
+3. Eclipse timing: fit primaries and secondaries with one shared eclipse shape per system; compare primary and secondary O-C.
