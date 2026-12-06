@@ -82,9 +82,49 @@ TESS data codes: S = SPOC 2-min, T = TESS-SPOC FFI, Q = QLP FFI, number = sector
 Gaia period and not yet TOIs. Sizes of 9–20 R⊕ fit giant planets, but brown dwarfs and low-mass stars have the same
 size, and a diluted background eclipsing binary can mimic them — so these are **planet-candidate signals, not planets**.
 
+## Follow-up of the 15 shortlisted signals (2026-12-06)
+
+Code: `src/followup.js` (`fold6`, `neighbours6`, `multiPix`), plots: `src/plot_folds.py` →
+[plots/shortlist15_zoom.png](plots/shortlist15_zoom.png) (transit, with trapezoid fit) and
+[plots/shortlist15_full.png](plots/shortlist15_full.png) (whole orbit; no secondary at phase 0.5 above ~0.5 ppt in any).
+Fold data: `results/folds15.txt`.
+
+- **Shape:** trapezoid fit of the fold over the last 4 sectors (outliers > 10 MAD removed). Ingress fraction f = 0 for a box,
+  0.5 for a V; a central planet transit has f close to Rp/R*.
+- **Dilution:** TIC stars within 42" (2 pixels), weighted by a 1-pixel Gaussian PSF; for each one the eclipse depth it would
+  need to produce the observed dip. A neighbour that needs > 100 % is impossible.
+- **Centroid:** difference images (TESScut 11x11) in up to 6 sectors, centroid of the lost light converted to sky offsets;
+  sectors with SNR >= 3 whose peak lies within 60" (beyond that the peak is another star and the target signal is not
+  detected) are averaged with weights SNR^2. One TESS pixel = 21"; sigma ~ 21"/SNR.
+
+| TIC | T | TIC contam. | fold depth (ppm) | Rp (R⊕) | T14 (h) / max | ingress frac. | centroid offset (")  | neighbour that needs the shallowest eclipse to mimic it | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| 190943559 | 12.25 | 0.272 | 11171 | 18.3 | 4.88 / 5.0 | 0.13 | 2.0 +- 1.2 (S62) | T=13.64 at 23.8" (needs 9 %) - excluded | **passes** |
+| 146812393 | 13.04 | - | 21069 | 20.6 | 4.27 / 5.1 | 0.20 | ~2 +- 1.3 (S9, S36, S90, S100) | T=14.75 at 11.7" (needs 15 %) - excluded | **passes** (1.8 RJ: low-mass star possible) |
+| 106734003 | 12.47 | 0.037 | 6581 | 10.4 | 5.42 / 4.5 | 0.28 | ~5 +- 2.8 (S99, S100) | T=15.96 at 28.8" (needs 44 %) - excluded | passes pixel test; V-ish (f = 0.28) and 20 % longer than central-transit maximum: grazing or larger star |
+| 445282089 | 11.88 | 0.512 | 5042 | 17.5 | 6.4 / 5.8 | 0.17 | 6-9 +- 3.9 (S58, S85) | T=13.30 at 15.8" (needs 3.5 %) - not excluded | neighbour possible |
+| 86898565 | 12.05 | 0.355 | 7211 | 15.7 | 6.11 / 5.3 | 0.24 | 6-15 +- 4 (S44, S71) | T=16.54 at 5.9" (needs 51 %), T=14.62 at 22.4" (needs 15 %) - not excluded | neighbour possible |
+| 210523180 | 12.44 | 0.457 | 5318 | 12.9 | 3.24 / 4.5 | 0.13 | 10 +- 2.9 (S101) | T=16.17 at 18.4" (needs 33 %) - centroid 3.4 sigma off target | **suspicious** |
+| 339045240 | 13.08 | - | 9498 | 15.5 | 3.62 / 3.9 | 0.18 | 9 +- 5 (S81) | T=15.28 at 18.5" (needs 15 %) - not excluded | inconclusive |
+| 93622019 | 12.20 | 0.187 | 11154 | 15.7 | 3.23 / 3.2 | 0.20 | not detected (peak on a star ~100" away) | T=13.55 at 40.7" (needs 29 %) | inconclusive |
+| 73164353 | 12.68 | 0.341 | 10531 | 20.6 | 4.93 / 5.1 | 0.10 | not detected | T=14.09 at 25" (needs 11 %) | inconclusive |
+| 107768284 | 12.94 | 0.173 | 7808 | 16.9 | 4.07 / 3.8 | 0.17 | not detected | T=13.92 at 30.9" (needs 8 %) | inconclusive |
+| 54788537 | 13.36 | - | 11600 | 17.5 | 4.14 / 3.7 | 0.26 | not detected | T=13.39 at 19.6" (needs 3.5 %) | inconclusive, neighbour possible |
+| 114150604 | 13.37 | - | 14010 | 19.9 | 2.78 / 2.8 | 0.15 | not detected | T=15.92 at 4.2" (needs 24 %) | inconclusive |
+| 388560514 | 13.39 | - | 11957 | 11.9 | 2.53 / 2.8 | 0.12 | not detected | T=15.02 at 20" (needs 14 %) | inconclusive |
+| 78685651 | 13.23 | - | 27634 | 28.3 | 4.22 / 5.7 | 0.38 | ~2 +- 0.7 (S7, S33) | - | **on target but V-shaped, Rp > 2 RJ: eclipsing binary** |
+| 117516791 | 12.26 | 0.002 | 2084 | 8.0 | 2.09 / 3.5 | 0.10 | - | - | **not recovered** in a fold of 4 sectors: dropped |
+
+**Result:** 3 signals pass shape, dilution and centroid tests: **TIC 190943559** (18 R⊕, P = 6.33 d) and **TIC 146812393**
+(21 R⊕ = 1.8 RJ, P = 9.70 d) cleanly; **TIC 106734003** (10 R⊕, P = 8.14 d) is on target but grazing or the star is larger
+than TIC says. TIC 78685651 is an eclipsing binary on the target. TIC 117516791 is not recovered. TIC 210523180 has its
+lost light 10" off the target (3.4 sigma). The other 9 are too faint (T = 12.7-13.4) for a single-sector difference image:
+undecided. Sizes of 15-21 R⊕ remain consistent with brown dwarfs and low-mass stars; only radial velocities can tell.
+The derived radii use TIC stellar radii and fold depths corrected for crowding by the pipelines.
+
 ## Not done yet (needed before submitting CTOIs)
 
-1. Neighbour/dilution check (TIC stars within 2 TESS pixels) and centroid test on the SPOC/TESS-SPOC data.
-2. Phase-folded plots of every shortlisted signal (shape: U vs V).
+1. ~~Neighbour/dilution check and centroid test~~ — done 2026-12-06 (above).
+2. ~~Phase-folded plots~~ — done (above).
 3. ~~Submit as CTOIs~~ — not possible: ExoFOP accepts community candidates only after peer-reviewed publication
    (checked 2026-12-05, see [../SUBMIT.md](../SUBMIT.md)).
