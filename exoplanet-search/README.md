@@ -5,7 +5,7 @@ in a browser tab on the MAST archive.
 
 ## Status
 
-_Last updated: 2026-12-05 21:45 CET_
+_Last updated: 2026-12-06 13:35 CET_
 
 | Stage | Data | Stars | Result | Status |
 |---|---|---|---|---|
@@ -13,9 +13,9 @@ _Last updated: 2026-12-05 21:45 CET_
 | [2](02-tess-cvz-faint/) | north CVZ, TESS-SPOC FFI, sectors 73–78 | 216 | no planet candidates; **new eclipsing binary TIC 233206302** | done |
 | [3](03-tess-cvz-allyears/) | north CVZ, all years (sectors 14–86), single-event search → long periods and mono-transits | 192 (5,182 light curves) | 11 mono-transit candidates, all rejected (gaps, momentum dumps, PDC artefacts) | done |
 | [4](04-tess-south-cvz/) | south CVZ, TESS-SPOC FFI sectors 1–69: BLS on best 6-sector block + vetted single events | 502 (6,044 light curves) | no planet candidates; SPOC TCE on TIC 389569279 explained as probable blend; **new eccentric EB TIC 41336167** | done |
-| [5](05-gaia-dr4-crosscheck/) | Gaia DR4 (released 2026-12-02): orbits and variability flags of our finds | 2 | **Gaia DR4 orbit of BD+66 1046 is edge-on (i = 91.8°) and predicts our eclipses**; TIC 41336167 not recognised by Gaia as an EB | in progress (epoch photometry pending) |
-| [6](06-gaia-dr4-transits/) | Gaia DR4 photometric transit candidates tested on TESS (SPOC/TESS-SPOC/QLP) | 920 | TESS sees 234 as transit-like, 254 as EB-like; **31 transit-like signals are not TOIs/CTOIs, 15 pass all checks** (hot-Jupiter size) | done; dilution/centroid checks next |
-| [7](07-gaia-dr4-edge-on/) | Gaia DR4 binaries with edge-on orbits (3,708) + astrometric planet candidates (368): eclipses in TESS at the Gaia period | 4,076 | **487 period-matched eclipsing systems (controls: 32–114); 318 not in VSX / Gaia EB / Prša catalogs, 255 grade A**; one long-period giant-size candidate (TIC 160302618, P = 52.7 d) to vet | novelty checks done (0 in TESS Ten Thousand); all 255 grade A vetted and re-checked with the Gaia orbit ephemeris: **155 new confirmed EBs** with TESS ephemerides (eclipse fits, difference-image test), 27 flagged, 15 known published on Zenodo v3, DOI 10.5281/zenodo.24878204 (all versions: 10.5281/zenodo.24874719); JAAVSO draft written |
+| [5](05-gaia-dr4-crosscheck/) | Gaia DR4 (released 2026-12-02): orbits and variability flags of our finds | 2 | **Gaia DR4 orbit of BD+66 1046 is edge-on (i = 91.8°) and predicts our eclipses**; TIC 41336167 not recognised by Gaia as an EB, but one Gaia epoch falls in its secondary eclipse (ΔG = 0.039 mag, as predicted) | done |
+| [6](06-gaia-dr4-transits/) | Gaia DR4 photometric transit candidates tested on TESS (SPOC/TESS-SPOC/QLP) | 920 | TESS sees 234 as transit-like, 254 as EB-like; **31 transit-like signals are not TOIs/CTOIs, 15 pass all checks** (hot-Jupiter size); follow-up (folds, neighbours, multi-sector centroids): 2 pass everything (TIC 190943559, 146812393), 1 EB, 1 off-target, rest inconclusive | done |
+| [7](07-gaia-dr4-edge-on/) | Gaia DR4 binaries with edge-on orbits (3,708) + astrometric planet candidates (368): eclipses in TESS at the Gaia period | 4,076 | **487 period-matched eclipsing systems (controls: 32–114); 318 not in VSX / Gaia EB / Prša catalogs → 183 new confirmed eclipsing binaries** (Gaia-ephemeris test, TESS eclipse fits, difference-image test); TIC 160302618 is an EB with an M-dwarf companion (m2 = 0.21 M☉); physical parameters from Gaia masses | 155 published on Zenodo v3, DOI 10.5281/zenodo.24878204 (all versions: 10.5281/zenodo.24874719); +28 (stage 7e) and physical parameters waiting for Zenodo v4; JAAVSO draft written |
 
 ## Finds
 

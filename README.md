@@ -13,9 +13,15 @@ Amateur experiments with remote telescopes and raw public data.
 
 | Project | Description | Status |
 |---|---|---|
-| [exoplanet-search](exoplanet-search/) | BLS transit search in public TESS data | stages 1–4 done; 2 new eclipsing binaries, no planets |
+| [exoplanet-search](exoplanet-search/) | Search for planets and eclipsing binaries in public TESS + Gaia DR4 data | stages 1–7 done: **185 new eclipsing binaries** (183 from Gaia DR4 edge-on orbits + 2 from our own TESS search, one submitted to VSX), 155 published on Zenodo; 2 Gaia transit candidates pass all TESS checks |
 | [data-releases-roadmap](data-releases-roadmap/) | Calendar of upcoming survey data releases and what we do with each | plan as of 2026-12-05 |
 | [backlog](backlog/) | To-do list of potential tasks and new searches | created 2026-12-06 |
+
+## Latest (2026-12)
+
+- **Gaia DR4 × TESS** ([stage 7](exoplanet-search/07-gaia-dr4-edge-on/)): of 3,708 Gaia DR4 binaries seen edge-on, 487 show eclipses in TESS at the Gaia period; 183 are new eclipsing binaries confirmed by the Gaia ephemeris, eclipse fits and a pixel-level test. Data: Zenodo [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204).
+- **Own TESS finds**: BD+66 1046 (eclipses in a known Gaia binary, submitted to VSX) and UCAC4 119-010379 (new eccentric EB, VSX draft).
+- **Gaia DR4 transit candidates** ([stage 6](exoplanet-search/06-gaia-dr4-transits/)): 15 not-yet-TOI signals confirmed in TESS, 2 pass every follow-up check.
 
 Each project keeps its own status in its folder README.
 
