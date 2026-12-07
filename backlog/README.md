@@ -18,7 +18,7 @@ Each task, once started, gets its own project folder with its own status README;
       with figures for one or two systems.
 - [x] **Eclipse forecast for Warsaw** — *done 2026-12-07, [observing/eclipse-forecast-warsaw](../observing/eclipse-forecast-warsaw/): 11 fully observable eclipses Dec 2026 – Mar 2027*: upcoming eclipses of the bright new systems (date, time, altitude, depth), e.g.
       TIC 405522482 (T = 7.9, depth ~1 %) — to observe them ourselves.
-- [ ] **Gallery page**: all 183 systems with a sky image (hips2fits cutout), TESS light curve and parameters.
+- [x] **Gallery page** — *done 2026-12-07, [gallery](../gallery/) (Claude artifact; sky image as a link, no TESS light curve yet)*: all 183 systems with a sky image (hips2fits cutout), TESS light curve and parameters.
 
 ## Back to exoplanets
 

@@ -1,0 +1,139 @@
+<title>Атлас 413 затменных двойных</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: hobby astronomy catalogue
+   IDEA a star-atlas plate: the whole sky with our systems marked, plus a catalogue card for the chosen star
+   PICTURE all-sky Hammer projection, dot size = eclipse depth, colour = stage; selected star gets a card with its light curve
+   COLOUR deep sea ground, sky blue for stage 7, signal pink for stage 8, white ink
+   TYPE Hanken Grotesk 300 large + Hanken Grotesk
+   LAYOUT laptop: sky map full width under the title, card + table below in two columns; phone: title, map, card, table */
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0f2f50;--ink:#f2f6fb;--mute:#9fb6cc;--line:#24496e;--s7:#8fd3ff;--s8:#ff5c8a;--hi:#ffe27a}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.stats{display:flex;gap:24px;flex-wrap:wrap}
+.stat b{display:block;font-weight:300;font-size:34px;line-height:1}
+.stat span{color:var(--mute);font-size:13px}
+.fig{position:relative;height:clamp(260px,42vw,520px);margin-top:20px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:20px;position:sticky;top:12px}
+.card h2{font-weight:300;font-size:32px;line-height:1.05;margin:0 0 4px}
+.card .sub{color:var(--mute);font-size:14px;margin-bottom:14px}
+.lc{position:relative;height:150px;margin:6px 0 14px}
+.lc svg{position:absolute;inset:0;width:100%;height:100%}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 14px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{color:var(--bg);background:var(--s7);text-decoration:none;padding:8px 12px;border-radius:6px;font-size:14px;font-weight:600}
+.links a:hover{background:var(--ink)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+input,select{font:inherit;font-size:16px;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+input{flex:1 1 180px}
+.scroll{overflow-x:auto;max-height:640px;overflow-y:auto;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{position:sticky;top:0;background:var(--bg);color:var(--mute);font-weight:400;text-align:right;padding:8px 6px;cursor:pointer;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td{padding:7px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+tr{cursor:pointer}tr:hover td{background:#123a60}tr.sel td{background:#1a4a78}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.note{color:var(--mute);font-size:13px;margin-top:14px;max-width:80ch}
+svg text{font:12px "Hanken Grotesk",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.card{position:static}.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.hide-s{display:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="head">
+    <div>
+      <h1>Атлас 413 затменных двойных</h1>
+      <p class="lede">Двойные звёзды из Gaia DR4, у которых мы впервые зарегистрировали и измерили затмения в кривых блеска TESS. Что они двойные, Gaia знала; что они затменные — нет.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="fig" id="sky"></div>
+  <div class="legend"><span><i style="background:var(--s7)"></i>Этап 7: орбиты с ребра, 183</span><span><i style="background:var(--s8)"></i>Этап 8: расширенный поиск, 230</span><span>Размер точки — глубина затмения</span><span>Нажмите на точку или строку</span></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap grid">
+  <div class="card" id="card"><h2>Загрузка…</h2></div>
+  <div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Поиск по TIC или Gaia ID">
+      <select id="st"><option value="">Все этапы</option><option value="7">Этап 7</option><option value="8">Этап 8</option></select>
+      <select id="mag"><option value="99">Любой блеск</option><option value="10.5">Ярче T = 10,5</option><option value="12">Ярче T = 12</option></select>
+    </div>
+    <div class="scroll"><table><thead><tr>
+      <th data-k="0">TIC</th><th data-k="5">T</th><th data-k="6">P, сут</th><th data-k="8">Глубина, %</th><th data-k="9" class="hide-s">Длит., ч</th><th data-k="11" class="hide-s">M₁, M☉</th><th data-k="12" class="hide-s">M₂, M☉</th>
+    </tr></thead><tbody id="tb"></tbody></table></div>
+    <p class="note">Данные: Zenodo, DOI 10.5281/zenodo.24923266 (v5). Глубина и длительность — из трапециевидных подгонок затмений TESS; массы — из Gaia DR4 (nss_masses), есть не для всех. Время следующего затмения — по эфемериде TESS, без учёта ошибки.</p>
+  </div>
+</div></div>
+
+<script>
+{
+const C={s7:'#8fd3ff',s8:'#ff5c8a',hi:'#ffe27a',grid:'#24496e',mute:'#9fb6cc'};
+let D=[],sel=null,sortK=8,sortDir=-1;
+const sky=document.getElementById('sky'),tb=document.getElementById('tb'),card=document.getElementById('card');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(v,d)=>v==null?'—':v.toFixed(d).replace('.',',');
+function hammer(ra,dec){let l=(ra>180?ra-360:ra)*Math.PI/180;l=-l;const b=dec*Math.PI/180;const z=Math.sqrt(1+Math.cos(b)*Math.cos(l/2));return[2*Math.SQRT2*Math.cos(b)*Math.sin(l/2)/z,Math.SQRT2*Math.sin(b)/z];}
+function drawSky(){
+  const W=sky.clientWidth,H=sky.clientHeight,sx=Math.min(W/(4*Math.SQRT2)*0.98,H/(2*Math.SQRT2)*0.95),cx=W/2,cy=H/2;
+  const P=(ra,de)=>{const[x,y]=hammer(ra,de);return[cx+x*sx,cy-y*sx]};
+  let g='';
+  for(let de=-60;de<=60;de+=30){let d='';for(let ra=0;ra<=360;ra+=5){const[x,y]=P(ra===360?359.99:ra,de);d+=(ra?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}g+=`<path d="${d}" fill="none" stroke="${C.grid}" stroke-width="1"/>`;}
+  for(let ra=0;ra<360;ra+=60){let d='';for(let de=-90;de<=90;de+=5){const[x,y]=P(ra===180?180.01:ra,de);d+=(de>-90?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}g+=`<path d="${d}" fill="none" stroke="${C.grid}" stroke-width="1"/>`;}
+  let o='';for(let t=0;t<=360;t+=2){const[x,y]=P(t===180?180.01:t,0);}
+  let edge='';for(let de=-90;de<=90;de+=3){const[x,y]=P(180.01,de);edge+=(de>-90?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);}for(let de=90;de>=-90;de-=3){const[x,y]=P(179.99,de);edge+='L'+x.toFixed(1)+' '+y.toFixed(1);}
+  g=`<path d="${edge}Z" fill="#0d2c4c" stroke="${C.grid}" stroke-width="1.5"/>`+g;
+  const lab=[[0,'0ʰ'],[90,'6ʰ'],[270,'18ʰ']].map(([ra,t])=>{const[x,y]=P(ra,0);return `<text x="${x+4}" y="${y-4}">${t}</text>`}).join('');
+  const dots=D.map((r,i)=>{const[x,y]=P(r[3],r[4]);const rad=Math.max(2.2,Math.min(9,1.6+Math.sqrt(r[8])*1.3));return `<circle data-i="${i}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="${r[2]==='7'?C.s7:C.s8}" fill-opacity=".8" stroke="${sel===i?C.hi:'none'}" stroke-width="2.5"/>`}).join('');
+  let ring='';if(sel!=null){const[x,y]=P(D[sel][3],D[sel][4]);ring=`<circle cx="${x}" cy="${y}" r="14" fill="none" stroke="${C.hi}" stroke-width="2"/>`;}
+  sky.innerHTML=`<svg aria-label="Карта неба">${g}${lab}${dots}${ring}</svg>`;
+}
+function lc(r){
+  const box=document.getElementById('lc');if(!box)return;const W=box.clientWidth,H=box.clientHeight,m={l:40,r:8,t:10,b:22};
+  const span=Math.max(r[9]/24*3,0.3),d=r[8]/100,T=r[9]/24,ing=T*0.15;
+  const fx=t=>{const a=Math.abs(t);if(a>=T/2)return 1;if(a>=T/2-ing)return 1-d*(T/2-a)/ing;return 1-d;};
+  const X=t=>m.l+(t+span/2)/span*(W-m.l-m.r),Y=f=>m.t+(1-f)/(d*1.25)*(H-m.t-m.b);
+  let p='';for(let k=0;k<=200;k++){const t=-span/2+span*k/200;p+=(k?'L':'M')+X(t).toFixed(1)+' '+Y(fx(t)).toFixed(1);}
+  box.innerHTML=`<svg><line x1="${m.l}" x2="${W-m.r}" y1="${Y(1)}" y2="${Y(1)}" stroke="${C.grid}"/><path d="${p}" fill="none" stroke="${r[2]==='7'?C.s7:C.s8}" stroke-width="2.5"/><text x="${m.l-6}" y="${Y(1)+4}" text-anchor="end">1,00</text><text x="${m.l-6}" y="${Y(1-d)+4}" text-anchor="end">${(1-d).toFixed(2).replace('.',',')}</text><text x="${X(0)}" y="${H-4}" text-anchor="middle">середина затмения</text><text x="${X(-span/2)}" y="${H-4}">−${(span*12).toFixed(0)} ч</text><text x="${X(span/2)}" y="${H-4}" text-anchor="end">+${(span*12).toFixed(0)} ч</text></svg>`;
+}
+function next(r){const now=Date.now()/864e5+2440587.5,T0=r[7]+2457000,n=Math.ceil((now-T0)/r[6]);const jd=T0+n*r[6];const dt=new Date((jd-2440587.5)*864e5);return dt.toLocaleString('ru-RU',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';}
+function hms(ra,de){const h=ra/15,hh=Math.floor(h),mm=Math.floor((h-hh)*60),ss=Math.round(((h-hh)*60-mm)*60);const s=de<0?'−':'+',a=Math.abs(de),dd=Math.floor(a),dm=Math.floor((a-dd)*60),ds=Math.round(((a-dd)*60-dm)*60);const p=v=>String(v).padStart(2,'0');return `${p(hh)}ʰ${p(mm)}ᵐ${p(ss)}ˢ ${s}${p(dd)}°${p(dm)}′${p(ds)}″`;}
+function show(i){
+  sel=i;const r=D[i];const img=`https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=600&height=600&fov=0.1&projection=TAN&coordsys=icrs&ra=${r[3]}&dec=${r[4]}&format=jpg`;
+  card.innerHTML=`<h2>TIC ${esc(r[0])}</h2><div class="sub">Gaia DR4 ${esc(r[1])} · этап ${esc(r[2])} · решение ${esc(r[10])}</div><div class="lc" id="lc"></div>
+  <dl><dt>Координаты</dt><dd>${hms(r[3],r[4])}</dd><dt>Блеск TESS</dt><dd>${fmt(r[5],2)}</dd><dt>Период</dt><dd>${fmt(r[6],4)} сут</dd><dt>Глубина</dt><dd>${fmt(r[8],1)} %</dd><dt>Длительность</dt><dd>${fmt(r[9],1)} ч</dd><dt>Массы (Gaia)</dt><dd>${r[11]==null?'нет':fmt(r[11],2)+' + '+(r[12]==null?'?':fmt(r[12],2))+' M☉'}</dd><dt>Ближайшее затмение</dt><dd>${next(r)}</dd></dl>
+  <div class="links"><a href="${img}" target="_blank" rel="noopener">Снимок неба (DSS2)</a><a href="https://exofop.ipac.caltech.edu/tess/target.php?id=${encodeURIComponent(r[0])}" target="_blank" rel="noopener">ExoFOP</a><a href="https://simbad.cds.unistra.fr/simbad/sim-coo?Coord=${r[3]}%20${r[4]}&Radius=10&Radius.unit=arcsec" target="_blank" rel="noopener">SIMBAD</a></div>`;
+  lc(r);drawSky();[...tb.children].forEach(tr=>tr.classList.toggle('sel',+tr.dataset.i===i));
+}
+function table(){
+  const q=document.getElementById('q').value.trim(),st=document.getElementById('st').value,mg=+document.getElementById('mag').value;
+  const rows=D.map((r,i)=>[r,i]).filter(([r])=>(!q||r[0].includes(q)||r[1].includes(q))&&(!st||r[2]===st)&&r[5]<=mg).sort((a,b)=>{const x=a[0][sortK],y=b[0][sortK];return x==null?1:y==null?-1:(x>y?1:x<y?-1:0)*sortDir;});
+  tb.innerHTML=rows.map(([r,i])=>`<tr data-i="${i}" class="${i===sel?'sel':''}"><td><span class="dot" style="background:${r[2]==='7'?C.s7:C.s8}"></span>${esc(r[0])}</td><td>${fmt(r[5],2)}</td><td>${fmt(r[6],2)}</td><td>${fmt(r[8],1)}</td><td class="hide-s">${fmt(r[9],1)}</td><td class="hide-s">${fmt(r[11],2)}</td><td class="hide-s">${fmt(r[12],2)}</td></tr>`).join('');
+}
+tb.addEventListener('click',e=>{const tr=e.target.closest('tr');if(tr)show(+tr.dataset.i);});
+sky.addEventListener('click',e=>{const c=e.target.closest('circle[data-i]');if(c){show(+c.dataset.i);}});
+document.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{const k=+th.dataset.k;sortDir=k===sortK?-sortDir:-1;sortK=k;table();}));
+['q','st','mag'].forEach(id=>document.getElementById(id).addEventListener('input',table));
+const roSky=new ResizeObserver(drawSky);roSky.observe(sky);
+const roCard=new ResizeObserver(()=>{if(sel!=null)lc(D[sel]);});roCard.observe(card);
+fetch('data.json').then(r=>r.json()).then(d=>{
+  D=d.map(r=>[String(r[0]),String(r[1]),r[2],r[3],r[4],r[5],r[6],r[7],r[8],r[9],r[10],r[11],r[12]]);
+  const deep=D.filter(r=>r[8]>=10).length,bright=D.filter(r=>r[5]<=10.5).length;
+  document.getElementById('stats').innerHTML=`<div class="stat"><b>413</b><span>систем</span></div><div class="stat"><b>${deep}</b><span>глубже 10 %</span></div><div class="stat"><b>${bright}</b><span>ярче T = 10,5</span></div>`;
+  let best=0;D.forEach((r,i)=>{if(r[5]<D[best][5])best=i;});
+  table();show(best);
+}).catch(()=>{card.innerHTML='<h2>Не удалось загрузить данные</h2>';});
+}
+</script>
