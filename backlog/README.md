@@ -53,7 +53,7 @@ transit candidates. Ways back to planets, ordered by chance:
       *Checked 2026-12-07:* TESS light curves exist for only 2 sectors of each (405522482: S56, S83; 150317838: S15,
       S49; 76136920: S52 QLP, S79), with 0-3 measurable secondary eclipses — too few to measure a change of the
       secondary phase. Needs new TESS sectors or ground-based timing of the secondary eclipses.
-- [ ] **Low-mass companions**: the 9 systems with m2 < 0.3 M☉ (TIC 305762557, 293504894, ...) — light-curve model
+- [x] **Low-mass companions** — *first pass 2026-12-07, [stage 12](../exoplanet-search/12-low-mass-companions/): M-dwarf radii for 4 systems (0.17-0.29 R☉), no error bars yet*: the 9 systems with m2 < 0.3 M☉ (TIC 305762557, 293504894, ...) — light-curve model
       to get the M-dwarf radius relative to the primary.
 
 ## New searches — medium chance
