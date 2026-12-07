@@ -18,6 +18,11 @@ for fn in ['new_eclipsing_binaries_confirmed.csv', 'eclipsing_binary_candidates_
     for r in csv.DictReader(open(S7 / fn)):
         seen_tic.add(r['tic']); seen_sid.add(r.get('gaia_dr4_source_id', ''))
 TOI = {'373674579'}
+# SIMBAD (CfA mirror, 2026-12-07): identifier + 10" cone for all confirmed/flagged systems. Only these three carry a
+# variability type; they are known eclipsing/variable stars.
+SIMBAD = {'211376134': 'SIMBAD EB*: EBLM J2122-32 (Triaud+2017, A&A 608, A129)',
+          '272533191': 'SIMBAD EB*: TYC 4281-1792-1 (Laur+2017, A&A 598, A108)',
+          '407586428': 'SIMBAD V*: 1SWASP J080948.78+463005.9 (Schanche+2019, MNRAS 488, 4905)'}
 # catalogued variables 6-15" from the target (VizieR cone, no match within 3"): either the same star with poor catalogue
 # coordinates or a variable neighbour that TESS cannot separate. Treated as flagged (conservative).
 NEAR = {
@@ -36,6 +41,8 @@ for r in rows:
         cls = 'stage7'; notes.append('already in stage 7')
     elif r['tic'] in TOI:
         cls = 'known'; notes.append('TOI/CTOI')
+    elif r['tic'] in SIMBAD:
+        cls = 'known'; notes.append(SIMBAD[r['tic']])
     elif r['fit_err']:
         cls = 'flagged'; notes.append(r['fit_err'])
     else:

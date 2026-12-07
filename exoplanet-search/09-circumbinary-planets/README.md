@@ -11,7 +11,7 @@ single transit-like events, not for a periodic signal. Kepler's circumbinary pla
 
 ## Sample
 
-415 systems: the 183 eclipsing binaries of stage 7 (155 + 28) and the 232 of stage 8 (preliminary, before the SIMBAD check).
+415 systems: the 183 eclipsing binaries of stage 7 (155 + 28) and the 232 of stage 8 as they stood before the SIMBAD check (2 of them, TIC 211376134 and 272533191, later turned out to be known in SIMBAD).
 
 ## Method (`src/cbp.js`)
 

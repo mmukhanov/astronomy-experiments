@@ -1,6 +1,6 @@
 # Stage 8 — eclipses in TESS for the Gaia DR4 orbits that stage 7 left out
 
-**Started:** 2026-12-06 · **Status (2026-12-06 21:40): vetting done except the SIMBAD check (SIMBAD unreachable today). Results preliminary.**
+**Started:** 2026-12-06 · **Status (2026-12-07): vetting done, SIMBAD checked. 230 systems pass every test.**
 
 ## Why
 
@@ -36,7 +36,7 @@ n = 4 periods apart, offset 0.003 d; fold SNR 224).
    "download failed" and retried; the run restarted with 2 workers.
 2. Novelty filters (Gaia/VSX/Prša/TESS Ten Thousand/IJspeert), ephemeris test, eclipse fits, pixel test — as in stage 7.
 
-## Results (2026-12-06, preliminary)
+## Results (2026-12-07)
 
 | Step | Systems |
 |---|---|
@@ -48,17 +48,20 @@ n = 4 periods apart, offset 0.003 d; fold SNR 224).
 | TOI / CTOI | removed (9 + 1), among them TOI-1338, the known circumbinary-planet host |
 | Not in any catalogue checked → eclipse fits + difference-image test | **297** |
 | Already reported in stage 7 | 1 |
-| Flagged | 63: pixel test inconclusive 21, catalogued variable 6-15″ away 19, light lost off target 17, eclipse depths differ by more than ×2 15, TESS period > 3σ from Gaia 5, fewer than 2 full eclipses 4 (one system can have several reasons) |
-| **Pass every test** | **232** |
+| TOI found after the fits | 1 |
+| Variability type in SIMBAD (checked 2026-12-07, identifier + 10″ cone) | 3: TIC 211376134 = EBLM J2122-32 (EB*), TIC 272533191 = TYC 4281-1792-1 (EB*), TIC 407586428 = 1SWASP J080948.78+463005.9 (V*, was already flagged) |
+| Flagged | 62: pixel test inconclusive 21, catalogued variable 6-15″ away 18, light lost off target 17, eclipse depths differ by more than ×2 15, TESS period > 3σ from Gaia 5, fewer than 2 full eclipses 4 (one system can have several reasons) |
+| **Pass every test** | **230** |
 
-The 232 (`results/stage8_vetting.csv`, class = `confirmed`): periods 2.8-144 d (median 27 d, 8 shorter than 10 d), eclipse depth
-median 8 % (102 deeper than 10 %), T median 11.8 (21 brighter than T = 10); TESS period within 2σ of Gaia for 219; secondary
-eclipse (SNR ≥ 7) in 135, median 0.012 in phase from the conjunction predicted by Gaia. Their binarity is known from Gaia;
-the eclipses are not in the catalogues listed above.
+The 230 (`results/stage8_vetting.csv`, class = `confirmed`): periods 2.8-144 d (median 27 d, 8 shorter than 10 d), eclipse depth
+median 8 % (101 deeper than 10 %), T median 11.8 (20 brighter than T = 10); TESS period within 2σ of Gaia for 217; secondary
+eclipse (SNR ≥ 7) in 134, median 0.012 in phase from the conjunction predicted by Gaia. Their binarity is known from Gaia;
+the eclipses are not in the catalogues listed above nor in SIMBAD. In plain words: we are the first to record and measure
+eclipses in these 230 binaries, for which it was not known whether they are seen edge-on.
 
 Caveats before publishing:
-- **SIMBAD not checked yet** (unreachable 2026-12-06). Bright, short-period, deep systems such as TIC 415708801 (T = 7.6,
-  P = 6.7 d, depth 11 %) and 273026743 (T = 8.5, P = 2.8 d) are the most likely to be known under another name.
+- SIMBAD (CfA mirror; the CDS one was down): 185 of the 295 are in SIMBAD by TIC or Gaia DR3 identifier (105 with main type SB*), 110 are not; the cone found
+  3 more objects but no variable. Only the 3 above have a variability type. TIC 415708801 and 273026743 have none.
 - Catalogue matches used 3″; variables 6-15″ away were flagged, not removed.
 - Most of these are not grazing: the eclipses are deep. They were outside stage 7 because of the stage-7 cuts
   (σ(i) < 3°, G < 13.5, a single 3 R☉ size for every star), not because they are shallow.
