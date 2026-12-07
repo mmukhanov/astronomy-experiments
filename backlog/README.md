@@ -10,7 +10,7 @@ Each task, once started, gets its own project folder with its own status README;
 - [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts
       (drafts expire after 60 days, i.e. ~2027-02-03).
 - [ ] **VSX bulk upload** of the 183 new eclipsing binaries from stage 7 — ask VSX moderators about the preferred route first.
-- [ ] Physical parameters for the 28 stage-7e systems (same script as for the 155).
+- [x] Physical parameters for the 28 stage-7e systems — done 2026-12-07 (all 183 in `physical_parameters.csv`).
 
 ## Understand and observe
 
@@ -44,7 +44,7 @@ transit candidates. Ways back to planets, ordered by chance:
       period but which are not flagged as eclipsing. Gaia's resolution rules out blends that TESS cannot.
 - [x] **Changing eclipse depth / disappearing eclipses** — *first pass done 2026-12-07, [stage 10](../exoplanet-search/10-eclipse-depth-changes/): no convincing change in 143 systems* (orbit precessing because of a third body): compare early
       and recent TESS sectors for the stage-7 systems and the known EBs. Each such system is a paper on its own.
-- [ ] **Apsidal-motion timing** for TIC 405522482 and 150317838 (secondary-eclipse phase differs from the Gaia
+- [ ] **Apsidal-motion timing** for TIC 405522482, 150317838 and 76136920 (secondary-eclipse phase differs from the Gaia
       prediction; needs a proper error on ω first).
 - [ ] **Low-mass companions**: the 9 systems with m2 < 0.3 M☉ (TIC 305762557, 293504894, ...) — light-curve model
       to get the M-dwarf radius relative to the primary.

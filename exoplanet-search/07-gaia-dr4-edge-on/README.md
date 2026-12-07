@@ -173,6 +173,16 @@ of mass. What the TESS eclipses add is the size of the stars relative to the orb
   (2014-2020). Two differ by more than 3 sigma of a rough Gaia error (from σ(e) only, σ(ω) ignored):
   TIC 405522482 (−0.008 ± 0.001, e = 0.50, P = 29.1 d) and 150317838 (−0.044 ± 0.010, P = 92.0 d).
   With σ(ω) ignored these are **not** detections of apsidal motion, only systems worth timing.
+- **Added 2026-12-07: the 28 stage-7e systems** (Gaia orbit and `nss_masses` queried for them; the conjunction at
+  which the primary eclipse falls chosen as the one nearest the TESS T0, checked on TIC 91145541 from the first 155).
+  All 183 now in `physical_parameters.csv` (column `stage` = 7 or 7e); m2 known for 169. Summary for all 183:
+  median m2 = 0.58 M☉, q = 0.56, size ratio median 0.81 (116 between 0.7 and 1.5).
+  - New M-dwarf companions among the 28: TIC 71093196 (m2 = 0.18 M☉), 158920864 (0.19), 160302618 (0.21),
+    389774893 (0.23), 53758034 (0.30; its mass comes from the AstroSpectroSB1 solution, the orbit used is OrbitalAlternative).
+  - Two more likely evolved primaries: TIC 395778904 (m1 = 2.4 M☉, P = 142.8 d, R1+R2 ≥ 6.4 R☉, 2.5× main sequence)
+    and 76136920 (m1 = 1.3 M☉, P = 81.7 d, R1+R2 ≥ 4.4 R☉, 2.1×).
+  - Apsidal screen: TIC 76136920's secondary eclipse is 0.052 in phase from the Gaia prediction (6.7σ with σ(e) only;
+    ≈ 5σ when σ(ω) = 1.1° is added by hand). Like the two above, a system worth timing, not a detection.
 - Not done: mass functions from K1 (the Gaia m2 already uses them), and individual radii (need a light-curve
   model plus radial velocities).
 
@@ -223,5 +233,5 @@ that also have an orbit solution):
 2. ~~Publish the three tables on Zenodo~~ — done: v2, DOI [10.5281/zenodo.24876885](https://doi.org/10.5281/zenodo.24876885) (all versions: 10.5281/zenodo.24874719).
 3. ~~Eclipse fits~~ done; Zenodo v3 with the fits published 2026-12-06, DOI [10.5281/zenodo.24878204](https://doi.org/10.5281/zenodo.24878204). Next: a JAAVSO paper + VSX bulk upload (see [../SUBMIT.md](../SUBMIT.md)).
 4. ~~Vet the remaining 64 period-matched systems~~ — 28 more confirmed (see above). Published on Zenodo v4, DOI 10.5281/zenodo.24890386.
-5. ~~Physical parameters~~ — done for the 155 (see above); the 28 new ones not yet included.
+5. ~~Physical parameters~~ — done for all 183 (155 on 2026-12-06, the 28 stage-7e systems on 2026-12-07).
 

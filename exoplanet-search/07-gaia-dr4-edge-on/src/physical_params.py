@@ -1,4 +1,4 @@
-"""Stage 7d: physical parameters of the 155 confirmed systems from Gaia DR4 masses + TESS eclipse fits.
+"""Stage 7d: physical parameters of the 183 confirmed systems (155 + 28 from stage 7e) from Gaia DR4 masses + TESS eclipse fits.
 
 Inputs: results/new_eclipsing_binaries_fits.csv, results/gaia_masses.csv (nss_masses, one row per system),
         results/gaia_conjunction_phases.json.
@@ -15,6 +15,15 @@ R = Path(__file__).resolve().parent.parent / 'results'
 G, MSUN, RSUN, DAY = 6.674e-11, 1.989e30, 6.957e8, 86400.0
 f = lambda v: float(v) if v not in ('', None) else None
 fits = {r['tic']: r for r in csv.DictReader(open(R / 'new_eclipsing_binaries_fits.csv'))}
+conj = json.load(open(R / 'gaia_conjunction_phases.json'))
+# stage 7e: the 28 further confirmed systems (same columns, secondary phase difference computed here)
+for r in csv.DictReader(open(R / 'stage7e_vetting64.csv')):
+    if r['class'] != 'confirmed' or fits.get(r['tic'], {}).get('P_tess_d'):
+        continue
+    if r['sec_phase'] and r['sec_snr'] and float(r['sec_snr']) >= 7 and r['tic'] in conj:
+        r['sec_phase_diff'] = round(((float(r['sec_phase']) - conj[r['tic']][0] + 0.5) % 1) - 0.5, 4)
+    r['stage'] = '7e'
+    fits[r['tic']] = r
 mass = {r['tic']: r for r in csv.DictReader(open(R / 'gaia_masses.csv'))}
 conj = json.load(open(R / 'gaia_conjunction_phases.json'))
 
@@ -33,7 +42,7 @@ for t, r in fits.items():
     m2_ok = m['mass_method'] not in ('ORBITAL_M1', 'SB1_M1') and m2 > 0   # ORBITAL_M1/SB1_M1: m2 only as a range
     rho = math.sqrt(1 - e * e) / (1 + e * cosnu)
     sum_ra = math.pi * T14 / (P * rho)
-    row = {'tic': t, 'tmag': r['tmag'], 'P_d': P, 'ecc': e, 'mass_method': m['mass_method'],
+    row = {'tic': t, 'stage': r.get('stage', '7'), 'tmag': r['tmag'], 'P_d': P, 'ecc': e, 'mass_method': m['mass_method'],
            'm1': m1, 'm1_lo': f(m['m1_lo']), 'm1_hi': f(m['m1_hi']),
            'm2': m2 if m2_ok else None, 'm2_lo': f(m['m2_lo']), 'm2_hi': f(m['m2_hi']) if f(m['m2_hi']) else None,
            'q': round(m2 / m1, 3) if m2_ok else None, 'depth_pct': f(r['depth_pct']), 'T14_h': f(r['T14_h']),
