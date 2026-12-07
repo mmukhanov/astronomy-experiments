@@ -44,7 +44,7 @@ transit candidates. Ways back to planets, ordered by chance:
 - [x] **Grazing eclipses / stars excluded from stage 7** — *done 2026-12-07, [stage 8](../exoplanet-search/08-gaia-dr4-grazing/): eclipses recorded in 230 more Gaia binaries; Zenodo v5 published 2026-12-07, DOI 10.5281/zenodo.24923266*:
       Gaia DR4 orbits with i = 60-120° that stage 7 cut (giants, σ(i) = 3-8°, G = 13.5-14.5), eclipse condition from each
       star's own Gaia radius; 5,836 orbits with eclipse probability ≥ 0.5 being searched in TESS.
-- [ ] **Gaia epoch photometry, reversed.** Systems whose Gaia DR4 per-epoch photometry shows dips at the orbital
+- [x] **Gaia epoch photometry, reversed.** — *tried 2026-12-07 on faint (G 14.5-18) orbits, [stage 11](../exoplanet-search/11-gaia-epoch-eclipses/): no signal above false alarms; 4 long-period systems worth a look* Systems whose Gaia DR4 per-epoch photometry shows dips at the orbital
       period but which are not flagged as eclipsing. Gaia's resolution rules out blends that TESS cannot.
 - [x] **Changing eclipse depth / disappearing eclipses** — *first pass done 2026-12-07, [stage 10](../exoplanet-search/10-eclipse-depth-changes/): no convincing change in 143 systems* (orbit precessing because of a third body): compare early
       and recent TESS sectors for the stage-7 systems and the known EBs. Each such system is a paper on its own.
