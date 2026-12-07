@@ -1,6 +1,6 @@
 # Stage 9 — extra transits (circumbinary planet candidates) in our eclipsing binaries
 
-**Started:** 2026-12-06 · **Status (2026-12-07): transit search first pass done — no convincing planet. Eclipse-timing scan: the 12 flags are probably a binning artefact; re-run with fixed binning in progress.**
+**Started:** 2026-12-06 · **Status (2026-12-07): transit search first pass done — no convincing planet. Eclipse timing: no convincing variation (old flags were a binning artefact plus sector-wide offsets).**
 
 ## Idea
 
@@ -73,10 +73,31 @@ prediction); a straight line (constant period) was fitted to the mid-times. 281 
   by the same few minutes — exactly the pattern above. The scan is being re-run with mean-time bins; the 12 flags stand
   only if they survive the re-run.
 - Secondary timing for the 12 flagged systems (old binning): TIC 142932503 and 275635322 show sector-to-sector changes of
-  the same sign in primaries and secondaries; TIC 142088246 shows none; the rest have too few secondaries. Same caveat.
+  the same sign in primaries and secondaries; TIC 142088246 shows none; the rest have too few secondaries. Superseded below.
+
+## Eclipse timing (2026-12-07, re-run)
+
+Same fits, light curves binned to 10 min with the **mean time of the points** in each bin.
+
+1. **Binning fix.** Median reduced χ² dropped from 2.4 to 0.84 (same 281 systems): the old ~1.5× "too small errors" were the
+   binning. 9 of the 12 old flags disappear (TIC 142932503, 275635322 and 142088246 among them).
+2. **Common offset per sector.** The O-C of unrelated systems move together in some sectors: the median O-C of all
+   eclipses in a sector is up to +4.5 min (sector 16, QLP), +3.1 (80, QLP), +2.3 (31, QLP), −3.4 (14 and 104, QLP),
+   −2.1 (103, QLP); SPOC sectors stay mostly within ±0.5 min, a few up to ±1-2 min (`results/etv_sector_offsets.txt`).
+   An offset shared by many unrelated stars cannot be a third body. I do not know its cause (QLP time stamps or my fit on
+   30-min / 200-s FFI data). These offsets were subtracted.
+3. **After subtracting the offsets**, the curved O-C seen first in TIC 41066213, 7795044 and 90563464 mostly goes away
+   (it came from the shifted sectors). Systems that still exceed the scatter (5+ eclipses): TIC 266726774, 395691736,
+   24800212, 233095433, 470235665, 319743921, 190972398, 271021371, 283532878, 229435317, 290294392. In each of them the
+   excess comes from one or two eclipses off by 5-55 min (partial coverage, gaps, QLP noise), not from a smooth trend.
+   The closest to a trend is TIC 470235665 (26 eclipses, sectors 18-85: O-C rising by ~3 min), which needs a better fit
+   before it means anything.
+
+**Result: no convincing eclipse-timing variation** in the 281 systems at the precision of this method (~1 min per eclipse).
 
 ## Next
 
 1. Inspect the remaining events (SNR 7-12, systems with more events).
 2. TIC 341688154: look for a second event in new sectors; check the neighbours that could produce a 0.27 % dip.
-3. Eclipse timing: fit primaries and secondaries with one shared eclipse shape per system; compare primary and secondary O-C.
+3. Eclipse timing (optional): one shared eclipse shape per system, outlier rejection, own SAP photometry instead of QLP for the
+   shifted sectors; TIC 470235665 first.
