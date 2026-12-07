@@ -1,7 +1,7 @@
 # Euclid DR1 — nearby brown dwarf candidates
 
 **Started:** 2026-12-07 · **Status (2026-12-07): first pass — 2 T-dwarf candidates and 1 L/T candidate with significant
-proper motion, not in SIMBAD; literature check incomplete; 99 of 274 colour candidates not yet matched to CatWISE.**
+proper motion, not in SIMBAD nor in UltracoolSheet v2.1 (July 2025); later papers not checked; 99 of 274 colour candidates not yet matched to CatWISE.**
 
 ## Idea
 
@@ -34,11 +34,12 @@ proper motion 214 mas/yr at 36σ.
 | J171259.42+595059.1 | 24.49 | 19.80 | 0.12 | 17.68 | 0.24 | 302 (3.7σ) | L dwarf? (weaker) |
 
 Spectral types are guesses from W1 − W2 only; confirming them needs a near-infrared spectrum (Euclid NISP spectra in DR1
-may exist for some — not checked). "Not in SIMBAD" is not the same as "new": many Backyard Worlds / CatWISE brown dwarf
-discoveries are only in their papers' tables. To check: UltracoolSheet and the Backyard Worlds catalogues.
+may exist for some — not checked). Checked 2026-12-07: none of the five is in **UltracoolSheet v2.1** (Zenodo 15802304, July 2025, 3,957 objects; nothing
+within 120″), while the control 2MASS J0200−5105 is there (4.7″). Not checked: discoveries published after July 2025
+(Backyard Worlds, Euclid Q1/DR1 papers).
 
 ## Next
 
 1. Finish the CatWISE match for the remaining 99 (and the 1,361 with I_E − J = 3.5-4.5, mostly late-M/early-L).
-2. Check the candidates against UltracoolSheet, Backyard Worlds and Euclid Q1/DR1 brown-dwarf papers.
+2. Check the candidates against Backyard Worlds and Euclid Q1/DR1 brown-dwarf papers published after July 2025.
 3. Euclid NISP spectra (`dr1` spectral products) for the T-dwarf candidates.
