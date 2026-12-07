@@ -32,6 +32,10 @@ transit candidates. Ways back to planets, ordered by chance:
 - [ ] **Planet or not: TIC 190943559 and TIC 146812393** (Gaia transit candidates that pass all TESS checks,
       18-21 R⊕). Gaia DR4 publishes per-epoch radial velocities for bright stars: check whether they constrain the
       companion mass (hot Jupiter vs brown dwarf vs low-mass star).
+      *Checked 2026-12-07:* the per-epoch RVS tables (`rvs_epoch_parameters_single`) are DataLink-only and the retrieval
+      type names I tried were rejected, so no epoch RVs yet. `gaia_source` for TIC 190943559: 39 RVS transits,
+      RV error 3.7 km/s, no `rv_renormalised_gof` (hot star, Teff ~8200 K) — too coarse to tell a brown dwarf from a
+      low-mass star. TIC 146812393 did not come back from a source_id query; to check its DR4 id.
 - [ ] **Transits of Gaia astrometric planet candidates (368)** — already tested in stage 7 without a planet-like match;
       low chance, only worth repeating with new TESS sectors.
 
