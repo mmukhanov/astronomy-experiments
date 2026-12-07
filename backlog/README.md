@@ -37,7 +37,7 @@ transit candidates. Ways back to planets, ordered by chance:
 
 ## New searches — highest chance
 
-- [x] **Grazing eclipses / stars excluded from stage 7** — *done 2026-12-07, [stage 8](../exoplanet-search/08-gaia-dr4-grazing/): eclipses recorded in 230 more Gaia binaries; Zenodo update not done yet*:
+- [x] **Grazing eclipses / stars excluded from stage 7** — *done 2026-12-07, [stage 8](../exoplanet-search/08-gaia-dr4-grazing/): eclipses recorded in 230 more Gaia binaries; Zenodo v5 published 2026-12-07, DOI 10.5281/zenodo.24923266*:
       Gaia DR4 orbits with i = 60-120° that stage 7 cut (giants, σ(i) = 3-8°, G = 13.5-14.5), eclipse condition from each
       star's own Gaia radius; 5,836 orbits with eclipse probability ≥ 0.5 being searched in TESS.
 - [ ] **Gaia epoch photometry, reversed.** Systems whose Gaia DR4 per-epoch photometry shows dips at the orbital

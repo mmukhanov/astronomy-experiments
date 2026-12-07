@@ -1,6 +1,6 @@
 # Stage 8 — eclipses in TESS for the Gaia DR4 orbits that stage 7 left out
 
-**Started:** 2026-12-06 · **Status (2026-12-07): vetting done, SIMBAD checked. 230 systems pass every test.**
+**Started:** 2026-12-06 · **Status (2026-12-07): done. 230 systems pass every test; published on Zenodo v5, DOI [10.5281/zenodo.24923266](https://doi.org/10.5281/zenodo.24923266).**
 
 ## Why
 
