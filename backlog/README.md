@@ -42,7 +42,7 @@ transit candidates. Ways back to planets, ordered by chance:
       star's own Gaia radius; 5,836 orbits with eclipse probability ≥ 0.5 being searched in TESS.
 - [ ] **Gaia epoch photometry, reversed.** Systems whose Gaia DR4 per-epoch photometry shows dips at the orbital
       period but which are not flagged as eclipsing. Gaia's resolution rules out blends that TESS cannot.
-- [ ] **Changing eclipse depth / disappearing eclipses** (orbit precessing because of a third body): compare early
+- [x] **Changing eclipse depth / disappearing eclipses** — *first pass done 2026-12-07, [stage 10](../exoplanet-search/10-eclipse-depth-changes/): no convincing change in 143 systems* (orbit precessing because of a third body): compare early
       and recent TESS sectors for the stage-7 systems and the known EBs. Each such system is a paper on its own.
 - [ ] **Apsidal-motion timing** for TIC 405522482 and 150317838 (secondary-eclipse phase differs from the Gaia
       prediction; needs a proper error on ω first).
