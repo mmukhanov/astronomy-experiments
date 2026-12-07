@@ -50,6 +50,9 @@ transit candidates. Ways back to planets, ordered by chance:
       and recent TESS sectors for the stage-7 systems and the known EBs. Each such system is a paper on its own.
 - [ ] **Apsidal-motion timing** for TIC 405522482, 150317838 and 76136920 (secondary-eclipse phase differs from the Gaia
       prediction; needs a proper error on ω first).
+      *Checked 2026-12-07:* TESS light curves exist for only 2 sectors of each (405522482: S56, S83; 150317838: S15,
+      S49; 76136920: S52 QLP, S79), with 0-3 measurable secondary eclipses — too few to measure a change of the
+      secondary phase. Needs new TESS sectors or ground-based timing of the secondary eclipses.
 - [ ] **Low-mass companions**: the 9 systems with m2 < 0.3 M☉ (TIC 305762557, 293504894, ...) — light-curve model
       to get the M-dwarf radius relative to the primary.
 
