@@ -65,9 +65,24 @@ no login needed), median flux in 0.05 µm bins, normalised to the peak (masked p
 Literal status: two T dwarfs that are not in SIMBAD and not in UltracoolSheet v2.1 (July 2025), identified with public
 Euclid DR1 photometry and spectra plus CatWISE proper motions. Not checked against papers after July 2025.
 
+## Spectral types and distances (2026-12-08)
+
+Burgasser et al. (2006) indices measured on the Euclid spectra (windows: H2O-H 1.48-1.52 / 1.56-1.60 µm,
+CH4-H 1.635-1.675 / 1.56-1.60 µm), compared with their per-subtype ranges; W1 − W2 and absolute W2 compared with the
+UltracoolSheet objects with parallax S/N > 10 (median per subtype, this work):
+
+| Object | CH4-H | H2O-H | type from indices | W1 − W2 | type from W1 − W2 | adopted | W2 | M_W2 (adopted type) | distance |
+|---|---|---|---|---|---|---|---|---|---|
+| control 2MASS J0200−5105 | 1.15 | 0.66 | L (CH4-H > 1) | 0.53 | ~L8 | L7 (literature) | | | |
+| CWISE J0404−6432 | 0.64 | 0.45 | T3 | 1.38 | T4-T5 | **~T3-T4** | 15.07 | 11.7-12.6 | **~30-50 pc** |
+| CWISE J0308−6051 | 0.76 | 0.55 | T1-T3 | 1.01 | ~T3 | **~T2-T3** | 14.43 | 11.7-12.1 | **~30-35 pc** |
+
+UltracoolSheet medians used: M_W2 = 12.06 ± 0.40 (T2), 11.70 ± 0.37 (T3), 12.60 ± 0.33 (T4); W1 − W2 = 0.87 (T2),
+1.03 (T3), 1.26 (T4), 1.73 (T5). The indices were calibrated on other spectrographs, so the types are ±1 subtype.
+Tangential velocities at these distances: ~30 km/s for both (ordinary thin-disk values).
+
 ## Next
 
 1. Finish the CatWISE match for the remaining 99 (and the 1,361 with I_E − J = 3.5-4.5, mostly late-M/early-L).
 2. Check the candidates against Backyard Worlds and Euclid Q1/DR1 brown-dwarf papers published after July 2025.
-3. Spectral types of the two T dwarfs by comparison with standards; photometric distances.
 4. Literature check after July 2025 (Backyard Worlds, Euclid DR1 papers) before calling them new.
