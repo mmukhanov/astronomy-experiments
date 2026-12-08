@@ -1,7 +1,7 @@
 # Euclid DR1 — nearby brown dwarf candidates
 
-**Started:** 2026-12-07 · **Status (2026-12-08): Euclid spectra confirm 2 T dwarfs (J0404−6432, J0308−6051); the other
-candidates show no brown-dwarf features. Earlier (2026-12-07): 2 T-dwarf candidates and 1 L/T candidate with significant
+**Started:** 2026-12-07 · **Status (2026-12-08): spectral search of all colour candidates — 5 T dwarfs not in SIMBAD or UltracoolSheet
+(J1008+7503, J0404−6432, J0308−6051, J0357−5323, J0133−5439) plus 2 known T dwarfs recovered. Earlier (2026-12-07): 2 T-dwarf candidates and 1 L/T candidate with significant
 proper motion, not in SIMBAD nor in UltracoolSheet v2.1 (July 2025); later papers not checked; 99 of 274 colour candidates not yet matched to CatWISE.**
 
 ## Idea
@@ -80,6 +80,30 @@ UltracoolSheet objects with parallax S/N > 10 (median per subtype, this work):
 UltracoolSheet medians used: M_W2 = 12.06 ± 0.40 (T2), 11.70 ± 0.37 (T3), 12.60 ± 0.33 (T4); W1 − W2 = 0.87 (T2),
 1.03 (T3), 1.26 (T4), 1.73 (T5). The indices were calibrated on other spectrographs, so the types are ±1 subtype.
 Tangential velocities at these distances: ~30 km/s for both (ordinary thin-disk values).
+
+## Spectral search of all 1,635 colour candidates (2026-12-08)
+
+Euclid red-grism spectra exist for 1,573 of the 1,635 candidates (I_E − J > 3.5, see Selection); 1,410 have S/N > 5 per
+pixel in J. For each: H2O-J = F(1.35-1.42) / F(1.25-1.29), CH4-H and H2O-H (Burgasser et al. 2006 windows).
+T-dwarf cut: CH4-H < 0.85 and H2O-J < 0.45 → **8 objects**.
+
+| Euclid position | J | CH4-H | H2O-H | type from indices | CatWISE2020 | W1 − W2 | μ (mas/yr) | SIMBAD / UltracoolSheet | rough distance |
+|---|---|---|---|---|---|---|---|---|---|
+| 189.39574 +65.43344 | 17.41 | 0.24 | 0.28 | T6-T7 | – | – | – | **known**: 2MASS J12373919+6526148, T6.5 (29″, high proper motion) | |
+| 137.24995 +65.42350 | 17.19 | 0.83 | 0.55 | T1-T2 | – | – | – | **known**: SDSS J090900.73+652527.2, T1.5 (6.6″) | |
+| 152.17040 +75.05786 | 18.55 | 0.33 | 0.32 | T5-T6 | J100841.21+750326.9 | 1.97 | 168 ± 38 | not found | ~29 pc (T6) |
+| 61.24974 −64.54718 | 18.67 | 0.64 | 0.45 | T3 | J040459.91−643251.1 | 1.38 | 166 ± 22 | not found | ~30-50 pc |
+| 47.04154 −60.85570 | 17.94 | 0.76 | 0.55 | T1-T3 | J030809.75−605121.5 | 1.01 | 210 ± 13 | not found | ~30-35 pc |
+| 59.36173 −53.38897 | 18.97 | 0.70 | 0.53 | T2-T3 | J035726.81−532319.5 | 0.82 | 98 ± 20 | not found | ~40-47 pc |
+| 23.44975 −54.66227 | 17.53 | 0.84 | 0.61 | T0-T2 | J013347.86−543944.2 | 0.58 | 87 ± 9 | not found | ~19-26 pc |
+| 54.18120 −49.28407 | 19.89 | 0.75 | 0.65 | (S/N 7) | J033643.48−491702.9 | −0.25 | 30 ± 75 | – | **rejected**: blue W1 − W2, no motion |
+
+The two known T dwarfs in the field are recovered, so the search works. Distances use the UltracoolSheet median M_W2 per
+subtype (T0 11.43, T1 12.10, T2 12.06, T3 11.70, T6 12.83; scatter 0.3-0.6 mag); rough by ±20-30 %.
+
+**Literal status: five T dwarfs (T0-T6) with Euclid spectra and CatWISE proper motions, not in SIMBAD (60″) or
+UltracoolSheet v2.1 (July 2025); a web search on their designations found nothing.** Not checked against tables of papers
+after July 2025. L dwarfs (H2O-J < 0.55 with CH4-H > 0.9) were not examined yet.
 
 ## Next
 
