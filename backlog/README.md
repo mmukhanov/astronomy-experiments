@@ -58,7 +58,7 @@ transit candidates. Ways back to planets, ordered by chance:
 
 ## New searches — medium chance
 
-- [ ] **Rubin LSST alerts** (public since 2026-02-24, brokers Lasair / ALeRCE / Fink). Pick a niche the robots skip:
+- [ ] **Rubin LSST alerts** — *in progress, [rubin-watchlists](../rubin-watchlists/): 496 faint Gaia binaries on Lasair watchlists with daily e-mail since 2026-12-08* (public since 2026-02-24, brokers Lasair / ALeRCE / Fink). Pick a niche the robots skip:
       slow Galactic variables, eclipsing binaries in our TESS fields, flares on nearby M dwarfs. Check broker filters first.
 - [ ] **Euclid DR1-Foundation: nearby brown dwarfs** — *in progress, [euclid-brown-dwarfs](../euclid-brown-dwarfs/): 2 T-dwarf + 1 L/T candidates with proper motion, not in SIMBAD; literature check pending* (NIR colours + Gaia DR4 proper motion; SPHEREx spectra to confirm).
 - [ ] **Euclid DR1-Foundation: strong lenses missed by the pipeline** (minus the ~15,000 known candidates).
