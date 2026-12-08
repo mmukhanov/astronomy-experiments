@@ -1,6 +1,7 @@
 # Euclid DR1 — nearby brown dwarf candidates
 
-**Started:** 2026-12-07 · **Status (2026-12-07): first pass — 2 T-dwarf candidates and 1 L/T candidate with significant
+**Started:** 2026-12-07 · **Status (2026-12-08): Euclid spectra confirm 2 T dwarfs (J0404−6432, J0308−6051); the other
+candidates show no brown-dwarf features. Earlier (2026-12-07): 2 T-dwarf candidates and 1 L/T candidate with significant
 proper motion, not in SIMBAD nor in UltracoolSheet v2.1 (July 2025); later papers not checked; 99 of 274 colour candidates not yet matched to CatWISE.**
 
 ## Idea
@@ -38,8 +39,35 @@ may exist for some — not checked). Checked 2026-12-07: none of the five is in 
 within 120″), while the control 2MASS J0200−5105 is there (4.7″). Not checked: discoveries published after July 2025
 (Backyard Worlds, Euclid Q1/DR1 papers).
 
+
+## Euclid NISP spectra (2026-12-08)
+
+Red-grism spectra (1.2-1.9 µm) from the Euclid archive DataLink (`/sas-dd/data?ID=dr1+<source_id>&RETRIEVAL_TYPE=SPECTRA_RGS`,
+no login needed), median flux in 0.05 µm bins, normalised to the peak (masked pixels dropped):
+
+| λ (µm) | 1.20 | 1.25 | 1.30 | 1.35 | 1.40 | 1.45 | 1.50 | 1.55 | 1.60 | 1.65 | 1.70 | 1.75 | 1.80 | 1.85 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| control: 2MASS J0200−5105 (L7) | 0.67 | 0.84 | 0.83 | 0.41 | 0.40 | 0.50 | 0.65 | 0.83 | 0.93 | **1.00** | 0.81 | 0.67 | 0.57 | 0.53 |
+| CWISE J040459.91−643251.1 | 0.82 | **1.00** | 0.64 | 0.09 | 0.09 | 0.19 | 0.36 | 0.58 | 0.38 | 0.37 | 0.31 | 0.19 | 0.10 | 0.08 |
+| CWISE J030809.75−605121.5 | 0.84 | **1.00** | 0.70 | 0.11 | – | – | 0.42 | 0.62 | 0.49 | 0.47 | 0.38 | 0.22 | 0.14 | 0.15 |
+| CWISE J180322.70+712556.2 | **1.00** | 0.88 | 0.91 | 0.86 | 0.83 | 0.70 | 0.73 | 0.72 | 0.68 | 0.62 | 0.56 | 0.51 | 0.51 | 0.47 |
+| CWISE J171259.42+595059.1 | **1.00** | 0.94 | 0.90 | 0.79 | 0.76 | 0.65 | 0.65 | 0.50 | 0.51 | 0.51 | 0.52 | 0.48 | 0.49 | 0.55 |
+
+- The control shows the L-dwarf shape: water absorption at 1.35-1.45 µm, H-band peak at 1.65 µm.
+- **J0404−6432 and J0308−6051 have T-dwarf spectra**: peak in J at 1.25 µm, very deep water absorption at 1.35-1.45 µm
+  (flux down to ~0.1 of the peak), a narrow H-band peak at ~1.55 µm and the methane drop beyond 1.6 µm. Together with
+  their proper motions (166 and 210 mas/yr) and W1 − W2 colours (1.38 and 1.01) these are T dwarfs, probably mid-T;
+  spectral types need fitting to standards.
+- J1803+7125 and J1712+5950 have smooth spectra without water or methane bands: **not brown dwarfs**. What they are
+  (reddened star, quasar, galaxy) is not determined; their CatWISE proper motions (3.7-7.6σ) need checking.
+- J1730+6231 has no Euclid spectrum in DR1.
+
+Literal status: two T dwarfs that are not in SIMBAD and not in UltracoolSheet v2.1 (July 2025), identified with public
+Euclid DR1 photometry and spectra plus CatWISE proper motions. Not checked against papers after July 2025.
+
 ## Next
 
 1. Finish the CatWISE match for the remaining 99 (and the 1,361 with I_E − J = 3.5-4.5, mostly late-M/early-L).
 2. Check the candidates against Backyard Worlds and Euclid Q1/DR1 brown-dwarf papers published after July 2025.
-3. Euclid NISP spectra (`dr1` spectral products) for the T-dwarf candidates.
+3. Spectral types of the two T dwarfs by comparison with standards; photometric distances.
+4. Literature check after July 2025 (Backyard Worlds, Euclid DR1 papers) before calling them new.
