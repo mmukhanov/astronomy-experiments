@@ -6,7 +6,7 @@ Each task, once started, gets its own project folder with its own status README;
 ## Open threads (short)
 
 - [x] **Zenodo v4** — published 2026-12-06, DOI 10.5281/zenodo.24890386 (183 systems + physical parameters).
-- [ ] **VSX: BD+66 1046** — submitted 2026-12-05, awaiting moderator; check status 2026-12-08.
+- [ ] **VSX: BD+66 1046** — submitted 2026-12-05, still status "New" on 2026-12-09; draft UCAC4 119-010379 waits until the first submission is reviewed.
 - [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts
       (drafts expire after 60 days, i.e. ~2027-02-03).
 - [ ] **VSX bulk upload** of the 183 new eclipsing binaries from stage 7 — ask VSX moderators about the preferred route first.
@@ -61,9 +61,18 @@ transit candidates. Ways back to planets, ordered by chance:
 - [ ] **Rubin LSST alerts** — *in progress, [rubin-watchlists](../rubin-watchlists/): 496 faint Gaia binaries on Lasair watchlists with daily e-mail since 2026-12-08* (public since 2026-02-24, brokers Lasair / ALeRCE / Fink). Pick a niche the robots skip:
       slow Galactic variables, eclipsing binaries in our TESS fields, flares on nearby M dwarfs. Check broker filters first.
 - [ ] **Euclid DR1-Foundation: nearby brown dwarfs** — *in progress, [euclid-brown-dwarfs](../euclid-brown-dwarfs/): 5 T dwarfs with Euclid spectra and proper motions, not in SIMBAD or UltracoolSheet v2.1; literature after July 2025 not checked* (NIR colours + Gaia DR4 proper motion; SPHEREx spectra to confirm).
+- [ ] **Euclid T dwarfs: confirm and write up** — *next*: VizieR / literature check of the 5 new T dwarfs
+      (CDS down, CfA mirror slow on 2026-12-09), then a short RNAAS note if they hold up (submitting is Mikhail's call).
+- [ ] **Euclid + CatWISE: Y dwarfs** — *next*: same spectral method pushed to colder objects (strong CH4 and H2O,
+      very red W1-W2, high proper motion). Low chance (~5-10 %), but a new Y dwarf within 20 pc would be a notable find.
+- [ ] **Brown-dwarf companions to Gaia stars** — *next*: common proper motion between the Euclid T/L candidates
+      and Gaia DR4 stars; a companion gives distance and age for free.
 - [ ] **Euclid DR1-Foundation: strong lenses missed by the pipeline** (minus the ~15,000 known candidates).
 
 ## New searches — low chance
+
+- [ ] **Gaia DR4 astrometric planet-mass companions** — DR4 orbits with M2 < 13 MJup around nearby stars that are not
+      in the literature. Check first what the Gaia collaboration already published.
 
 - [ ] **Single-transit long-period planets in TESS** — crowded field, and a single transit stays a candidate without
       follow-up.
