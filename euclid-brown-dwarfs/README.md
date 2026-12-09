@@ -110,3 +110,11 @@ after July 2025. L dwarfs (H2O-J < 0.55 with CH4-H > 0.9) were not examined yet.
 1. Finish the CatWISE match for the remaining 99 (and the 1,361 with I_E − J = 3.5-4.5, mostly late-M/early-L).
 2. Check the candidates against Backyard Worlds and Euclid Q1/DR1 brown-dwarf papers published after July 2025.
 4. Literature check after July 2025 (Backyard Worlds, Euclid DR1 papers) before calling them new.
+
+## Literature check, attempt of 2026-12-09
+
+- CDS VizieR (vizier.cds.unistra.fr) still returns 404.
+- All-catalogue cone searches on the CfA mirror time out (504), so no all-catalogue answer for the 5 T dwarfs yet.
+- Single-catalogue queries on the CfA mirror work in under a second (tested: J/ApJS/253/7, Kirkpatrick et al. 2021,
+  recovers 2MASS J12373919+6526148). Next try: query the main brown-dwarf discovery catalogues one by one
+  (radius 30" to allow for proper motion), or the NAOJ mirror (vizier.nao.ac.jp) for the all-catalogue search.
