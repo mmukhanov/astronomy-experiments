@@ -61,7 +61,7 @@ transit candidates. Ways back to planets, ordered by chance:
 - [ ] **Rubin LSST alerts** — *in progress, [rubin-watchlists](../rubin-watchlists/): 496 faint Gaia binaries on Lasair watchlists with daily e-mail since 2026-12-08* (public since 2026-02-24, brokers Lasair / ALeRCE / Fink). Pick a niche the robots skip:
       slow Galactic variables, eclipsing binaries in our TESS fields, flares on nearby M dwarfs. Check broker filters first.
 - [ ] **Euclid DR1-Foundation: nearby brown dwarfs** — *in progress, [euclid-brown-dwarfs](../euclid-brown-dwarfs/): 5 T dwarfs with Euclid spectra and proper motions, not in SIMBAD or UltracoolSheet v2.1; literature after July 2025 not checked* (NIR colours + Gaia DR4 proper motion; SPHEREx spectra to confirm).
-- [ ] **Euclid T dwarfs: confirm and write up** — *next*: VizieR / literature check of the 5 new T dwarfs
+- [ ] **Euclid T dwarfs: confirm and write up** — *2026-12-10: 3 of 5 are known DES photometric candidates (Carnero Rosell+ 2019); 2 still unlisted (J1008+75, J0404-64)*; next: VizieR / literature check of the remaining 2
       (CDS down, CfA mirror slow on 2026-12-09), then a short RNAAS note if they hold up (submitting is Mikhail's call).
 - [ ] **Euclid + CatWISE: Y dwarfs** — *next*: same spectral method pushed to colder objects (strong CH4 and H2O,
       very red W1-W2, high proper motion). Low chance (~5-10 %), but a new Y dwarf within 20 pc would be a notable find.

@@ -118,3 +118,22 @@ after July 2025. L dwarfs (H2O-J < 0.55 with CH4-H > 0.9) were not examined yet.
 - Single-catalogue queries on the CfA mirror work in under a second (tested: J/ApJS/253/7, Kirkpatrick et al. 2021,
   recovers 2MASS J12373919+6526148). Next try: query the main brown-dwarf discovery catalogues one by one
   (radius 30" to allow for proper motion), or the NAOJ mirror (vizier.nao.ac.jp) for the all-catalogue search.
+
+## Literature check, 2026-12-10 (single-catalogue queries on the CfA VizieR mirror, radius 30")
+
+Catalogues queried: J/ApJS/253/7 (Kirkpatrick+ 2021), J/ApJS/271/55 (Kirkpatrick+ 2024), J/AJ/161/42 (Best+ 2021),
+J/ApJ/889/74 and J/ApJ/899/123 (Meisner+ 2020), J/MNRAS/489/5301 (Carnero Rosell+ 2019, DES Y3 photometric L/T
+candidates), J/AJ/167/253 (Rothermich+ 2024). Control 2MASS J12373919+6526148 recovered (0.04").
+
+| Object | Match | Note |
+|---|---|---|
+| J013347.86-543944.2 | DES Y3 (Carnero Rosell+ 2019), 0.15" | photometric type code 17, photometric distance 30 pc |
+| J030809.75-605121.5 | DES Y3, 0.29" | photometric type code 23, 27 pc |
+| J035726.81-532319.5 | DES Y3, 0.11" | photometric type code 21, 47 pc |
+| J040459.91-643251.1 | none | |
+| J100841.21+750326.9 | none | |
+
+So three of the five were already listed as photometric L/T candidates from DES colours (no spectra, no proper
+motions in that paper). What is new for them: first spectra (Euclid) and the T spectral type from spectral indices.
+J100841.21+750326.9 (~T6, ~29 pc) and J040459.91-643251.1 (~T3-T4) are not in any catalogue checked so far.
+Still not checked: an all-catalogue VizieR search (CfA mirror fails, CDS down) and papers after mid-2025.
