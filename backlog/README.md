@@ -63,7 +63,7 @@ transit candidates. Ways back to planets, ordered by chance:
 - [ ] **Euclid DR1-Foundation: nearby brown dwarfs** — *in progress, [euclid-brown-dwarfs](../euclid-brown-dwarfs/): 5 T dwarfs with Euclid spectra and proper motions, not in SIMBAD or UltracoolSheet v2.1; literature after July 2025 not checked* (NIR colours + Gaia DR4 proper motion; SPHEREx spectra to confirm).
 - [ ] **Euclid T dwarfs: confirm and write up** — *2026-12-10: 3 of 5 are known DES photometric candidates (Carnero Rosell+ 2019); 2 still unlisted (J1008+75, J0404-64)*; next: VizieR / literature check of the remaining 2
       (CDS down, CfA mirror slow on 2026-12-09), then a short RNAAS note if they hold up (submitting is Mikhail's call).
-- [ ] **Euclid + CatWISE: Y dwarfs** — *next*: same spectral method pushed to colder objects (strong CH4 and H2O,
+- [ ] **Euclid + CatWISE: Y dwarfs** — *2026-12-11: no Y dwarf among 60 candidates; 6 known late T recovered; one new T7 candidate, Euclid J172327.0+553439.0 (~29 pc)*; first pass was: same spectral method pushed to colder objects (strong CH4 and H2O,
       very red W1-W2, high proper motion). Low chance (~5-10 %), but a new Y dwarf within 20 pc would be a notable find.
 - [ ] **Brown-dwarf companions to Gaia stars** — *next*: common proper motion between the Euclid T/L candidates
       and Gaia DR4 stars; a companion gives distance and age for free.

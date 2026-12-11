@@ -137,3 +137,33 @@ So three of the five were already listed as photometric L/T candidates from DES 
 motions in that paper). What is new for them: first spectra (Euclid) and the T spectral type from spectral indices.
 J100841.21+750326.9 (~T6, ~29 pc) and J040459.91-643251.1 (~T3-T4) are not in any catalogue checked so far.
 Still not checked: an all-catalogue VizieR search (CfA mirror fails, CDS down) and papers after mid-2025.
+
+## Search for the coldest objects (late T / Y), 2026-12-11
+
+Selection in `dr1.mer_catalogue_wide_survey` (template-fit fluxes, AB): J < 22, J S/N > 10, IE - J > 4.5,
+Y - J > 0.37, J - H < 0, `point_like_prob` > 0.5 (non-NaN), `det_quality_flag` = 0, `spurious_flag` = 0
+→ 60 objects. Cross-match with CatWISE2020 (IRSA, 6" box) for W1 - W2 and proper motion.
+
+Objects with W1 - W2 > 2 (late T or colder) and their status:
+
+| Position (deg) | W1-W2 | Proper motion (mas/yr) | Status |
+|---|---|---|---|
+| 174.6351 +72.2027 | 2.71 | 518 ± 28 | known: CWISE J113833.47+721207.8, T7.5 (Kirkpatrick+ 2021) |
+| 259.3213 +61.4830 | 2.81 | 68 ± 29 | known: WISEPA J171717.02+612859.3 (Kirkpatrick+ 2021) |
+| 50.9106 -60.4324 | 3.07 | 596 ± 22 | known: WISE J032337.53-602554.5, T8.5 (SIMBAD) |
+| 9.1320 -64.4601 | 2.59 | 173 ± 85 | known: WISE J003631.23-642735.6, BD? (SIMBAD) |
+| 40.3543 -36.8906 | 2.30 | 305 ± 26 | known: WISE J024124.73-365328.0, T7 (SIMBAD) |
+| 58.1332 -49.1830 | 2.11 | 166 ± 38 | known: WISEA J035231.80-491059.4, T7.0 (SIMBAD) |
+| **260.8627 +55.5775** | 2.12 | 198 ± 42 | **not in SIMBAD (60") or the 7 catalogues above; Euclid spectrum: T7** |
+| 34.3208 -61.0917 | 2.07 | 66 ± 98 | not listed; Euclid spectrum S/N ~7, J window masked, indices T7-like but unreliable |
+| 67.3741 -44.6573 | 2.50 | 123 ± 52 | not listed; no Euclid spectrum |
+| 61.4119 -26.3022 | 2.11 | 239 ± 119 | not listed; no Euclid spectrum |
+
+No Y dwarf: none of the 60 has W1 - W2 > 3.5. The method recovers six known late-T dwarfs, which is a useful check.
+
+**New T7 candidate: Euclid J172327.0+553439.0.** Spectral indices H2O-H = 0.24, CH4-H = 0.22 (both T7 in the
+Burgasser 2006 ranges), J-band S/N ~25. W2 = 15.49 and the median T7 absolute W2 (13.19, UltracoolSheet) give
+~29 pc; proper motion 198 ± 42 mas/yr gives ~27 km/s tangential velocity, typical for the disc. It was not in the
+earlier list of 8 from the spectral search (reason not checked). Control: the T6 J100841.21+750326.9 gives
+H2O-H = 0.32, CH4-H = 0.33 with the same code.
+Same caveat as above: no all-catalogue VizieR search and no check of papers after mid-2025.
