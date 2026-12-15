@@ -167,3 +167,20 @@ Burgasser 2006 ranges), J-band S/N ~25. W2 = 15.49 and the median T7 absolute W2
 earlier list of 8 from the spectral search (reason not checked). Control: the T6 J100841.21+750326.9 gives
 H2O-H = 0.32, CH4-H = 0.33 with the same code.
 Same caveat as above: no all-catalogue VizieR search and no check of papers after mid-2025.
+
+## Common-proper-motion companions, 2026-12-15
+
+For the six T dwarfs (the three unlisted ones and the three DES photometric candidates): CatWISE2020 proper
+motions, then every Gaia DR3 star within 30' with parallax > 8 mas (closer than ~125 pc). A companion needs
+proper motion within ~2σ and a parallax consistent with the T dwarf's photometric distance.
+
+| T dwarf | pm (mas/yr) | Best Gaia match | Verdict |
+|---|---|---|---|
+| J013347.86-543944.2 | (86, 13) ± 6 | Δpm 64 | none |
+| J030809.75-605121.5 | (175, 115) ± 10 | Δpm 75 | none |
+| J035726.81-532319.5 | (50, -84) ± 14 | Δpm 32, but parallax 8.6 mas (~116 pc) vs ~40-47 pc | none |
+| J040459.91-643251.1 | (16, 165) ± 16 | Δpm 90 | none |
+| J100841.21+750326.9 | (-105, 131) ± 27 | Δpm 128 | none |
+| J172327.0+553439.0 | (35, 195) ± 30 | Δpm 44, but parallax 14.4 mas (~69 pc) vs ~29 pc, 1604" apart | none |
+
+No common-proper-motion companion within 30'. All six look like single field T dwarfs.

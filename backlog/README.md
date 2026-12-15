@@ -65,7 +65,7 @@ transit candidates. Ways back to planets, ordered by chance:
       (CDS down, CfA mirror slow on 2026-12-09), then a short RNAAS note if they hold up (submitting is Mikhail's call).
 - [ ] **Euclid + CatWISE: Y dwarfs** — *2026-12-11: no Y dwarf among 60 candidates; 6 known late T recovered; one new T7 candidate, Euclid J172327.0+553439.0 (~29 pc)*; first pass was: same spectral method pushed to colder objects (strong CH4 and H2O,
       very red W1-W2, high proper motion). Low chance (~5-10 %), but a new Y dwarf within 20 pc would be a notable find.
-- [ ] **Brown-dwarf companions to Gaia stars** — *next*: common proper motion between the Euclid T/L candidates
+- [x] **Brown-dwarf companions to Gaia stars** — *done 2026-12-15: no common-proper-motion companion within 30' for the six Euclid T dwarfs*; was: common proper motion between the Euclid T/L candidates
       and Gaia DR4 stars; a companion gives distance and age for free.
 - [ ] **Euclid DR1-Foundation: strong lenses missed by the pipeline** (minus the ~15,000 known candidates).
 
