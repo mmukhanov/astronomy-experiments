@@ -7,9 +7,9 @@ Each task, once started, gets its own project folder with its own status README;
 
 - [x] **Zenodo v4** — published 2026-12-06, DOI 10.5281/zenodo.24890386 (183 systems + physical parameters).
 - [ ] **VSX: BD+66 1046** — submitted 2026-12-05, still status "New" on 2026-12-09; draft UCAC4 119-010379 waits until the first submission is reviewed.
-- [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts
+- [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts. **Deadline 2027-01-15**: AAVSO freezes VSX 1.0 for VSX 2.0 (e-mail of 2026-12-14); unsubmitted drafts are deleted after that date.
       (drafts expire after 60 days, i.e. ~2027-02-03).
-- [ ] **VSX bulk upload** of the 183 new eclipsing binaries from stage 7 — ask VSX moderators about the preferred route first.
+- [ ] ~~**VSX bulk upload**~~ — closed by AAVSO: from 2026-12-14 VSX 1.0 accepts no unsolicited bulk submissions; revisit when VSX 2.0 opens (aimed for mid-2027, with a training step for all contributors).
 - [x] Physical parameters for the 28 stage-7e systems — done 2026-12-07 (all 183 in `physical_parameters.csv`).
 
 ## Understand and observe
