@@ -1,6 +1,6 @@
 # Euclid DR1: strong-lens candidates from spectra
 
-Status (2026-12-15, night): **closed.** The spectroscopic route works but is weak: it enriches known lenses only ~2× over a plain bright-early-type sample and recovers ~3 % of them. Not worth a full-sky run for an amateur.
+Status (2026-12-15, night): **closed.** The spectroscopic route works but is weak: it enriches known lenses only ~2× over a plain bright-early-type sample and recovers ~1 % of all ECLIPSE A/B in the area (~3 % of those that pass the same photometric cuts). Not worth a full-sky run for an amateur.
 
 ## Idea
 
