@@ -1,6 +1,6 @@
 # Euclid DR1: strong-lens candidates from spectra
 
-Status (2026-12-15): plan written, first query running.
+Status (2026-12-15, night): **closed.** The spectroscopic route works but is weak: it enriches known lenses only ~2× over a plain bright-early-type sample and recovers ~3 % of them. Not worth a full-sky run for an amateur.
 
 ## Idea
 
@@ -57,3 +57,23 @@ object catalogue has no source redshift column; whether z_s = 1.77 is already pu
 
 Next: rerun the pass keeping all rows, cross-match all 4,174 with ECLIPSE (A/B/C/X), measure how many known lenses
 the method recovers, and inspect the brightest systems that are not in ECLIPSE.
+
+## Cross-match with ECLIPSE and verdict, 2026-12-15 night
+
+Rerun of the morphology-cut pass over RA 40-70, Dec -65 to -40 (2.5°×1.25° boxes): **4,199 galaxies**.
+Matched to ECLIPSE within 3″: 15 grade A, 9 grade B, 8 grade C, 1 grade X; 4,166 not in ECLIPSE.
+
+Base rate for comparison (4 random boxes, same photometric and morphology cuts, no spectroscopic cut): 5,701
+galaxies, 15 of them ECLIPSE A/B → 0.26 %. Our spectroscopic selection: 24 / 4,199 = 0.57 %. **Enrichment ≈ 2×.**
+The scanned region holds 3,060 ECLIPSE A/B systems; the selection catches 24 of them.
+
+Why it is weak: in slitless spectra the "second redshift" is far more often a neighbour's line, a mis-identified
+line or a star-forming feature of the galaxy itself than a lensed background source; a lens's arcs are faint and
+sit ~1″ from a bright galaxy, so their line rarely dominates the extracted spectrum.
+
+What stays useful: the Euclid pipeline redshift as a possible **source redshift** for known lenses, e.g.
+EUCL-DR1-L014902 (z_s = 1.77, line S/N 57), L016333 (1.77), L019355 (1.70), L015425 (1.52), L009629 (B, 1.32).
+These would need a check that the line really comes from the arcs (dispersion direction, neighbours) before
+being quoted; and the ECLIPSE papers may already use them (not checked).
+
+No new lens claimed.

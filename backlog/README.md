@@ -67,7 +67,7 @@ transit candidates. Ways back to planets, ordered by chance:
       very red W1-W2, high proper motion). Low chance (~5-10 %), but a new Y dwarf within 20 pc would be a notable find.
 - [x] **Brown-dwarf companions to Gaia stars** — *done 2026-12-15: no common-proper-motion companion within 30' for the six Euclid T dwarfs*; was: common proper motion between the Euclid T/L candidates
       and Gaia DR4 stars; a companion gives distance and age for free.
-- [ ] **Euclid DR1-Foundation: strong lenses missed by the pipeline** (minus the ~15,000 known candidates).
+- [x] **Euclid DR1: strong lenses missed by the pipeline** — *done 2026-12-15, [euclid-lenses](../euclid-lenses/): spectroscopic two-redshift route tested on ~500 deg²; recovers grade-A ECLIPSE lenses but only ~2× enrichment and ~1 % recovery; no new lens claimed. ECLIPSE (Zenodo 10.5281/zenodo.19654904) has 15,072 A+B over 2,000 deg².*
 
 ## New searches — low chance
 
