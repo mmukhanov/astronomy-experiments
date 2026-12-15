@@ -39,3 +39,21 @@ Lesson: spirals have their own emission lines, which the pipeline can misread as
 Euclid Zoobot morphology (`dr1.mer_morphology_wide_survey`): smooth fraction > 0.6 and VIS Sérsic index > 2.5,
 so that only early-type galaxies (which should have no lines of their own) remain. A 15°×10° box times out
 (60 s sync limit), so the search runs over 5°×2.5° boxes: RA 40-70, Dec -65 to -40 first (59 boxes).
+
+## Morphology-cut pass, RA 40-70, Dec -65 to -40 (≈ 500 deg²), 2026-12-15
+
+With the early-type cut: **4,174 galaxies** have a rank-0 Hα redshift 0.9-1.8 well above their photo-z. VIS
+cutouts of the 48 with the strongest lines: most are contamination (a neighbour, a star, a satellite trail in the
+field), a few are spirals the morphology cut let through, and one is a clear strong lens:
+
+**Euclid DR1 J033354.070-415447.68** (RA 53.47529, Dec -41.91325): early-type galaxy, photo-z 0.66, with four
+knots / an arc around it at ~0.7-0.9″ (Einstein-cross-like); Euclid spectrum gives Hα at z = 1.77 (line S/N 57),
+i.e. the background source.
+
+Check against the Euclid DR1 strong-lens catalogue (ECLIPSE, Zenodo 10.5281/zenodo.19654904, 26,662 graded
+systems over 2,000 deg²): it is **EUCL-DR1-L014902, grade A**, first published by Inchausti et al. 2026
+(2026ApJ..1008..102I). So it is not new, but it shows that the spectroscopic route finds real lenses. The ECLIPSE
+object catalogue has no source redshift column; whether z_s = 1.77 is already published is not checked yet.
+
+Next: rerun the pass keeping all rows, cross-match all 4,174 with ECLIPSE (A/B/C/X), measure how many known lenses
+the method recovers, and inspect the brightest systems that are not in ECLIPSE.
