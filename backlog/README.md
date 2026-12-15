@@ -72,7 +72,7 @@ transit candidates. Ways back to planets, ordered by chance:
 ## New searches — low chance
 
 - [ ] ~~**Gaia DR4 astrometric planet-mass companions**~~ — *pre-empted: the Gaia team published `gaiadr4.gaia_exoplanet_candidates` (9,595 rows).*
-      Replaced by [stage 13](../exoplanet-search/13-gaia-astrometric-transits/): do any edge-on astrometric candidates transit in TESS? 208 rows selected; expected yield < 1.
+      Replaced by [stage 13](../exoplanet-search/13-gaia-astrometric-transits/): do any edge-on astrometric candidates transit in TESS? *Done 2026-12-15: null result (169 sources; strong signals were Gaia-rejected EBs or scattered light).*
 
 - [ ] **Single-transit long-period planets in TESS** — crowded field, and a single transit stays a candidate without
       follow-up.

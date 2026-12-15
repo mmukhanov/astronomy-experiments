@@ -1,6 +1,6 @@
 # Stage 13: do any Gaia DR4 astrometric planet candidates transit?
 
-Status (2026-12-15, evening): **first TESS pass done for all 169 sources; vetting of the dips in progress.**
+Status (2026-12-15, night): **done, null result.** No transit of a Gaia astrometric planet candidate found in TESS. Every strong signal is either a Gaia transit candidate that Gaia itself rejected (eclipsing binaries) or a scattered-light artefact.
 
 ## Why
 
@@ -71,3 +71,41 @@ eclipse; they would join the stage-7/8 list after the usual catalogue checks.
 ### Next
 Fold TIC 92349924 at the TESS period, check odd/even depths, secondary eclipse and centroid; look at the single
 events of TIC 381142081, 259975455 and 466775077 by eye; catalogue checks for the three deep EBs.
+
+## Vetting, 2026-12-15 night
+
+**The deep signals are Gaia's own rejected transit candidates.** Every source with origin "Gaia DR4" in
+`gaia_exoplanet_candidates` is a Gaia photometric transit candidate (Gaia-TROI-…); the ones above carry the
+comment `REJECTED`, and `nss_masses` gives stellar companions:
+
+| TIC | Gaia candidate | Gaia M2 (M☉) | TESS |
+|---|---|---|---|
+| 92349924 | Gaia-TROI-01305 | 0.65 (SB1, K = 43 km/s) | P = 8.7994 d, depth 1.85 %, ~3 h, odd = even (1.73 / 1.71 %), no secondary (< 0.02 %); host R = 1.87 R☉ → 2.5 R_J companion: grazing eclipsing binary |
+| 14221036 | Gaia-TROI-01113 | 0.72 | eclipsing binary |
+| 437291356 | Gaia-TROI-01041 | 0.66 | eclipsing binary |
+| 41870248 | Gaia-TROI-00961 | (0.49-3.5) | eclipsing binary |
+| 99102910 | Gaia-TROI-00908 | (0.53-2.5) | eclipsing binary |
+| 15442434 | Gaia-TROI-00033 | (0.44-2.7) | rejected by Gaia |
+
+So they are not new: Gaia already knows they eclipse. Lesson: filter `comments = 'REJECTED'` and the photometric
+"Gaia DR4 planetary transit" origin before the search.
+
+**The single events of true astrometric candidates are artefacts.** For QLP light curves the first pass fell back
+to raw `SAP_FLUX` (QLP's detrended column is `DET_FLUX` in new files, `KSPSAP_FLUX` in old ones). Re-checked with
+`DET_FLUX` and the background column:
+
+| TIC | Gaia candidate, M2 | Event | Verdict |
+|---|---|---|---|
+| 259975455 | Gaia-ASOI-06819, 0.0126 M☉ (13 M_J), P = 120.6 d | BTJD 3894.3, 1.9 %, S95 | scattered light: background rises 12k → 140k e/s through the "dip", data end at an orbit gap; `DET_FLUX` flat. No dips in the 9 TESS-SPOC sectors (S1-3, 27-30, 67-69) |
+| 381142081 | Gaia-ASOI-05383, P = 739 d | BTJD 1637.8, S12 | detrending step in `DET_FLUX`, absent in `SAP_FLUX`; background ~147k e/s: artefact |
+| 466775077 | Gaia-ASOI-00900, 0.15 M☉ | BTJD 3519.4, S81 | background drop at an orbit gap; `DET_FLUX` flat |
+| 262531234 | P = 73.5 d | BTJD 3921.7, S96 | scattered-light ramp (background 140k); `DET_FLUX` flat |
+
+The remaining events of true astrometric candidates are below 0.2 % deep. A companion of ≥ 10 M_J has a radius
+near 1 R_J and would give ≥ 0.5 % on these hosts, so those dips are not it either.
+
+## Result
+
+No transit found for 169 edge-on Gaia DR4 astrometric planet / low-mass candidates. That was the expected
+outcome (expected yield < 1). The search is complete for the TESS data available on 2026-12-15, with the QLP caveat
+above: QLP-only windows were scored on SAP flux, which raises false alarms but is unlikely to hide a ≥ 0.5 % dip.
