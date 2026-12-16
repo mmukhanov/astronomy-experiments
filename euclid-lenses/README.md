@@ -77,3 +77,38 @@ These would need a check that the line really comes from the arcs (dispersion di
 being quoted; and the ECLIPSE papers may already use them (not checked).
 
 No new lens claimed.
+
+## Source redshifts for ECLIPSE lenses? (2026-12-16)
+
+ECLIPSE D (arXiv:2611.15877) says it does not publish source redshifts and uses no Euclid NISP spectroscopic
+redshifts. So we tried: for the 15,072 ECLIPSE A/B lenses (13,581 with a MER object id), rank-0 SPE redshift,
+photo-z and line features from the Euclid archive.
+
+**Sanity check first, and it fails.** 134 of these lenses have a DESI spectroscopic redshift of the lens galaxy.
+Euclid's rank-0 SPE redshift agrees with DESI (|Δz| < 0.02) for **1** of them; for **125** it is more than 0.3 higher.
+The SPE pipeline is built for Hα emitters at z ≈ 0.9-1.8 and, for bright passive galaxies with no lines, it still
+returns a redshift in that window. So "z_spec ≫ z_phot" mostly reflects the pipeline, not a background source. This
+also explains why the two-redshift lens search above was only ~2× better than random.
+
+Requiring a strong Hα line at rank 0 (S/N > 8, prob > 0.95, z_spec > z_lens + 0.3) leaves **346 lenses** (176 A,
+170 B), 2.5 % of the sample, against ~1.2 % for bright early-type galaxies in general: again only ~2× enriched, so
+roughly half of these lines may be real source lines and half pipeline artefacts or neighbours. The strongest
+(line S/N > 40), as candidates only:
+
+| ECLIPSE | Grade | z_lens | z_spec (Hα) | Line S/N |
+|---|---|---|---|---|
+| L014548 | A | 0.27 (phot) | 1.559 | 155 |
+| L014707 | B | 0.56 (phot) | 1.710 | 147 |
+| L016375 | A | 0.22 (phot) | 1.268 | 114 |
+| L014902 | A | 0.66 (phot) | 1.774 | 57 |
+| L015270 | A | 0.97 (phot) | 1.651 | 52 |
+| L015674 | A | 0.22 (phot) | 1.781 | 49 |
+| L019333 | A | 0.62 (phot) | 1.284 | 47 |
+| L013727 | B | 0.62 (phot) | 1.029 | 46 |
+| L006293 | A | 0.26 (phot) | 1.133 | 45 |
+| L011335 | B | 0.70 (phot) | 1.331 | 43 |
+| L007081 | B | 0.54 (phot) | 1.366 | 42 |
+| L015173 | A | 0.74 (phot) | 1.515 | 40 |
+
+Not publishable as source redshifts without checking each 2D spectrum (does the line sit on the arcs, is there a
+neighbour along the dispersion direction), which needs the SIR spectral frames. Recorded here as a lead.
