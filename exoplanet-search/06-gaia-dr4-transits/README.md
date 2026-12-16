@@ -128,3 +128,13 @@ The derived radii use TIC stellar radii and fold depths corrected for crowding b
 2. ~~Phase-folded plots~~ — done (above).
 3. ~~Submit as CTOIs~~ — not possible: ExoFOP accepts community candidates only after peer-reviewed publication
    (checked 2026-12-05, see [../SUBMIT.md](../SUBMIT.md)).
+
+## Update 2026-12-16: Gaia DR4 epoch radial velocities
+
+- **TIC 146812393 (Gaia-TROI-01146): eclipsing low-mass star, not a planet.** 50 valid Gaia RVS epochs; blind RV
+  periodogram peak at 9.709 d (= TESS period), RV curve in phase with the transits, K = 11.7 ± 1.4 km/s →
+  M2 = 0.135 ± 0.017 M☉ (M1 ≈ 1.1 M☉), a late M dwarf of ~1.8 R_J.
+- **TIC 190943559 (Gaia-TROI-01193): still open.** 39 epochs with 21 km/s median errors give K < 15 km/s (3σ),
+  M2 < 0.21 M☉; planet, brown dwarf and very low-mass star all remain possible.
+
+Data: Gaia archive DataLink, `RETRIEVAL_TYPE=EPOCH_PARAMETERS_RVS_SINGLE`.
