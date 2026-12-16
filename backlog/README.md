@@ -80,5 +80,41 @@ transit candidates. Ways back to planets, ordered by chance:
 - [ ] **Single-transit long-period planets in TESS** — crowded field, and a single transit stays a candidate without
       follow-up.
 
+
+## Top 20 "first discovery" ideas (added 2026-12-16)
+
+Picked for: public data we can reach from a browser, a niche the survey pipelines skip, and a result that would be
+ours. Odds are honest guesses. "We have" = code or experience from earlier stages.
+
+Data situation (checked 2026-12-16): Gaia DR4 public since early December 2026 (epoch astrometry, epoch photometry,
+epoch RVs via DataLink); Euclid DR1 public (images, spectra, ECLIPSE lens catalogue); SPHEREx weekly quick releases
+and DR1 (Nov 2026, spectral images 0.75-5 µm, all sky); TESS through sector ~104; Rubin public alerts via brokers
+(DP2 images are for data-rights holders only); Roman launched autumn 2026, no science data yet.
+
+| # | Idea | Data | Why it could be a first | Odds | Wow |
+|---|---|---|---|---|---|
+| 1 | **Dormant black holes / neutron stars in Gaia DR4 epoch RVs**: stars with large RV scatter but no published orbit; fit orbits ourselves, keep dark companions > 3 M☉ | Gaia DR4 `EPOCH_PARAMETERS_RVS_SINGLE` + `rv_chisq`-type stats | DR4 published orbits for the clean cases; the "failed" ones are left to everyone | low | very high |
+| 2 | **Long-period companions from Gaia DR4 epoch astrometry** of nearby M dwarfs and white dwarfs (curved motion the DR4 pipeline only flagged as acceleration) | `EPOCH_ASTROMETRY` | 66 months of positions per star are new; few groups will refit them star by star soon | medium | high (brown dwarf or giant planet around a nearby star) |
+| 3 | **Ultra-long-period eclipsing binaries** (P > 2 yr, ε Aur-like): single deep events in Gaia epoch photometry, confirmed in TESS/ASAS-SN/ZTF | Gaia `EPOCH_PHOTOMETRY` (stage 11 finished only 426/802) | rare systems, often missed by periodic searches | medium | high |
+| 4 | **Dipper / Boyajian-like stars**: aperiodic deep dimming of main-sequence stars in TESS 2018-2026 + Gaia epochs | TESS FFI (QLP/TGLC), Gaia epochs | each new one gets attention; automated vetting throws them out as "systematics" | low-medium | high |
+| 5 | **New planets from TTVs** in TESS systems with 6-8 years of data: timing drifts that reveal an unseen planet | TESS SPOC/QLP, TOI list | long baselines are new; most TTV work covers Kepler | medium | medium-high |
+| 6 | **Duo-transit long-period planets** (one transit in years 1-2, one in years 5-8) on quiet bright stars | TESS | period ambiguity scares pipelines; PHT finds some, not all | low-medium | medium-high |
+| 7 | **Transiting debris / planets around white dwarfs**: Gaia DR4 WD candidates × TESS 20-s/2-min + Gaia epoch photometry | Gaia DR4, TESS | only a handful known (WD 1145+017, WD 1856 b) | low | very high |
+| 8 | **Moving objects in Euclid DR1 images** (comets, distant asteroids, slow TNOs between the 4 dithers) not in MPC | Euclid calibrated frames (`calibrated_frame`) | C/2026 S1 (Euclid) was found this way in October by a student's software; the wide survey is huge | low-medium | high (MPC designation) |
+| 9 | **Nearest new brown dwarfs: Euclid + SPHEREx + CatWISE** (Y dwarfs, high proper motion within 20 pc) | Euclid DR1, SPHEREx DR1, CatWISE | we already have 3 unlisted T dwarfs; SPHEREx adds 0.75-5 µm spectra | low-medium | high |
+| 10 | **Wide white-dwarf + brown-dwarf pairs** (age benchmarks) from Gaia DR4 common proper motion | Gaia DR4, CatWISE, Euclid | DR4 proper motions are better; benchmarks are scarce | medium | medium |
+| 11 | **Near-infrared variables in SPHEREx multi-epoch spectra** (YSO bursts, dusty AGB, obscured eclipsing binaries) | SPHEREx weekly releases | first all-sky 102-band IR monitoring; almost nobody mines the time domain yet | medium | medium-high |
+| 12 | **Hypervelocity / unbound stars** with new DR4 RVs and proper motions | Gaia DR4 | 40 M new RVs; the fastest stars are traced back to the Galactic Centre or LMC | low-medium | high |
+| 13 | **Gaia DR4 transit candidates with RV confirmation** (as done for TIC 146812393): find the ones whose RVs say "planet-mass" | `gaia_exoplanet_candidates` + epoch RVs + TESS | we have the full pipeline now | medium | medium-high |
+| 14 | **Eclipsing binaries in Gaia DR4 epoch photometry missing from `vari_eclipsing_binary`** | Gaia epochs, TESS | stage 7-8 method extended to non-orbit stars | medium | medium (count of new EBs) |
+| 15 | **Lensed quasars**: Gaia DR4 close pairs/groups with quasar colours, checked in Euclid images | Gaia DR4, Euclid DR1, unWISE | a quad lensed quasar is a classic "wow" | low | very high |
+| 16 | **Rubin-alert niche: dimming events of nearby stars** (dippers, occultations by discs) via Lasair filters on our watchlists | Lasair (we have accounts and filters) | brokers chase supernovae; slow dimming of bright stars is ignored | low-medium | high |
+| 17 | **Spectroscopic source redshifts for Euclid lenses** (finish the euclid-lenses lead with 2D spectra) | Euclid SIR frames | ECLIPSE publishes no source redshifts | medium | medium |
+| 18 | **Heartbeat stars and tidally excited oscillations** in our 413 eccentric binaries (TESS) | TESS, our stage 7-8 list | eccentric binaries with known Gaia orbits are ideal; few studied | medium | medium |
+| 19 | **Apsidal motion and third bodies** in our binaries from Gaia DR4 + TESS timing (eclipse shifts over 2018-2026) | TESS, Gaia | we already flagged TIC 76136920; more sectors now | medium | medium |
+| 20 | **X-ray counterparts: eROSITA DR1 × Gaia DR4** for new cataclysmic variables and active binaries | eRASS1 (German half, public since 2024), Gaia | eRASS1 sources are still mostly unclassified | medium | medium |
+
+Suggested order (chance × payoff × what we already have): 13 → 2 → 3 → 1 → 5 → 9 → 11 → 8.
+
 See also: [data-releases-roadmap](../data-releases-roadmap/) for release dates,
 [exoplanet-search](../exoplanet-search/) for the finished stages.
