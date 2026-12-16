@@ -29,13 +29,16 @@ transit candidates. Ways back to planets, ordered by chance:
       P = 7-41 d; TESS has found only a few. Our systems have P = 14-149 d and precise ephemerides: mask the eclipses,
       search the residual light curves for extra transits (over one or both stars, non-periodic for circumbinary orbits)
       and for eclipse-timing variations.
-- [ ] **Planet or not: TIC 190943559 and TIC 146812393** (Gaia transit candidates that pass all TESS checks,
-      18-21 R⊕). Gaia DR4 publishes per-epoch radial velocities for bright stars: check whether they constrain the
-      companion mass (hot Jupiter vs brown dwarf vs low-mass star).
-      *Checked 2026-12-07:* the per-epoch RVS tables (`rvs_epoch_parameters_single`) are DataLink-only and the retrieval
-      type names I tried were rejected, so no epoch RVs yet. `gaia_source` for TIC 190943559: 39 RVS transits,
-      RV error 3.7 km/s, no `rv_renormalised_gof` (hot star, Teff ~8200 K) — too coarse to tell a brown dwarf from a
-      low-mass star. TIC 146812393 did not come back from a source_id query; to check its DR4 id.
+- [x] **Planet or not: TIC 190943559 and TIC 146812393** — *done 2026-12-16 with Gaia DR4 epoch RVs (DataLink
+      `RETRIEVAL_TYPE=EPOCH_PARAMETERS_RVS_SINGLE`; the list of retrieval types comes from
+      `/data-server/datalink/links?ID=Gaia DR4 <source_id>`).*
+      **TIC 146812393 is not a planet:** 50 valid RVS epochs over 1,946 d (median error 7.7 km/s); a blind RV
+      periodogram peaks at 9.709 d, the TESS period, and the RV curve is in phase with the TESS transits (offset 0.02
+      cycles). K = 11.7 ± 1.4 km/s, Δχ² = 71 against a constant RV → M2 = 0.135 ± 0.017 M☉ for M1 ≈ 1.1 M☉: a late M
+      dwarf, consistent with the 1.8 R_J radius from the transit depth.
+      **TIC 190943559:** 39 epochs, median error 21 km/s (hot star, broad lines); K = −1.9 ± 5.0 km/s, so
+      K < 15 km/s (3σ) → M2 < 0.21 M☉ for M1 ≈ 1.8 M☉. A planet, a brown dwarf or a very low-mass star are all still
+      allowed.
 - [ ] **Transits of Gaia astrometric planet candidates (368)** — already tested in stage 7 without a planet-like match;
       low chance, only worth repeating with new TESS sectors.
 
