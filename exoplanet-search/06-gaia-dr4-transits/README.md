@@ -138,3 +138,37 @@ The derived radii use TIC stellar radii and fold depths corrected for crowding b
   M2 < 0.21 M☉; planet, brown dwarf and very low-mass star all remain possible.
 
 Data: Gaia archive DataLink, `RETRIEVAL_TYPE=EPOCH_PARAMETERS_RVS_SINGLE`.
+
+## Update 2026-12-17: Gaia epoch RVs for all 31 non-TOI transit-like signals
+
+Gaia DR4 epoch RVs (DataLink `EPOCH_PARAMETERS_RVS_SINGLE`, batches of up to 10 sources come back as a zip) for
+the 31 signals above. Fit: RV = γ − K sin(2π(t − T0)/P) at the Gaia transit period and epoch (circular, phase
+fixed); valid epochs only, 5×MAD clipping. Also the free-phase amplitude at 2P (an eclipsing binary with equal
+eclipses at twice the period would show there) and, for the interesting cases, a blind RV periodogram (0.5-30 d).
+M2 from the mass function with the FLAME (else GSP-Phot) mass of the star, sin i = 1.
+
+**Stellar companions (K detected at the transit period and phase):**
+
+| Candidate | TIC | P (d) | K (km/s) | Δχ² | M2 |
+|---|---|---|---|---|---|
+| TROI-00953 | 381019928 | 3.030 | 25.0 ± 2.1 | 138 | 0.23 M☉ |
+| TROI-01081 | 73164353 | 4.820 | 15.5 ± 1.6 | 97 | 0.16 M☉ (was in the shortlist of 15) |
+| TROI-00905 | 263104481 | 5.433 | 16.9 ± 2.0 | 72 | 0.17 M☉ |
+| TROI-01146 | 146812393 | 9.704 | 11.9 ± 1.4 | 70 | 0.13 M☉ (shortlist) |
+| TROI-00948 | 41203815 | 11.843 | 10.7 ± 2.0 | 28 | 0.13 M☉ |
+
+TROI-01017 (TIC 403627607) has K = 20 ± 1.7 km/s at **2P** → eclipsing binary at twice the Gaia period (TESS had
+already flagged odd/even). TROI-01198 shows 6.4 ± 1.5 km/s at 2P (4σ): probably the same.
+
+**TROI-01288 (TIC 117516791, shortlist):** K = 5.7 ± 0.8 km/s at the 2.01 d transit period looked like a transiting
+brown dwarf (≈ 42 M_J), but the blind periodogram is dominated by a much stronger signal at **9.729 d** (Δχ² = 718);
+the 2.01 d term is not special (20 % of trial periods do as well). The star has a massive companion at 9.73 d, and
+the 2.01 d dip (not recovered in TESS follow-up) is probably on another star. Not a planet or brown dwarf claim.
+
+**3σ upper limits (no RV signal), M2 < … M_J:** TROI-01309 < 9, 01093 < 17 (TESS secondary flag), 01252 < 21,
+00026 (TIC 93622019) < 23, 00847 (TIC 445282089) < 25, 00835 < 26, 01266 < 29, 01033 (TIC 86898565) < 30,
+01066 < 31, 01147 (TIC 106734003) < 34; the rest are less constraining (≥ 38 M_J) because of faint or hot stars.
+TROI-01309 is the only one where the RVs alone exclude a brown dwarf, but its TESS signal is weak (SNR 11, 990 ppm).
+
+So the RVs remove 2 of the 15 shortlisted signals (01081, 01146) and limit 5 more (00026, 00847, 01033, 01147,
+plus 01239 < 43) to brown-dwarf mass or below; none is confirmed as a planet, and blends are not excluded by RVs.
