@@ -172,3 +172,24 @@ TROI-01309 is the only one where the RVs alone exclude a brown dwarf, but its TE
 
 So the RVs remove 2 of the 15 shortlisted signals (01081, 01146) and limit 5 more (00026, 00847, 01033, 01147,
 plus 01239 < 43) to brown-dwarf mass or below; none is confirmed as a planet, and blends are not excluded by RVs.
+
+## Update 2026-12-24: epoch RVs for the remaining Gaia transit candidates
+
+Same RV method for the other 353 Gaia DR4 photometric transit candidates with ≥ 15 RVS transits (not `REJECTED`,
+no `known_system`); 251 have ≥ 10 valid epochs.
+
+- **11 show an RV signal at the transit period** (K > 4σ, Δχ² > 25). Four imply stellar masses (TROI-01190,
+  01211, 00995, 00985: 0.1-0.7 M☉). Seven fall in the brown-dwarf range (23-55 M_J: TROI-01249, 01159, 00922,
+  01151, 01284, 01251, 01184), but in every one a blind RV periodogram peaks at another period (e.g. 01284: 7.46 d,
+  Δχ² ≈ 6,000) and the transit period is not special (16-73 % of trial periods fit as well). These stars are RV
+  variable for other reasons (wide binaries, broad-lined or active stars): **no transiting brown dwarf claimed**.
+- **22 show a signal at twice the period**: eclipsing binaries with equal eclipses.
+- **33 have 3σ limits M2 ≤ 13 M_J**, 25 of them at P < 1 d (where contact binaries with blended lines can also
+  hide their RV signal). Only one is a TOI: TROI-00002 = TOI-6072.01 (known planet), RV limit < 4 M_J, consistent.
+- TESS check of the six with P > 2 d (TROI-01292, 00969, 00876, 00984, 00892, 01042; Gaia depths 0.6-1 %): **none
+  is seen in TESS** at the Gaia period (box S/N 4-6, depths 200-600 ppm; 00969 reaches S/N 10 but with a 5σ odd/even
+  difference). A 0.6-1 % transit would be obvious in these light curves, so these Gaia signals are probably
+  spurious; TROI-00876 (P = 16.6 d) has only one TESS sector and stays open.
+
+Net result of backlog item #13: Gaia epoch RVs are good at removing stellar companions and catching eclipsing
+binaries, but at G = 12-14 (errors 2-10 km/s) they cannot confirm planets, and no new planet or brown dwarf came out.
