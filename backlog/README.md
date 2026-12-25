@@ -95,7 +95,7 @@ and DR1 (Nov 2026, spectral images 0.75-5 µm, all sky); TESS through sector ~10
 |---|---|---|---|---|---|
 | 1 | **Dormant black holes / neutron stars in Gaia DR4 epoch RVs**: stars with large RV scatter but no published orbit; fit orbits ourselves, keep dark companions > 3 M☉ | Gaia DR4 `EPOCH_PARAMETERS_RVS_SINGLE` + `rv_chisq`-type stats | DR4 published orbits for the clean cases; the "failed" ones are left to everyone | low | very high |
 | 2 | ~~*2026-12-24: first look — no route without imaging/RVs, see [gaia-dr4-accelerations](../gaia-dr4-accelerations/)*~~ **Long-period companions from Gaia DR4 epoch astrometry** of nearby M dwarfs and white dwarfs (curved motion the DR4 pipeline only flagged as acceleration) | `EPOCH_ASTROMETRY` | 66 months of positions per star are new; few groups will refit them star by star soon | medium | high (brown dwarf or giant planet around a nearby star) |
-| 3 | **Ultra-long-period eclipsing binaries** (P > 2 yr, ε Aur-like): single deep events in Gaia epoch photometry, confirmed in TESS/ASAS-SN/ZTF | Gaia `EPOCH_PHOTOMETRY` (stage 11 finished only 426/802) | rare systems, often missed by periodic searches | medium | high |
+| 3 | *2026-12-25: first pass done — one good candidate, red giant Gaia DR4 4474736351929729024 with a 25-d grey 0.56-mag eclipse in 2017, next possible June 2027; see [gaia-long-eclipses](../gaia-long-eclipses/)* **Ultra-long-period eclipsing binaries** (P > 2 yr, ε Aur-like): single deep events in Gaia epoch photometry, confirmed in TESS/ASAS-SN/ZTF | Gaia `EPOCH_PHOTOMETRY` (stage 11 finished only 426/802) | rare systems, often missed by periodic searches | medium | high |
 | 4 | **Dipper / Boyajian-like stars**: aperiodic deep dimming of main-sequence stars in TESS 2018-2026 + Gaia epochs | TESS FFI (QLP/TGLC), Gaia epochs | each new one gets attention; automated vetting throws them out as "systematics" | low-medium | high |
 | 5 | **New planets from TTVs** in TESS systems with 6-8 years of data: timing drifts that reveal an unseen planet | TESS SPOC/QLP, TOI list | long baselines are new; most TTV work covers Kepler | medium | medium-high |
 | 6 | **Duo-transit long-period planets** (one transit in years 1-2, one in years 5-8) on quiet bright stars | TESS | period ambiguity scares pipelines; PHT finds some, not all | low-medium | medium-high |
@@ -114,7 +114,7 @@ and DR1 (Nov 2026, spectral images 0.75-5 µm, all sky); TESS through sector ~10
 | 19 | **Apsidal motion and third bodies** in our binaries from Gaia DR4 + TESS timing (eclipse shifts over 2018-2026) | TESS, Gaia | we already flagged TIC 76136920; more sectors now | medium | medium |
 | 20 | **X-ray counterparts: eROSITA DR1 × Gaia DR4** for new cataclysmic variables and active binaries | eRASS1 (German half, public since 2024), Gaia | eRASS1 sources are still mostly unclassified | medium | medium |
 
-Suggested order (chance × payoff × what we already have): ~~13~~ → ~~2~~ → **3** → 1 → 5 → 9 → 11 → 8.
+Suggested order (chance × payoff × what we already have): ~~13~~ → ~~2~~ → 3 (first pass) → **1** → 5 → 9 → 11 → 8.
 
 Status 2026-12-25: #13 and #2 closed without a discovery (see their READMEs). Next: #3 (ultra-long-period EBs in Gaia
 epoch photometry; restart from the 802 stage-11 targets plus the full DR4 epoch-photometry sample). Kept open from
