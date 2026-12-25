@@ -6,7 +6,7 @@ Each task, once started, gets its own project folder with its own status README;
 ## Open threads (short)
 
 - [x] **Zenodo v4** — published 2026-12-06, DOI 10.5281/zenodo.24890386 (183 systems + physical parameters).
-- [ ] **VSX: BD+66 1046** — submitted 2026-12-05, still status "New" on 2026-12-09; draft UCAC4 119-010379 waits until the first submission is reviewed.
+- [ ] **VSX: BD+66 1046** — submitted 2026-12-05, still status "New" on 2026-12-09, no review e-mail by 2026-12-25; draft UCAC4 119-010379 waits until the first submission is reviewed.
 - [ ] **VSX: UCAC4 119-010379** — draft saved; submit from *My Submissions* when the new-account limit lifts. **Deadline 2027-01-15**: AAVSO freezes VSX 1.0 for VSX 2.0 (e-mail of 2026-12-14); unsubmitted drafts are deleted after that date.
       (drafts expire after 60 days, i.e. ~2027-02-03).
 - [ ] ~~**VSX bulk upload**~~ — closed by AAVSO: from 2026-12-14 VSX 1.0 accepts no unsolicited bulk submissions; revisit when VSX 2.0 opens (aimed for mid-2027, with a training step for all contributors).
@@ -114,7 +114,11 @@ and DR1 (Nov 2026, spectral images 0.75-5 µm, all sky); TESS through sector ~10
 | 19 | **Apsidal motion and third bodies** in our binaries from Gaia DR4 + TESS timing (eclipse shifts over 2018-2026) | TESS, Gaia | we already flagged TIC 76136920; more sectors now | medium | medium |
 | 20 | **X-ray counterparts: eROSITA DR1 × Gaia DR4** for new cataclysmic variables and active binaries | eRASS1 (German half, public since 2024), Gaia | eRASS1 sources are still mostly unclassified | medium | medium |
 
-Suggested order (chance × payoff × what we already have): 13 → 2 → 3 → 1 → 5 → 9 → 11 → 8.
+Suggested order (chance × payoff × what we already have): ~~13~~ → ~~2~~ → **3** → 1 → 5 → 9 → 11 → 8.
+
+Status 2026-12-25: #13 and #2 closed without a discovery (see their READMEs). Next: #3 (ultra-long-period EBs in Gaia
+epoch photometry; restart from the 802 stage-11 targets plus the full DR4 epoch-photometry sample). Kept open from
+#13: TROI-00876 (P = 16.6 d, only one TESS sector) — recheck when new sectors appear.
 
 See also: [data-releases-roadmap](../data-releases-roadmap/) for release dates,
 [exoplanet-search](../exoplanet-search/) for the finished stages.
