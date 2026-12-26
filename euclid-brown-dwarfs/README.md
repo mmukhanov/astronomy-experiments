@@ -190,29 +190,31 @@ No common-proper-motion companion within 30'. All six look like single field T d
 IRSA SPHEREx Spectrophotometry Tool (forced PSF photometry with Tractor at the Euclid position, all-sky DR1 + QR3
 images, no deep-field images). Weighted means per wavelength bin (5×MAD clip), flux density in µJy:
 
-| bin (µm) | J1008+7503 (~T6, 399 meas.) | J1723+5534 (~T7, 591 meas.) |
-|---|---|---|
-| 0.75-0.90 | −7 ± 4 | 0 ± 3 |
-| 0.90-1.05 | 53 ± 5 | 22 ± 4 |
-| 1.05-1.15 | 98 ± 8 | 29 ± 6 |
-| 1.15-1.35 (J peak) | **211 ± 7** | **87 ± 5** |
-| 1.35-1.50 (H2O) | 15 ± 6 | 7 ± 4 |
-| 1.50-1.70 (H peak) | **148 ± 6** | **62 ± 4** |
-| 1.70-1.90 (CH4) | 43 ± 5 | 18 ± 4 |
-| 1.90-2.10 (K peak) | 85 ± 5 | 43 ± 4 |
-| 2.10-2.40 (CH4) | 42 ± 5 | 25 ± 3 |
-| 2.40-2.80 | 33 ± 4 | 32 ± 3 |
-| 2.80-3.10 | 68 ± 5 | 59 ± 4 |
-| 3.10-3.40 (CH4 3.3 µm) | 25 ± 5 | 39 ± 4 |
-| 3.40-3.70 | 65 ± 6 | 43 ± 6 |
-| 3.70-3.95 | 194 ± 9 | 136 ± 8 |
-| 3.95-4.20 (peak) | **321 ± 14** | **246 ± 10** |
-| 4.20-4.45 | 197 ± 15 | 134 ± 11 |
-| 4.45-4.70 (CO / CH4) | 101 ± 17 | 73 ± 13 |
-| 4.70-5.00 | 170 ± 21 | 127 ± 15 |
+| bin (µm) | J1008+7503 (~T6, 399 meas.) | J1723+5534 (~T7, 591 meas.) | J0404−6432 (~T3-T4, 563 meas.) |
+|---|---|---|---|
+| 0.75-0.90 | −7 ± 4 | 0 ± 3 | −15 ± 4 |
+| 0.90-1.05 | 53 ± 5 | 22 ± 4 | 38 ± 6 |
+| 1.05-1.15 | 98 ± 8 | 29 ± 6 | 98 ± 8 |
+| 1.15-1.35 (J peak) | **211 ± 7** | **87 ± 5** | **168 ± 4** |
+| 1.35-1.50 (H2O) | 15 ± 6 | 7 ± 4 | 29 ± 4 |
+| 1.50-1.70 (H peak) | **148 ± 6** | **62 ± 4** | **175 ± 5** |
+| 1.70-1.90 (CH4) | 43 ± 5 | 18 ± 4 | 57 ± 4 |
+| 1.90-2.10 (K peak) | 85 ± 5 | 43 ± 4 | 71 ± 4 |
+| 2.10-2.40 (CH4) | 42 ± 5 | 25 ± 3 | 53 ± 4 |
+| 2.40-2.80 | 33 ± 4 | 32 ± 3 | 25 ± 4 |
+| 2.80-3.10 | 68 ± 5 | 59 ± 4 | 67 ± 6 |
+| 3.10-3.40 (CH4 3.3 µm) | 25 ± 5 | 39 ± 4 | 18 ± 6 |
+| 3.40-3.70 | 65 ± 6 | 43 ± 6 | 87 ± 7 |
+| 3.70-3.95 | 194 ± 9 | 136 ± 8 | 272 ± 10 |
+| 3.95-4.20 (peak) | **321 ± 14** | **246 ± 10** | **359 ± 10** |
+| 4.20-4.45 | 197 ± 15 | 134 ± 11 | 226 ± 11 |
+| 4.45-4.70 (CO / CH4) | 101 ± 17 | 73 ± 13 | 103 ± 14 |
+| 4.70-5.00 | 170 ± 21 | 127 ± 15 | 160 ± 15 |
 
 Both show the full T-dwarf pattern at high significance: J, H and K peaks separated by deep water and methane
 troughs, the 3.3 µm methane band, and the 4 µm flux peak with the CO/CH4 dip at 4.5-4.7 µm. The 4.1 µm / 1.25 µm
 flux ratio is 1.5 for J1008+7503 and 2.8 for J1723+5534, so J1723+5534 is the cooler one (consistent with ~T6 vs
 ~T7 from the Euclid indices). The J-band fluxes (211 and 87 µJy = AB 18.6 and 19.5) match the Euclid J
-magnitudes. **These two are now spectroscopically confirmed T dwarfs over 0.9-5 µm.** J0404−6432 job still running.
+magnitudes. J0404−6432 shows the same pattern with H ≥ J and a brighter K peak, as expected for an earlier T type (~T3-T4).
+**All three are now confirmed T dwarfs with 0.9-5 µm spectra** (Euclid 1.2-1.9 µm + SPHEREx 0.75-5 µm). Still not
+checked: papers after July 2025 (SIMBAD/VizieR at CDS were down again on 2026-12-26).
