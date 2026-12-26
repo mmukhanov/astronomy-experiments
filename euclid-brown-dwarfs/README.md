@@ -184,3 +184,35 @@ proper motion within ~2σ and a parallax consistent with the T dwarf's photometr
 | J172327.0+553439.0 | (35, 195) ± 30 | Δpm 44, but parallax 14.4 mas (~69 pc) vs ~29 pc, 1604" apart | none |
 
 No common-proper-motion companion within 30'. All six look like single field T dwarfs.
+
+## SPHEREx 0.75-5 µm spectra (2026-12-26, backlog #9)
+
+IRSA SPHEREx Spectrophotometry Tool (forced PSF photometry with Tractor at the Euclid position, all-sky DR1 + QR3
+images, no deep-field images). Weighted means per wavelength bin (5×MAD clip), flux density in µJy:
+
+| bin (µm) | J1008+7503 (~T6, 399 meas.) | J1723+5534 (~T7, 591 meas.) |
+|---|---|---|
+| 0.75-0.90 | −7 ± 4 | 0 ± 3 |
+| 0.90-1.05 | 53 ± 5 | 22 ± 4 |
+| 1.05-1.15 | 98 ± 8 | 29 ± 6 |
+| 1.15-1.35 (J peak) | **211 ± 7** | **87 ± 5** |
+| 1.35-1.50 (H2O) | 15 ± 6 | 7 ± 4 |
+| 1.50-1.70 (H peak) | **148 ± 6** | **62 ± 4** |
+| 1.70-1.90 (CH4) | 43 ± 5 | 18 ± 4 |
+| 1.90-2.10 (K peak) | 85 ± 5 | 43 ± 4 |
+| 2.10-2.40 (CH4) | 42 ± 5 | 25 ± 3 |
+| 2.40-2.80 | 33 ± 4 | 32 ± 3 |
+| 2.80-3.10 | 68 ± 5 | 59 ± 4 |
+| 3.10-3.40 (CH4 3.3 µm) | 25 ± 5 | 39 ± 4 |
+| 3.40-3.70 | 65 ± 6 | 43 ± 6 |
+| 3.70-3.95 | 194 ± 9 | 136 ± 8 |
+| 3.95-4.20 (peak) | **321 ± 14** | **246 ± 10** |
+| 4.20-4.45 | 197 ± 15 | 134 ± 11 |
+| 4.45-4.70 (CO / CH4) | 101 ± 17 | 73 ± 13 |
+| 4.70-5.00 | 170 ± 21 | 127 ± 15 |
+
+Both show the full T-dwarf pattern at high significance: J, H and K peaks separated by deep water and methane
+troughs, the 3.3 µm methane band, and the 4 µm flux peak with the CO/CH4 dip at 4.5-4.7 µm. The 4.1 µm / 1.25 µm
+flux ratio is 1.5 for J1008+7503 and 2.8 for J1723+5534, so J1723+5534 is the cooler one (consistent with ~T6 vs
+~T7 from the Euclid indices). The J-band fluxes (211 and 87 µJy = AB 18.6 and 19.5) match the Euclid J
+magnitudes. **These two are now spectroscopically confirmed T dwarfs over 0.9-5 µm.** J0404−6432 job still running.
