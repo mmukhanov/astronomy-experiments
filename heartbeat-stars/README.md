@@ -28,8 +28,11 @@ Rejected after inspection: periodic multi-hump curves (spots or pulsation, e.g. 
 (ellipsoidal, e.g. TIC 286088614, P = 1.9 d), broad trends.
 
 None of the five is in VSX (VizieR copy) or the Gaia DR3 eclipsing-binary table; they are in our own Zenodo list of
-new eclipsing binaries (v5, DOI 10.5281/zenodo.24923266). Heartbeat-star catalogues (TESS, OGLE, Kepler) not yet
-checked.
+new eclipsing binaries (v5, DOI 10.5281/zenodo.24923266). Literature (2026-12-27): Callahan, Rowan, Kochanek & Stanek (arXiv:2506.14869) did the same thing — Gaia DR3 SB1/SB2
+catalogues + TESS — and found 112 new heartbeat stars; none of our five TICs is in the part of their Table 1 that is
+visible online (full table is a separate file, not checked). Their sample is Gaia DR3; ours comes from DR4 orbits, so
+overlap is possible but not certain. A CNN heartbeat catalogue (arXiv:2611.37910) and TESS papers with 23 and 5 new
+heartbeat stars (arXiv:2407.18621, 2408.01019) are also not yet checked.
 
 ## Next
 
