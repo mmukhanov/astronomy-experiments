@@ -48,7 +48,10 @@ Gaia FLAME/GSP-Phot: Teff 4600-4680 K, log g 2.2, R = 16.7 R☉, M = 1.8 M☉, L
   **Earliest possible next eclipse: June 2027 to February 2028 (P = 10.2-10.8 yr)**, otherwise 2028-2036.
   Observable from Warsaw roughly April-September (Dec +6°).
 
-Next: literature check when SIMBAD/VSX are back; monitor (ASAS-SN Custom Patrol alert or our own photometry);
+Literature check 2026-12-27 (CfA VizieR mirror, 10″): not in VSX (VizieR copy), GCVS, Gaia DR3 variability classifier or
+eclipsing-binary tables, ATLAS variables or ZTF periodic variables; no hit in a web search. SIMBAD, VSX itself and
+CDS were still down.
+Next: monitor (ASAS-SN Custom Patrol alert or our own photometry);
 TESS sectors if any cover the next window. If nothing is published, this is worth a VSX entry and a short note.
 
 ## Candidate 2 (weaker): Gaia DR4 2162674848567999872 (AV3_210048.43+451149.2)
