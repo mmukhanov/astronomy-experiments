@@ -1,6 +1,6 @@
 # TTVs in long-baseline TESS systems (backlog #5)
 
-Status 2026-12-27: **full run done (85 systems, 96 TOIs) with a registered ASAS-SN V3 account. One new TTV candidate: TOI-924.01.**
+Status 2026-12-27: **full run done (85 systems, 96 TOIs). The one strong new signal, TOI-924.01, is a stellar eclipsing binary (Gaia DR4 SB1 orbit), not a planet.**
 
 ## Sample
 
@@ -58,3 +58,14 @@ Interpretation (not yet tested): either light-travel time from a wide third body
 motion; for an outer period ≳ 15 yr this needs ~0.2 M☉ or more) or a dynamical perturbation. With a 1.9 % deep transit
 the transiting object itself may be a brown dwarf or low-mass star (TFOPWG: PC). Next: check Gaia DR4 for this star
 (astrometric acceleration, RUWE, epoch RVs) and the literature.
+
+### TOI-924.01 in Gaia DR4 (checked 2026-12-27)
+
+Gaia DR4 4769649280577737728 (G = 11.82, BP−RP = 0.87, 0.1″ from the TIC position) has an **SB1 orbit in
+`nss_two_body_orbit`**: P = 12.12766 ± 0.00112 d (= the transit period), e = 0.250 ± 0.030, ω = 86 ± 6°,
+K1 = 21.9 ± 0.7 km/s, γ = 68.1 km/s, mass function 0.0119 M☉, significance 31.6. With i ≈ 90° (it eclipses) and
+M1 ≈ 1.1 M☉ the companion is ≈ 0.27 M☉: **an M dwarf, so TOI-924.01 is an eclipsing binary, not a planet.**
+It is also in `nss_acceleration_astro` (JerkColour) and has no parallax in DR4 (2-parameter solution).
+
+So the 7-year O-C arc is real but stellar: either apsidal motion of the eccentric (e = 0.25) orbit or light-travel
+time from a third body (the astrometric acceleration points to one). A triple-star candidate, not a new planet.
