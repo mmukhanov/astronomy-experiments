@@ -31,8 +31,13 @@ None of the five is in VSX (VizieR copy) or the Gaia DR3 eclipsing-binary table;
 new eclipsing binaries (v5, DOI 10.5281/zenodo.24923266). Literature (2026-12-27): Callahan, Rowan, Kochanek & Stanek (arXiv:2506.14869) did the same thing — Gaia DR3 SB1/SB2
 catalogues + TESS — and found 112 new heartbeat stars; none of our five TICs is in the part of their Table 1 that is
 visible online (full table is a separate file, not checked). Their sample is Gaia DR3; ours comes from DR4 orbits, so
-overlap is possible but not certain. A CNN heartbeat catalogue (arXiv:2611.37910) and TESS papers with 23 and 5 new
-heartbeat stars (arXiv:2407.18621, 2408.01019) are also not yet checked.
+overlap is possible but not certain. Update 2026-12-29:
+- Only TIC 257352286 has a Gaia DR3 orbit (SB1, P = 23.80 d, e = 0.42), so only it could be in the Callahan+ sample;
+  the other four (TIC 429407866, 330474854, 51863829, 340141530) have no DR3 orbit and therefore cannot be in it.
+- Not in the 23 TESS heartbeat stars of arXiv:2407.18621, the 5 of arXiv:2408.01019, or the 180 short-period
+  heartbeat binaries of arXiv:2407.14421 (full Table 5 checked; their periods are 1.5-17.8 d).
+- Not in the visible rows of the CNN catalogue arXiv:2611.37910 (688 candidates from TESS SPOC FFI sectors 27-55);
+  its full list is an arXiv ancillary file, not checked.
 
 ## Next
 
